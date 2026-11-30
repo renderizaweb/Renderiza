@@ -17,7 +17,7 @@
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import { spawnSync } from "node:child_process";
+import { spawnSync, execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 
 /** O WhatsApp da Ricardo Motors: o número por trás do link da bio (wa.me/message/G5X6UUN627ARL1), conferido em 26/11. */
@@ -225,6 +225,23 @@ export function gerar(saida, { codigo, api, silencioso = false } = {}) {
     // o ícone da aba: o símbolo do logo dele (o "RM" dourado em escudo, vetorizado do logo do topo; 26/11/2026), no
     // lugar do que o virar-site faz com as letras. O painel usa o mesmo arquivo como logo da conta.
     fs.copyFileSync(path.join(AQUI, "favicon.svg"), path.join(saida, "favicon.svg"));
+    // a prévia do link (WhatsApp e redes): o logo dele no fundo escuro do site, e não a foto da capa (pedido de 30/11/2026:
+    // o link de cada carro é /#carro-…, e o WhatsApp lê tudo como a mesma página; com a foto da capa, todo carro mostrava o
+    // mesmo carro). "?v=logo" no endereço: o WhatsApp guarda a prévia antiga pelo endereço da imagem.
+    const logo = fs.readdirSync(path.join(saida, "img")).find(f => /^ricardo-motors-consultoria-automotiva-.*\.png$/.test(f));
+    if (logo) {
+      execFileSync("python3", ["-c", `
+import sys
+from PIL import Image
+logo = Image.open(sys.argv[1]).convert("RGBA")
+largura = 600
+logo = logo.resize((largura, round(logo.height * largura / logo.width)), Image.LANCZOS)
+fundo = Image.new("RGBA", (1200, 630), (20, 19, 16, 255))
+fundo.alpha_composite(logo, ((1200 - logo.width) // 2, (630 - logo.height) // 2))
+fundo.convert("RGB").save(sys.argv[2], "JPEG", quality=88, optimize=True)`, path.join(saida, "img", logo), path.join(saida, "og.jpg")]);
+      const pagina = path.join(saida, "index.html");
+      fs.writeFileSync(pagina, fs.readFileSync(pagina, "utf8").replace(/(content="[^"]*\/og\.jpg)"/g, '$1?v=logo"'));
+    }
     return r.status;
   } finally {
     fs.rmSync(tmp, { recursive: true, force: true });
