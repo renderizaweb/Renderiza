@@ -42,9 +42,37 @@ As frentes da investigação (uma nota cada):
 Depois das frentes, os caminhos possíveis passam por um **debate entre agentes** (cada caminho com um defensor e um
 cético atacando), registrado na mesma pasta das notas. O dossiê sai disso.
 
+## Parecer preliminar (30/11/2026, com 5 das 7 frentes)
+
+Baseado nas notas de regras, dinheiro real, música, nichos e ferramentas. O infantil e os impostos ainda estão
+chegando, e o dossiê final pode mudar este parecer.
+
+1. **"Monetizar em 30 a 60 dias" e "R$ 50 mil no 5º mês" não se sustentam.** Não achamos nenhum caso verificado de
+   entrada no programa de monetização em menos de 90 dias; os que existem são relato ou propaganda de curso. R$ 50
+   mil/mês (US$ 9.020 pela PTAX de 27/11/2026) pedem uns 9 milhões de views longas por mês em português, ou 1,8
+   milhão em inglês com público dos EUA. Isso é cerca de 100 vezes o primeiro mês típico de um canal pequeno recém-
+   monetizado (uns US$ 88). Quem ganha garantido no "canal dark" é quem vende o curso.
+2. **A régua sobe em 01/02/2027.** Canal novo passa a precisar de 1.000 inscritos e **8.000 horas** em 12 meses (ou
+   20 milhões de views de Shorts em 90 dias); hoje são 4.000 horas. Um canal aberto agora não chega à régua antiga a
+   tempo. O primeiro degrau (500 inscritos) não muda, mas só libera apoio de fãs e loja, não anúncios.
+3. **O YouTube está derrubando "IA em série".** Em jan/2026 saíram do ar canais de IA com milhões de inscritos (spam,
+   conteúdo inautêntico e personagem dos outros). Usar IA é permitido; o que cai é vídeo genérico, feito em molde e em
+   volume, ou com personagem e marca alheios.
+4. **Infantil é o pior caminho para começar.** O RPM do conteúdo infantil é uns 86% menor (mediana de US$ 0,33 contra
+   US$ 2,30 no geral), e o conteúdo infantil feito com IA é a área mais vigiada de 2026: investigação do NYT e carta de
+   230 especialistas pedindo banir IA do YouTube Kids.
+5. **Música feita só com IA não é terreno firme.** A Suno voltou a ser processada pelas gravadoras (set/2026), faixa
+   100% IA não tem proteção autoral, as distribuidoras travam o Content ID para IA e o streaming rotula e esconde.
+6. **O caminho mais forte até aqui:** um canal de explicação visual (ciência, tecnologia, dados, mapas) em
+   **inglês**, com faixas de áudio em português e espanhol. Os visuais seriam gerados por **código**, que é a força da
+   Renderiza; a IA entra como acelerador, com direção humana e ponto de vista próprio. Educação e ciência têm o maior
+   RPM medido (mediana de US$ 10,22), e o formato é o que o YouTube premia e o mais difícil de copiar (modelo Primer,
+   3Blue1Brown, Sebastian Lague). Prazo realista: de 12 a 18 meses e mais de 50 vídeos.
+
 ## Andamento
 
-- **30/11/2026:** investigação aberta. As 7 frentes estão em pesquisa; depois vem o debate e o dossiê.
+- **30/11/2026:** investigação aberta. 5 das 7 frentes prontas (as de infantil e impostos pararam no limite de uso
+  e foram retomadas). Parecer preliminar acima. Depois vem o debate e o dossiê.
 
 ## Decisões do Kaue
 
