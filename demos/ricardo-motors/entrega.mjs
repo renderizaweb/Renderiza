@@ -95,7 +95,16 @@ export function versaoDeEntrega(demo) {
   // ---------- o script da página ----------
   h = trocar(h, "const msg=c=>`Olá, Ricardo! Tenho interesse no ${nome(c)} ${c.ano} (${brl(c.preco)}) que vi no seu site.`;",
     `const SITE=${JSON.stringify("https://" + DOMINIO)};\nconst linkDo=c=>SITE+"/#carro-"+c.id;\n` +
-    "const msg=c=>`Olá, Ricardo! Tenho interesse neste carro do seu site:\\n*${nome(c)} ${c.ano}*${c.preco?` · ${brl(c.preco)}`:\"\"}\\n${linkDo(c)}\\nAinda está disponível?`;\nconst ftm=c=>c.fm&&c.fm.length?c.fm:fts(c);\nlet DO_PAINEL=false,ABERTO=null;");
+    "const msg=c=>`Olá, Ricardo! Tenho interesse ${c.veiculo==='moto'?'nesta moto':'neste carro'} do seu site:\\n*${nome(c)} ${c.ano}*${c.preco?` · ${brl(c.preco)}`:\"\"}\\n${linkDo(c)}\\nAinda está disponível?`;\nconst ftm=c=>c.fm&&c.fm.length?c.fm:fts(c);\nlet DO_PAINEL=false,ABERTO=null;");
+  // ---------- motos (01/12/2026): misturadas com os carros, com os filtros Carros e Motos quando houver moto ----------
+  // Só com carro (hoje), o site fica igual: os chips novos não aparecem e todo texto segue "carro". Só com moto, o chip
+  // Motos também some (seria igual ao Todos).
+  h = trocar(h, '["todos","Todos",()=>true],', '["todos","Todos",()=>true],["carros","Carros",c=>c.veiculo!=="moto"],["motos","Motos",c=>c.veiculo==="moto"],');
+  h = trocar(h, 'const n=CARROS.filter(f).length;', 'const n=(id==="carros"&&!CARROS.some(c=>c.veiculo==="moto"))||(id==="motos"&&CARROS.every(c=>c.veiculo==="moto"))?0:CARROS.filter(f).length;');
+  h = trocar(h, '<span>${comb(c)}</span></div>', '<span>${c.veiculo==="moto"&&c.cil?c.cil+" cc":comb(c)}</span></div>');
+  h = trocar(h, 'const ft=[["Ano",c.ano],', 'const ft=c.veiculo==="moto"?[["Ano",c.ano],["Quilometragem",kmf(c.km)],["Cilindrada",c.cil?c.cil+" cc":""],["Estilo",c.estilo],["Marchas",c.marchas],["Partida",c.partida],["Refrigeração",c.refrig],["Freios",c.freios],["Alimentação",c.alim],["Motor",c.motor],["Combustível",c.combustivel],["Cor",c.cor],["Final da placa",c.placa],["IPVA pago",c.ipva?"Sim":""],["Licenciado",c.licenciado?"Sim":""],["Aceita troca",c.troca?"Sim":""],["Revisões na concessionária",c.revisoes?"Sim":""],["Único dono",c.unico?"Sim":""],["Garantia de fábrica",c.garantia?"Sim":""]].filter(x=>x[1]):[["Ano",c.ano],');
+  h = trocar(h, '<h4>Sobre este carro</h4>', '<h4>Sobre ${c.veiculo==="moto"?"esta moto":"este carro"}</h4>');
+  h = trocar(h, 'Nenhum carro com esse filtro agora.', 'Nenhum ${CARROS.some(c=>c.veiculo==="moto")?"veículo":"carro"} com esse filtro agora.');
   h = trocar(h, 'data-wa="Olá, Ricardo! Quero agendar uma visita para ver o ${nome(c)} ${c.ano}."', 'data-wa="Olá, Ricardo! Quero agendar uma visita para ver o *${nome(c)} ${c.ano}*:\\n${linkDo(c)}"');
   h = trocar(h, 'data-wa="Olá, Ricardo! Quero simular a troca ou o financiamento do ${nome(c)} ${c.ano}."', 'data-wa="Olá, Ricardo! Quero simular a troca ou o financiamento do *${nome(c)} ${c.ano}*:\\n${linkDo(c)}"');
   h = trocar(h, 'data-wa="Olá, Ricardo! Pode me mandar mais fotos e um vídeo do ${nome(c)} ${c.ano}?"', 'data-wa="Olá, Ricardo! Pode me mandar mais fotos e um vídeo do *${nome(c)} ${c.ano}*?\\n${linkDo(c)}"');
@@ -185,6 +194,7 @@ const CAPA0=HL;
 const doPainel=i=>{const c=i.campos||{},tags=[...(i.selos||[])];if(c.blindado&&!tags.includes("Blindado"))tags.push("Blindado");if(c.combustivel==="Híbrido"&&!tags.includes("Híbrido"))tags.push("Híbrido");if(c.combustivel==="Diesel"&&!tags.includes("Diesel"))tags.push("Diesel");if(i.situacao==="reservado")tags.unshift("Reservado");
  return {id:i.id,destaque:!!i.destaque,marca:c.marca||"",modelo:c.modelo||"",versao:String(c.versao||"").toUpperCase(),ano:c.ano_fab&&c.ano_modelo?c.ano_fab+"/"+c.ano_modelo:String(c.ano_modelo||c.ano_fab||""),km:Number(c.km)||0,preco:i.preco||null,tipo:c.carroceria||"",
   combustivel:c.combustivel,cambio:c.cambio,carroceria:c.carroceria,cor:c.cor,placa:c.placa,ipva:c.ipva,licenciado:c.licenciado,troca:c.troca,revisoes:c.revisoes,unico:c.unico_dono,garantia:c.garantia,descricao:i.descricao,opcionais:c.opcionais||[],tags,
+  veiculo:c.tipo==="moto"?"moto":"carro",cil:Number(c.cilindrada)||0,estilo:c.estilo||"",marchas:c.marchas||"",partida:c.partida||"",refrig:c.refrigeracao||"",freios:c.freios||"",alim:c.alimentacao||"",motor:c.motor||"",
   f:(i.fotos||[]).map(x=>x.url),fm:(i.fotos||[]).map(x=>x.mini)}};
 // sem preço (a reserva), as ordens por preço saem do "Ordenar"
 function ordensDePreco(){$$('#ordem option[value="maior"],#ordem option[value="menor"]').forEach(o=>{o.hidden=o.disabled=!DO_PAINEL});if(!DO_PAINEL&&/maior|menor/.test($("#ordem").value))$("#ordem").value="rel"}

@@ -1,0 +1,121 @@
+# Anúncios de moto da WebMotors como chegam colados (01/12/2026; reais, sem o nome e o telefone dos vendedores).
+# Cada anúncio vem separado por uma linha "=====" (o teste corta). O primeiro: copiado como lista ("* Cidade").
+[Ajuda e suporte](https://ajuda.webmotors.com.br/hc/pt-br)
+BMW S 1000 RR M
+
+* Cidade
+Osasco - SP
+* Ano
+2024/2025
+* Marchas
+6
+* Quilometragem
+5.600
+* Tipo de motor
+4 Tempos
+* Cor
+Verde-Prata
+* Refrigeração
+líquida
+* Estilo
+Esportiva
+* Cilindrada
+1000
+* Partida
+elétrica
+* Freio dianteiro /traseiro
+disco/disco
+* Alimentação
+Injeção Eletrônica
+
+Sobre esta moto
+Muito nova, quase 0 km. Par de pneus novos; revisão feita por tempo.
+Denunciar anúncio do veículo
+Itens de veículo
+
+* ABS
+* Amortecedor de direção
+* Computador de bordo
+* Alarme
+* Escapamento esportivo
+* GPS
+* Contra peso no guidon
+* 
+
+Sobre o vendedor
+Vendedor
+Osasco, SP
+Pessoa Física
+Compare os preços
+Valor anunciadoR$ 119.900
+WebmotorsR$ 129.345
+Valor médio de carros iguais a este
+fipeR$ 127.696
+Valor desta moto
+=====
+YAMAHA XMAX ABS
+Cidade
+Campo Limpo Paulista - SP
+Ano
+2022/2023
+Marchas
+automático
+Quilometragem
+52.000
+Tipo de motor
+4 Tempos
+Cor
+Verde-Preto
+Refrigeração
+líquida
+Estilo
+Scooter
+Cilindrada
+250
+Partida
+elétrica
+Freio dianteiro /traseiro
+disco/disco
+Alimentação
+Injeção Eletrônica
+Denunciar anúncio do veículo
+Itens de veículo
+ABS
+Sobre o vendedor
+Vendedor
+Compare os preços
+Valor anunciado
+R$ 26.900
+=====
+KAWASAKI NINJA ZX-10R ABS
+BLACK FEIRÃO
+BLACK FEIRÃO
+Cidade
+São Paulo - SP
+Ano
+2026/2027
+Marchas
+6
+Quilometragem
+0
+Tipo de motor
+4 Tempos
+Cor
+Refrigeração
+líquida
+Estilo
+Esportiva
+Cilindrada
+998
+Partida
+elétrica
+Freio dianteiro /traseiro
+disco/disco
+Alimentação
+Injeção Eletrônica
+Sobre os diferenciais do anúncio
+Videochamada
+Sobre o vendedor
+Valor anunciadoR$ 134.990
+WebmotorsR$ 135.590
+fipeR$ 137.885

@@ -1258,3 +1258,7 @@ button.rz-horario:focus-visible{outline:none;box-shadow:var(--rz-foco)}
 .et-mudou b{font-weight:600;color:var(--rz-tinta)}
 .et-trazer-painel .rz-alerta{margin:0}
 .rz-ms-quadro--itens{margin-top:var(--rz-4)}
+
+/* Estoque: carro ou moto (01/12/2026). O seletor no topo do item novo e a etiqueta "Moto" na lista. */
+.et-tipo .rz-segmentos { max-width: 260px; }
+.et-moto { margin-left: 6px; font-size: .6875rem; vertical-align: 1px; }

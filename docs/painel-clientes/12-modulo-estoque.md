@@ -105,6 +105,30 @@ da lista que põem no site ("Pôr no site", "Voltar a vender", "Reservar") pedem
 "Sem foto"; e a API (`/api/publico/estoque/<código>`) e a prévia ao lado não mandam ao site carro sem foto, nem os
 antigos (`semFotoNoSite` em `esquemas.js`).
 
+### Motos (01/12/2026; ainda não publicado)
+
+Pedido da Ricardo Motors: vender motos também, sem atrapalhar os carros. Como na WebMotors, o tipo vem antes, mas sem
+passo a mais.
+
+- **Painel:** o item novo do nicho automotivo começa com **"O que vai anunciar: Carro | Moto"**, já em Carro (para carro,
+  nada muda). Em Moto, a ficha troca na hora, sem perder o que serve nas duas (marca, modelo, anos, km, cor, placa,
+  os sim/não): saem carroceria, câmbio e blindado; entram cilindrada, estilo, marchas, partida, refrigeração, freios,
+  alimentação e tipo de motor (a ficha da WebMotors), todos opcionais, e os opcionais de moto (os itens que a WebMotors
+  mostra: ABS, computador de bordo, alarme, GPS, amortecedor de direção, escapamento esportivo, contra peso no guidon,
+  e os comuns em moto de alto valor). A moto salva abre como moto (sem a escolha) e tem a etiqueta "Moto" na lista.
+- **Dados:** a moto guarda `campos.tipo = "moto"`; o carro não guarda tipo nenhum (os de antes ficam iguais). Sem
+  mudança no banco nem na API. A ficha da moto é `ESQUEMAS.automotivo.moto` (`variante()` em `esquemas.js`).
+- **Trazer do anúncio:** a ficha de moto (cilindrada, estilo…) faz do item uma moto, e a gaveta troca sozinha; o link de
+  moto (`/comprar/<marca>/<modelo>/<cc>cc/<ano>/<id>`) também. Valem para carro também: campo vazio no anúncio não pega
+  o rótulo seguinte; nome com selo no meio ("BLACK FEIRÃO"); preço colado no rótulo ("Valor anunciadoR$ …"); texto
+  copiado como lista ("* Cidade"). Testes com quatro anúncios reais: `test/fixtures/anuncio-webmotors-moto.txt`.
+- **Site** (`demos/ricardo-motors/entrega.mjs`): carros e motos misturados; os chips **Carros** e **Motos** só aparecem
+  com os dois tipos no estoque (só carros: o site é o mesmo de antes, conferido pixel a pixel); no cartão, a cilindrada
+  no lugar do combustível; na página da moto, a ficha de moto (sem o "Automático" que o carro sem câmbio ganha); "Sobre
+  esta moto", "nesta moto" no WhatsApp.
+- **Testes:** `test/webmotors.test.mjs` e `test/fluxos/motos.fluxo.mjs` (no STG: novo em Carro como sempre, trocar para
+  Moto, colar o anúncio de moto, a moto salva, o carro continua sem tipo, o celular).
+
 ### Trazer do anúncio da WebMotors (26/11/2026)
 
 Pedido da Renderiza: não digitar de novo o carro que já está anunciado. A WebMotors **recusa leitura automática** da

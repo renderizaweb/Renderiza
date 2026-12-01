@@ -68,3 +68,40 @@ test("o quadro do vendedor não vira item, mesmo sem o 'Sobre o vendedor' na col
   assert.match(r.descricao, /Itens: Bluetooth, Sensor de ponto cego\.$/);
   assert.deepEqual(r.campos.opcionais, ["Teto solar", "Bancos de couro", "Câmera 360", "Faróis de LED", "Chave presencial"]);
 });
+
+const MOTOS = readFileSync(new URL("./fixtures/anuncio-webmotors-moto.txt", import.meta.url), "utf8").split("\n").filter(l => !l.startsWith("#")).join("\n").split("=====");
+
+test("moto (01/12/2026): a ficha de moto vira moto, com a cilindrada, o estilo e os itens; o resto vai para a descrição", () => {
+  const bmw = lerAnuncio(MOTOS[0]);
+  assert.equal(bmw.tipo, "anuncio");
+  assert.deepEqual(bmw.campos, {
+    tipo: "moto", marca: "BMW", modelo: "S 1000 RR M", ano_fab: 2024, ano_modelo: 2025, km: 5600, cor: "Verde-Prata",
+    cilindrada: 1000, marchas: "6", motor: "4 tempos", refrigeracao: "Líquida", partida: "Elétrica", freios: "Disco/disco", alimentacao: "Injeção eletrônica", estilo: "Esportiva",
+    opcionais: ["ABS", "Amortecedor de direção", "Computador de bordo", "Alarme", "Escapamento esportivo", "GPS", "Contra peso no guidon"],
+  });
+  assert.equal(bmw.preco, 119900, "o Valor anunciado colado na mesma linha");
+  assert.match(bmw.descricao, /^Muito nova, quase 0 km\./);
+  assert.deepEqual(bmw.semCaixa, [], "o marcador sozinho no fim da lista não vira item");
+  assert.doesNotMatch(bmw.descricao, /Itens:/);
+  const xmax = lerAnuncio(MOTOS[1]);
+  assert.equal(xmax.campos.tipo, "moto");
+  assert.equal(xmax.campos.marchas, "Automático");
+  assert.equal(xmax.campos.estilo, "Scooter");
+  assert.equal(xmax.campos.cilindrada, 250);
+  assert.deepEqual(xmax.campos.opcionais, ["ABS"]);
+  assert.equal(xmax.preco, 26900);
+  const ninja = lerAnuncio(MOTOS[2]);
+  assert.equal(ninja.campos.marca, "Kawasaki", "o selo no meio não atrapalha");
+  assert.equal(ninja.campos.modelo, "NINJA ZX-10R ABS".replace("NINJA", "Ninja"));
+  assert.equal(ninja.campos.cor, undefined, "cor vazia no anúncio: não pega o rótulo seguinte");
+  assert.equal(ninja.campos.refrigeracao, "Líquida");
+  assert.equal(ninja.preco, 134990);
+  for (const m of [bmw, xmax, ninja]) for (const k of ["cambio", "carroceria", "blindado"]) assert.equal(m.campos[k], undefined, k + " não é de moto");
+});
+
+test("moto: o link (com a cilindrada no lugar da versão)", () => {
+  assert.deepEqual(lerLink("https://www.webmotors.com.br/comprar/ducati/scrambler-icon/801cc/2016/2908491").campos,
+    { tipo: "moto", marca: "Ducati", modelo: "Scrambler Icon", cilindrada: 801, ano_fab: 2016, ano_modelo: 2016 });
+  assert.equal(lerLink("https://www.webmotors.com.br/comprar/kawasaki/ninja-zx-10r-abs/998cc/2026-2027/3124964").campos.ano_modelo, 2027);
+  assert.equal(lerLink("https://www.webmotors.com.br/comprar/bmw/x1/20-turbo/4-portas/2022/1").campos.tipo, undefined, "o de carro segue sem tipo");
+});

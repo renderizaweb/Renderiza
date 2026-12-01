@@ -12,7 +12,7 @@ import { abrirGaveta, abrirFolha, confirmar } from "../../ui/gaveta.js";
 import { chips, ligarChips } from "../../ui/filtros.js";
 import { vazio } from "../../ui/estados.js";
 import { moeda, lerValor } from "../../ui/formatos.js";
-import { ESQUEMAS, SITUACOES, situacao, camposDe, semFotoNoSite, limparOpcionais } from "./esquemas.js";
+import { ESQUEMAS, SITUACOES, situacao, camposDe, semFotoNoSite, limparOpcionais, variante } from "./esquemas.js";
 import { criarLoja, urlDaFoto, paraOSite } from "./loja.js";
 import { enderecoDoSite } from "../meu-site/conteudo.js";
 import { lerAnuncio } from "./webmotors.js";
@@ -22,8 +22,11 @@ const TELAS = { celular: 390, computador: 1280 };
 const nomeDoErro = e => (e && e.message && !/fetch|network|JWT|PGRST/i.test(e.message) ? e.message : "Não deu certo. Confira a internet e tente de novo.");
 
 /** O que o formulário vira no item (os campos do nicho já no tipo certo), ou o erro para mostrar. */
-export function lerItem(esquema, d, loja = "") {
+export function lerItem(esquemaBase, d, loja = "") {
+  // a moto usa a ficha dela e guarda campos.tipo = "moto"; o carro, a de sempre, sem tipo (01/12/2026)
+  const esquema = variante(esquemaBase, d.tipo);
   const campos = {};
+  if (esquema !== esquemaBase) campos.tipo = "moto";
   for (const c of camposDe(esquema)) {
     if (c.tipo === "simnao") campos[c.id] = !!d[c.id];
     else if (c.tipo === "marcar") campos[c.id] = limparOpcionais([].concat(d[c.id] || []), loja);
@@ -128,7 +131,7 @@ export async function montar(el, { banco, conta, nicho, pode, avisar }) {
       ...SITUACOES.map(s => ({ valor: s.valor, rotulo: s.plural, quantos: quantos(s.valor) })).filter(o => o.quantos || o.valor === "disponivel")];
     filtros.innerHTML = chips({ rotulo: "Filtrar por situação", opcoes, ativo: filtro });
   }
-  const casa = (i, q) => !q || [esquema.titulo(i.campos), esquema.linha(i.campos), esquema.resumo(i.campos), i.codigo_interno].join(" ").toLowerCase().includes(q);
+  const casa = (i, q) => !q || [esquema.titulo(i.campos), esquema.linha(i.campos), esquema.resumo(i.campos), i.codigo_interno, i.campos && i.campos.tipo === "moto" ? "moto" : ""].join(" ").toLowerCase().includes(q);
   function desenharLista() {
     const q = busca.trim().toLowerCase();
     const itens = loja.listar().filter(i => (filtro === "todos" || i.situacao === filtro) && casa(i, q));
@@ -143,7 +146,7 @@ export async function montar(el, { banco, conta, nicho, pode, avisar }) {
       return `<div class="rz-linha et-linha${s.noSite ? "" : " et-linha--fora"}" data-id="${escapar(i.id)}" role="button" tabindex="0" aria-label="${edita ? "Editar" : "Ver"} ${escapar(titulo)}">
         ${foto ? `<img class="et-mini" src="${escapar(urlDaFoto(foto))}" alt="" loading="lazy" decoding="async">` : `<span class="et-mini et-mini--vazia">${icone("camera", { tamanho: 20 })}</span>`}
         <span class="rz-linha-texto">
-          <span class="rz-linha-titulo"><b>${escapar(titulo)}</b>${i.destaque ? `<span class="et-estrela" title="Destaque">${icone("estrela", { tamanho: 14 })}</span>` : ""}</span>
+          <span class="rz-linha-titulo"><b>${escapar(titulo)}</b>${i.campos && i.campos.tipo === "moto" ? '<span class="rz-etiqueta et-moto">Moto</span>' : ""}${i.destaque ? `<span class="et-estrela" title="Destaque">${icone("estrela", { tamanho: 14 })}</span>` : ""}</span>
           <small>${escapar(esquema.resumo(i.campos) || esquema.linha(i.campos))}</small>
           <span class="et-preco-linha"><b>${i.preco != null ? moeda(i.preco) : "Sob consulta"}</b>${s.valor !== "disponivel" ? `<span class="rz-etiqueta${s.etiqueta ? " rz-etiqueta--" + s.etiqueta : ""}">${s.rotulo}</span>` : ""}${foto ? "" : `<span class="rz-etiqueta rz-etiqueta--alerta">Sem foto${s.noSite ? " · fora do site" : ""}</span>`}</span>
         </span>
@@ -204,7 +207,7 @@ export async function montar(el, { banco, conta, nicho, pode, avisar }) {
       <div class="et-trazer-topo">
         <span class="et-trazer-icone" aria-hidden="true">${icone(novo ? "importar" : "trocar", { tamanho: 20 })}</span>
         <span class="et-trazer-texto">${novo
-          ? `<b>Já anunciou este ${ITEM} na WebMotors?</b><small>Traga os dados do anúncio com 3 teclas. Você só confere e põe as fotos.</small>`
+          ? `<b>Já anunciou <span data-este-item>este ${ITEM}</span> na WebMotors?</b><small>Traga os dados do anúncio com 3 teclas. Você só confere e põe as fotos.</small>`
           : `<b>Mudou alguma coisa no anúncio da WebMotors?</b><small>Cole a página do anúncio e o que está aqui é trocado pelo que está lá. Você confere antes de salvar.</small>`}</span>
         <button class="rz-botao" type="button" data-trazer-abrir aria-expanded="false" aria-controls="et-trazer-painel">${novo ? "Trazer do anúncio" : "Atualizar pelo anúncio"}</button>
       </div>
@@ -243,7 +246,10 @@ export async function montar(el, { banco, conta, nicho, pode, avisar }) {
       if (el) piscar(el);
     };
     const sn = v => (v ? "Sim" : "Não");
-    for (const c of camposDe(esquema)) {
+    // item novo: o anúncio diz se é carro ou moto, e a gaveta troca sozinha (01/12/2026)
+    if (form.trocarTipo && form.querySelector('input[type="radio"][name="tipo"]')) form.trocarTipo(r.campos && r.campos.tipo === "moto" ? "moto" : "carro");
+    const tipoDoForm = (form.querySelector('input[name="tipo"]:checked') || form.querySelector('input[type="hidden"][name="tipo"]') || {}).value;
+    for (const c of camposDe(variante(esquema, tipoDoForm))) {
       const veio = c.id in r.campos;
       if (c.tipo === "simnao") {
         if (!veio && !(trocar && r.achou && r.achou.ficha)) continue;
@@ -388,18 +394,27 @@ export async function montar(el, { banco, conta, nicho, pode, avisar }) {
     const tiradas = []; // as que já estavam salvas e saíram: apagadas depois de salvar
     let enviando = 0, salvo = false;
     const trazer = edita && conta.nicho === "automotivo" && noComputador();
+    // Carro ou moto (01/12/2026). No item novo, a escolha fica no topo, já em Carro (para carro, nada muda; o anúncio
+    // colado troca sozinho); a moto que já existe guarda o tipo num campo escondido. Os campos são os da ficha da vez.
+    let tipo = i.campos && i.campos.tipo === "moto" ? "moto" : "carro";
+    const escolheTipo = !!esquema.moto && edita && novo;
+    const oItem = t => (t === "moto" ? "a moto" : `o ${ITEM}`);
+    const sobreO = t => (t === "moto" ? "Sobre esta moto" : "Sobre este " + ITEM);
+    const htmlDosGrupos = (v, valores) => v.grupos.map(g => `<section class="et-bloco"><h3 class="rz-titulo-3">${escapar(g.titulo)}</h3><div class="et-campos">${g.campos.map(c =>
+      `<div class="${c.meio ? "et-meio" : "et-inteiro"}">${campo(c, valores[c.id], !edita)}</div>`).join("")}</div></section>`).join("");
     const corpo = `<form class="rz-pilha et-form" novalidate data-form>
+      ${escolheTipo ? `<div class="rz-campo et-tipo"><span class="rz-rotulo">O que vai anunciar</span>${segmentos({ nome: "tipo", rotulo: "Carro ou moto", opcoes: [{ valor: "carro", rotulo: "Carro" }, { valor: "moto", rotulo: "Moto" }], valor: tipo })}</div>`
+        : tipo === "moto" ? '<input type="hidden" name="tipo" value="moto">' : ""}
       ${trazer ? blocoTrazer(novo) : ""}
-      <section class="et-bloco"><h3 class="rz-titulo-3">Fotos</h3><p class="rz-texto-3">A primeira é a capa. Do celular, dá para tirar na hora. Sem foto, o ${ITEM} não vai ao site.</p><div class="et-fotos" data-fotos></div>
-        <p class="rz-alerta rz-alerta--aviso" data-sem-foto role="alert" hidden>${icone("camera", { tamanho: 18 })}<span>Ponha pelo menos uma foto: sem foto, o ${ITEM} fica em branco no site. Para terminar depois, escolha <b>Oculto</b> em "No site" e salve.</span></p></section>
-      ${esquema.grupos.map(g => `<section class="et-bloco"><h3 class="rz-titulo-3">${escapar(g.titulo)}</h3><div class="et-campos">${g.campos.map(c =>
-        `<div class="${c.meio ? "et-meio" : "et-inteiro"}">${campo(c, i.campos[c.id], !edita)}</div>`).join("")}</div></section>`).join("")}
+      <section class="et-bloco"><h3 class="rz-titulo-3">Fotos</h3><p class="rz-texto-3">A primeira é a capa. Do celular, dá para tirar na hora. Sem foto, <span data-o-item>${oItem(tipo)}</span> não vai ao site.</p><div class="et-fotos" data-fotos></div>
+        <p class="rz-alerta rz-alerta--aviso" data-sem-foto role="alert" hidden>${icone("camera", { tamanho: 18 })}<span>Ponha pelo menos uma foto: sem foto, <span data-o-item>${oItem(tipo)}</span> fica em branco no site. Para terminar depois, escolha <b>Oculto</b> em "No site" e salve.</span></p></section>
+      <div data-grupos style="display:contents">${htmlDosGrupos(variante(esquema, tipo), i.campos)}</div>
       <section class="et-bloco"><h3 class="rz-titulo-3">Preço e selos</h3><div class="et-campos">
         <div class="et-meio">${campoTexto({ id: "et-preco", nome: "preco", rotulo: "Preço (R$)", valor: i.preco != null ? Number(i.preco).toLocaleString("pt-BR") : "", teclado: "decimal", ajuda: "Vazio: aparece \"sob consulta\"" })}</div>
         <div class="et-meio">${campoTexto({ id: "et-preco-antes", nome: "preco_antes", rotulo: "Preço anterior (R$)", valor: i.preco_antes ? Number(i.preco_antes).toLocaleString("pt-BR") : "", teclado: "decimal", opcional: true, ajuda: "Para mostrar que baixou" })}</div>
         <div class="et-inteiro"><fieldset class="rz-campo"><legend class="rz-rotulo">Selos</legend><div class="et-marcar">${esquema.selos.map(s =>
           `<label><input type="checkbox" name="selos" value="${escapar(s)}"${(i.selos || []).includes(s) ? " checked" : ""}><span>${escapar(s)}</span></label>`).join("")}</div></fieldset></div>
-        <div class="et-inteiro">${campoArea({ id: "et-descricao", nome: "descricao", rotulo: "Sobre este " + ITEM, valor: i.descricao || "", opcional: true, linhas: 4 })}</div>
+        <div class="et-inteiro">${campoArea({ id: "et-descricao", nome: "descricao", rotulo: sobreO(tipo), valor: i.descricao || "", opcional: true, linhas: 4 })}</div>
       </div></section>
       <section class="et-bloco"><h3 class="rz-titulo-3">No site</h3>
         <div class="rz-campo"><span class="rz-rotulo">Situação</span>${segmentos({ nome: "situacao", rotulo: "Situação", opcoes: SITUACOES.map(s => ({ valor: s.valor, rotulo: s.rotulo })), valor: i.situacao })}</div>
@@ -416,6 +431,31 @@ export async function montar(el, { banco, conta, nicho, pode, avisar }) {
     });
     g.el.classList.add("et-gaveta");
     const caixaFotos = g.corpo.querySelector("[data-fotos]"), form = g.corpo.querySelector("[data-form]"), erro = g.corpo.querySelector("[data-erro]");
+    // trocar entre carro e moto: os campos da outra ficha, com o que já foi escrito e serve nas duas (marca, anos, km…)
+    const caixaGrupos = form.querySelector("[data-grupos]");
+    form.trocarTipo = novoTipo => {
+      if (!escolheTipo || !caixaGrupos || novoTipo === tipo) return;
+      const agora = lerFormulario(form);
+      tipo = novoTipo;
+      const v = variante(esquema, tipo), valores = {};
+      for (const c of camposDe(v)) {
+        if (!(c.id in agora)) continue;
+        let x = agora[c.id];
+        if (c.tipo === "marcar") x = [].concat(x || []).filter(o => c.opcoes.includes(o));
+        else if (c.tipo === "lista" && !c.opcoes.includes(x)) x = "";
+        valores[c.id] = x;
+      }
+      caixaGrupos.innerHTML = htmlDosGrupos(v, valores);
+      const radio = form.querySelector(`input[type="radio"][name="tipo"][value="${tipo}"]`);
+      if (radio) radio.checked = true;
+      form.querySelectorAll("[data-o-item]").forEach(x => { x.textContent = oItem(tipo); });
+      g.corpo.querySelectorAll("[data-este-item]").forEach(x => { x.textContent = tipo === "moto" ? "esta moto" : "este " + ITEM; });
+      const rotulo = form.querySelector('label[for="et-descricao"] > span');
+      if (rotulo && rotulo.firstChild) rotulo.firstChild.textContent = sobreO(tipo) + " ";
+      const h = g.el.querySelector(".rz-janela-titulos h2");
+      if (h) h.textContent = tipo === "moto" ? v.novo : novoRotulo;
+    };
+    form.addEventListener("change", e => { if (e.target.type === "radio" && e.target.name === "tipo") form.trocarTipo(e.target.value); });
     if (!edita) form.querySelectorAll("input, select, textarea, button").forEach(x => { x.disabled = true; });
     if (trazer) ligarTrazer(g, form, { novo, temFotos: () => fotos.length > 0 });
     const avisoSemFoto = g.corpo.querySelector("[data-sem-foto]");

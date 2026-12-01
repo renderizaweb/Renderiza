@@ -82,7 +82,46 @@ export const ESQUEMAS = {
     linha: c => c.versao || "",
     resumo: c => {
       const anos = c.ano_fab && c.ano_modelo ? `${c.ano_fab}/${c.ano_modelo}` : c.ano_modelo || c.ano_fab || "";
-      return [anos, num(c.km) != null ? `${milhar(c.km)} km` : ""].filter(Boolean).join(" · ");
+      return [anos, num(c.km) != null ? `${milhar(c.km)} km` : "", c.tipo === "moto" && num(c.cilindrada) ? `${num(c.cilindrada)} cc` : ""].filter(Boolean).join(" · ");
+    },
+    // A moto (01/12/2026): a mesma revenda, outra ficha (a da WebMotors). O item guarda campos.tipo = "moto"; carro não
+    // guarda tipo nenhum (os de antes ficam como estão). Ver variante().
+    moto: {
+      item: "moto", itens: "motos", umItem: "uma moto", novo: "Nova moto",
+      grupos: [
+        { titulo: "A moto", campos: [
+          { id: "marca", rotulo: "Marca", tipo: "texto", obrigatorio: true, sugerir: true, placeholder: "Ex.: Kawasaki" },
+          { id: "modelo", rotulo: "Modelo", tipo: "texto", obrigatorio: true, sugerir: true, placeholder: "Ex.: Ninja ZX-10R ABS" },
+          { id: "versao", rotulo: "Versão", tipo: "texto", placeholder: "Opcional", largo: true },
+          { id: "ano_fab", rotulo: "Ano de fabricação", tipo: "numero", meio: true },
+          { id: "ano_modelo", rotulo: "Ano do modelo", tipo: "numero", meio: true },
+          { id: "km", rotulo: "Quilometragem", tipo: "numero", sufixo: "km", meio: true },
+          { id: "cilindrada", rotulo: "Cilindrada", tipo: "numero", sufixo: "cc", meio: true },
+          { id: "estilo", rotulo: "Estilo", tipo: "lista", opcoes: ["Street", "Naked", "Esportiva", "Trail", "Big Trail", "Custom", "Scooter", "Touring", "Off-road", "Ciclomotor"], meio: true },
+          { id: "cor", rotulo: "Cor", tipo: "texto", meio: true },
+          { id: "marchas", rotulo: "Marchas", tipo: "lista", opcoes: ["Automático", "4", "5", "6"], meio: true },
+          { id: "combustivel", rotulo: "Combustível", tipo: "lista", opcoes: ["Gasolina", "Flex", "Elétrico"], meio: true },
+          { id: "partida", rotulo: "Partida", tipo: "lista", opcoes: ["Elétrica", "Pedal", "Elétrica e pedal"], meio: true },
+          { id: "refrigeracao", rotulo: "Refrigeração", tipo: "lista", opcoes: ["Ar", "Líquida", "Ar e óleo"], meio: true },
+          { id: "freios", rotulo: "Freios (dianteiro/traseiro)", tipo: "lista", opcoes: ["Disco/disco", "Disco/tambor", "Tambor/tambor"], meio: true },
+          { id: "alimentacao", rotulo: "Alimentação", tipo: "lista", opcoes: ["Injeção eletrônica", "Carburador"], meio: true },
+          { id: "motor", rotulo: "Tipo de motor", tipo: "lista", opcoes: ["4 tempos", "2 tempos", "Elétrico"], meio: true },
+          { id: "placa", rotulo: "Final da placa", tipo: "texto", meio: true, maximo: 1 },
+        ] },
+        { titulo: "Procedência e documentos", campos: [
+          { id: "unico_dono", rotulo: "Único dono", ...SIM_NAO },
+          { id: "revisoes", rotulo: "Revisões na concessionária", ...SIM_NAO },
+          { id: "garantia", rotulo: "Garantia de fábrica", ...SIM_NAO },
+          { id: "ipva", rotulo: "IPVA pago", ...SIM_NAO },
+          { id: "licenciado", rotulo: "Licenciado", ...SIM_NAO },
+          { id: "troca", rotulo: "Aceita troca", ...SIM_NAO },
+        ] },
+        { titulo: "Opcionais", campos: [
+          // os itens de moto da WebMotors (anúncios reais de 01/12/2026) e os mais comuns em moto de alto valor
+          { id: "opcionais", rotulo: "Opcionais", tipo: "marcar", opcoes: ["ABS", "Controle de tração", "Modos de pilotagem", "Quickshifter", "Piloto automático",
+            "Computador de bordo", "Alarme", "GPS", "Amortecedor de direção", "Escapamento esportivo", "Contra peso no guidon", "Manopla aquecida", "Baú", "Protetor de motor"] },
+        ] },
+      ],
     },
   },
 
@@ -111,6 +150,13 @@ export const ESQUEMAS = {
 
 /** Todos os campos de um esquema, numa lista só. */
 export const camposDe = esquema => esquema.grupos.flatMap(g => g.campos);
+/**
+ * A ficha do item: a moto (campos.tipo = "moto") usa a variante dela; o resto (os carros, e todo nicho sem variante)
+ * usa o esquema como sempre. Vem com os textos (item, novo…) e as funções (título, resumo, selos) do esquema.
+ */
+export function variante(esquema, tipo) {
+  return tipo === "moto" && esquema && esquema.moto ? { ...esquema, ...esquema.moto } : esquema;
+}
 
 /** Os selos que o item mostra: os escolhidos e os que saem dos campos (Blindado). */
 export function selosDoItem(esquema, item) {

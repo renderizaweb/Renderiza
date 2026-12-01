@@ -13,8 +13,11 @@ const LIMITE_DESCRICAO = 3500;
 // as marcas mais vistas, na grafia de sempre (a WebMotors escreve "PORSCHE", "MERCEDES-BENZ"...)
 const MARCAS = ["Audi", "Aston Martin", "Bentley", "BMW", "BYD", "Caoa Chery", "Chery", "Chevrolet", "Chrysler", "Citroën", "Dodge", "Ferrari", "Fiat", "Ford",
   "GWM", "Haval", "Honda", "Hyundai", "JAC", "Jaguar", "Jeep", "Kia", "Lamborghini", "Land Rover", "Lexus", "Maserati", "McLaren", "Mercedes-Benz", "Mini",
-  "Mitsubishi", "Nissan", "Peugeot", "Porsche", "RAM", "Renault", "Rolls-Royce", "Subaru", "Suzuki", "Toyota", "Troller", "Volkswagen", "Volvo", "Zeekr"];
-const SIGLAS = new Set(["BMW", "BYD", "GWM", "JAC", "RAM", "GMC", "MG", "AMG", "GT", "GTS", "RS", "SUV", "TFSI", "TSI", "4X4", "AWD", "XC", "M"]);
+  "Mitsubishi", "Nissan", "Peugeot", "Porsche", "RAM", "Renault", "Rolls-Royce", "Subaru", "Suzuki", "Toyota", "Troller", "Volkswagen", "Volvo", "Zeekr",
+  // as de moto (01/12/2026)
+  "Aprilia", "Bajaj", "Benelli", "CFMoto", "Dafra", "Ducati", "Harley-Davidson", "Haojue", "Husqvarna", "Indian", "Kawasaki", "KTM",
+  "Kymco", "MV Agusta", "Piaggio", "Royal Enfield", "Shineray", "Triumph", "Vespa", "Voge", "Yamaha", "Zontes"];
+const SIGLAS = new Set(["BMW", "BYD", "GWM", "JAC", "RAM", "GMC", "MG", "AMG", "GT", "GTS", "RS", "SUV", "TFSI", "TSI", "4X4", "AWD", "XC", "M", "ABS", "RR", "KTM", "CFMOTO"]);
 
 /** "PORSCHE" → "Porsche"; "RANGE ROVER EVOQUE" → "Range Rover Evoque"; com número ou sigla curta fica como está ("330e", "X1", "GLC"). */
 function grafia(texto, conhecidos = []) {
@@ -75,18 +78,51 @@ const OPCIONAIS = [
   ["Rodas de liga leve", /rodas? de liga( leve)?/],
 ];
 
+/** Os itens de moto que têm caixa no painel (ESQUEMAS.automotivo.moto, "Opcionais"), com os nomes da WebMotors. */
+const OPCIONAIS_MOTO = [
+  ["ABS", /\babs\b/], ["Controle de tração", /controle de tracao/], ["Modos de pilotagem", /modos? de (pilotagem|conducao)/],
+  ["Quickshifter", /quick ?shift/], ["Piloto automático", /piloto automatico|controle de cruzeiro/], ["Computador de bordo", /computador de bordo/],
+  ["Alarme", /alarme/], ["GPS", /\bgps\b/], ["Amortecedor de direção", /amortecedor de direcao/], ["Escapamento esportivo", /escapamento/],
+  ["Contra peso no guidon", /contra ?pesos? (no|de) guid/], ["Manopla aquecida", /manopla/], ["Baú", /\bbau\b|bauleto|top ?case/],
+  ["Protetor de motor", /protetor de motor|slider|crash ?bar/],
+];
+/** Os valores da ficha da moto na grafia das listas do painel; o que não casar fica de fora. */
+const DA_MOTO = {
+  marchas: v => (/autom/.test(v) ? "Automático" : /^[456]$/.test(v) ? v : null),
+  motor: v => (/^4/.test(v) ? "4 tempos" : /^2/.test(v) ? "2 tempos" : /eletric/.test(v) ? "Elétrico" : null),
+  refrigeracao: v => (/oleo/.test(v) ? "Ar e óleo" : /liquid|agua/.test(v) ? "Líquida" : /^ar\b/.test(v) ? "Ar" : null),
+  partida: v => (/eletric/.test(v) && /pedal/.test(v) ? "Elétrica e pedal" : /eletric/.test(v) ? "Elétrica" : /pedal/.test(v) ? "Pedal" : null),
+  freios: v => ({ "disco/disco": "Disco/disco", "disco/tambor": "Disco/tambor", "tambor/tambor": "Tambor/tambor" })[v.replace(/\s+/g, "")] || null,
+  alimentacao: v => (/injec/.test(v) ? "Injeção eletrônica" : /carbur/.test(v) ? "Carburador" : null),
+  estilo: v => {
+    const nomes = { street: "Street", naked: "Naked", esportiva: "Esportiva", trail: "Trail", "big trail": "Big Trail", custom: "Custom", scooter: "Scooter",
+      touring: "Touring", "off-road": "Off-road", "off road": "Off-road", motocross: "Off-road", enduro: "Off-road", ciclomotor: "Ciclomotor" };
+    return nomes[v] || null;
+  },
+};
+
 // ---------- as partes da página ----------
 const ROTULOS = [
   ["todas as revisoes feitas pela concessionaria", "revisoes"], ["revisoes feitas pela concessionaria", "revisoes"], ["revisoes na concessionaria", "revisoes"],
   ["garantia de fabrica", "garantia"], ["final de placa", "placa"], ["final da placa", "placa"], ["aceita troca", "troca"], ["quilometragem", "km"],
   ["combustivel", "combustivel"], ["carroceria", "carroceria"], ["unico dono", "unico_dono"], ["licenciado", "licenciado"], ["ipva pago", "ipva"],
   ["blindado", "blindado"], ["cidade", "cidade"], ["cambio", "cambio"], ["ano", "anos"], ["cor", "cor"], ["km", "km"],
+  // a ficha da moto (01/12/2026)
+  ["tipo de motor", "motor"], ["marchas", "marchas"], ["refrigeracao", "refrigeracao"], ["estilo", "estilo"], ["cilindrada", "cilindrada"],
+  ["partida", "partida"], ["freio dianteiro /traseiro", "freios"], ["freio dianteiro / traseiro", "freios"], ["freio dianteiro/traseiro", "freios"],
+  ["alimentacao", "alimentacao"],
 ];
-const FIM_DA_FICHA = /^(sobre (os diferenciais|este carro|este veiculo)|itens d[eo] veiculo|videochamada|denunciar|compare os precos|simule)/;
+const ehRotulo = l => ROTULOS.some(([r]) => semAcento(l) === r);
+const FIM_DA_FICHA = /^(sobre (os diferenciais|este carro|este veiculo|esta moto)|itens d[eo] veiculo|videochamada|denunciar|compare os precos|simule)/;
 const PARECE_VERSAO = /\b\d\.\d\b|\b(v\d{1,2}|turbo|aut\.?|automatic[oa]|manual|flex|hibrido|eletrico|diesel|gasolina|pdk|tiptronic|cvt|4x4|awd|quattro|xdrive|4matic|cabine)\b/;
 
 function linhasDe(texto) {
-  return String(texto || "").replace(/\r/g, "").split(/\n/).map(l => l.replace(/ /g, " ").replace(/\s+/g, " ").trim()).filter(Boolean);
+  return String(texto || "").replace(/\r/g, "").split(/\n/).map(l => l.replace(/ /g, " ").replace(/\s+/g, " ").trim())
+    // copiado como lista ("* Cidade", "• ABS"): o marcador sai (01/12/2026)
+    .map(l => l.replace(/^[*•·](\s+|$)/, ""))
+    // o rótulo e o preço na mesma linha ("Valor anunciadoR$ 134.990", "fipeR$ 127.696"): em duas
+    .flatMap(l => { const m = l.match(/^(.*[A-Za-zÀ-ú])\s*(R\$\s*[\d.]+(?:,\d{2})?)$/); return m ? [m[1].trim(), m[2]] : [l]; })
+    .filter(Boolean);
 }
 
 /** Onde a ficha começa: a linha "Ano" seguida do ano (ou "Ano 2022/2022" na mesma linha); recua até "Cidade". */
@@ -110,7 +146,8 @@ function lerFicha(linhas, de) {
     if (k > de && FIM_DA_FICHA.test(s)) break;
     for (const [rotulo, campo] of ROTULOS) {
       if (achado[campo] !== undefined) continue;
-      if (s === rotulo && linhas[k + 1] !== undefined) { achado[campo] = linhas[k + 1]; k++; break; }
+      // valor vazio no anúncio (a "Cor" sem nada): a linha seguinte é outro rótulo, não o valor
+      if (s === rotulo && linhas[k + 1] !== undefined) { if (!ehRotulo(linhas[k + 1])) { achado[campo] = linhas[k + 1]; k++; } break; }
       if (s.startsWith(rotulo + " ") || s.startsWith(rotulo + ":")) { achado[campo] = linhas[k].slice(rotulo.length).replace(/^[\s:]+/, ""); break; }
     }
   }
@@ -118,6 +155,16 @@ function lerFicha(linhas, de) {
 }
 
 /** Marca, modelo e versão: as linhas logo antes da ficha (a versão é a que tem cara de versão: "2.0", "TURBO", "AUTOMÁTICO"…). */
+/** O nome da moto: a linha antes da ficha que começa por uma marca ("BMW S 1000 RR M"); selos no meio não atrapalham. */
+function lerTituloDaMoto(linhas, de) {
+  for (let k = de - 1; k >= Math.max(0, de - 8); k--) {
+    const l = linhas[k], s = semAcento(l);
+    const marca = MARCAS.filter(m => s === semAcento(m) || s.startsWith(semAcento(m) + " ")).sort((a, b) => b.length - a.length)[0];
+    if (marca && l.length <= 70) return { marca, modelo: l.slice(marca.length).trim() };
+  }
+  return {};
+}
+
 function lerTitulo(linhas, de) {
   for (let k = de - 1; k >= Math.max(0, de - 10); k--) {
     if (!PARECE_VERSAO.test(semAcento(linhas[k]))) continue;
@@ -160,10 +207,15 @@ function lerDepoisDe(linhas, inicio, fim, maximo = 80) {
 
 /** O endereço de um anúncio: /comprar/<marca>/<modelo>/<versão>/<n>-portas/<ano>[-<ano>]/<id>. */
 export function lerLink(texto) {
-  const m = String(texto || "").match(/webmotors\.com\.br\/comprar\/([a-z0-9-]+)\/([a-z0-9-]+)\/([a-z0-9-]+)\/\d+-portas\/(\d{4})(?:-(\d{4}))?\/(\d+)/i);
-  if (!m) return null;
   // no endereço tudo vem em minúsculas: "x1", "q5" voltam a "X1", "Q5" ("330e" fica)
   const palavras = s => s.split("-").map(p => (/^[a-z]+\d+[a-z]*$/.test(p) ? p.toUpperCase() : p)).join(" ");
+  // a moto: /comprar/<marca>/<modelo>/<cilindrada>cc/<ano>[-<ano>]/<id> (01/12/2026)
+  const moto = String(texto || "").match(/webmotors\.com\.br\/comprar\/([a-z0-9-]+)\/([a-z0-9-]+)\/(\d{2,4})cc\/(\d{4})(?:-(\d{4}))?\/(\d+)/i);
+  if (moto) {
+    return { campos: { tipo: "moto", marca: grafia(palavras(moto[1])), modelo: grafia(palavras(moto[2])), cilindrada: Number(moto[3]), ano_fab: Number(moto[4]), ano_modelo: Number(moto[5] || moto[4]) }, id: moto[6] };
+  }
+  const m = String(texto || "").match(/webmotors\.com\.br\/comprar\/([a-z0-9-]+)\/([a-z0-9-]+)\/([a-z0-9-]+)\/\d+-portas\/(\d{4})(?:-(\d{4}))?\/(\d+)/i);
+  if (!m) return null;
   const versao = palavras(m[3]).toUpperCase().replace(/^(\d)(\d)\b/, "$1.$2"); // "20 16V…" → "2.0 16V…" (o endereço perde o ponto)
   return {
     campos: { marca: grafia(palavras(m[1])), modelo: grafia(palavras(m[2])), versao, ano_fab: Number(m[4]), ano_modelo: Number(m[5] || m[4]) },
@@ -186,7 +238,9 @@ export function lerAnuncio(texto, { conhecidos = [], loja = "" } = {}) {
     return link ? { tipo: "link", campos: link.campos, preco: null, descricao: "", semCaixa: [], achou: nada } : { tipo: null, campos: {}, preco: null, descricao: "", semCaixa: [], achou: nada };
   }
   const f = lerFicha(linhas, de);
-  const t = lerTitulo(linhas, de);
+  // é moto quando a ficha é de moto (cilindrada, estilo, partida, marchas: o carro não tem)
+  const moto = ["cilindrada", "estilo", "partida", "marchas"].some(k => f[k] !== undefined);
+  const t = moto ? lerTituloDaMoto(linhas, de) : lerTitulo(linhas, de);
   const campos = {};
   if (t.marca) campos.marca = grafia(t.marca, conhecidos);
   if (t.modelo) campos.modelo = grafia(t.modelo, conhecidos);
@@ -197,7 +251,12 @@ export function lerAnuncio(texto, { conhecidos = [], loja = "" } = {}) {
   }
   if (f.km !== undefined && numero(f.km) !== null) campos.km = numero(f.km);
   if (f.cor) campos.cor = f.cor.charAt(0).toUpperCase() + f.cor.slice(1);
-  const lista = { cambio: cambio(f.cambio), combustivel: combustivel(f.combustivel), carroceria: carroceria(f.carroceria) };
+  if (moto) {
+    campos.tipo = "moto";
+    if (f.cilindrada !== undefined && numero(f.cilindrada) !== null) campos.cilindrada = numero(f.cilindrada);
+    for (const [k, ler] of Object.entries(DA_MOTO)) { const v = f[k] !== undefined ? ler(semAcento(f[k]).trim()) : null; if (v) campos[k] = v; }
+  }
+  const lista = { cambio: moto ? null : cambio(f.cambio), combustivel: combustivel(f.combustivel), carroceria: moto ? null : carroceria(f.carroceria) };
   for (const [k, v] of Object.entries(lista)) if (v) campos[k] = v;
   if (f.placa && /\d/.test(f.placa)) campos.placa = f.placa.match(/\d/)[0];
   for (const k of ["blindado", "troca", "revisoes", "ipva", "licenciado", "unico_dono", "garantia"]) {
@@ -210,11 +269,11 @@ export function lerAnuncio(texto, { conhecidos = [], loja = "" } = {}) {
     .filter(l => l.length <= 60 && !naoEItem(l, loja));
   const opcionais = [], semCaixa = [];
   for (const item of itens) {
-    const achou = OPCIONAIS.find(([, re]) => re.test(semAcento(item)));
+    const achou = (moto ? OPCIONAIS_MOTO : OPCIONAIS).find(([, re]) => re.test(semAcento(item)));
     if (achou) { if (!opcionais.includes(achou[0])) opcionais.push(achou[0]); } else semCaixa.push(item);
   }
   if (opcionais.length) campos.opcionais = opcionais;
-  const sobre = lerDepoisDe(linhas, /^(sobre este (carro|veiculo)|observacoes do vendedor)$/, /^(denunciar|itens d[eo] veiculo|sobre o vendedor|ver mais$|ver menos$|simule)/, 30);
+  const sobre = lerDepoisDe(linhas, /^(sobre (este (carro|veiculo)|esta moto)|observacoes do vendedor)$/, /^(denunciar|itens d[eo] veiculo|sobre o vendedor|ver mais$|ver menos$|simule)/, 30);
   let descricao = sobre.join("\n");
   if (semCaixa.length) descricao = `${descricao}${descricao ? "\n\n" : ""}Itens: ${semCaixa.join(", ")}.`;
   const achou = { ficha: Boolean(f.anos || f.km), itens: itens.length > 0, descricao: sobre.length > 0 };
