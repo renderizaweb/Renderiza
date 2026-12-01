@@ -42,6 +42,15 @@ As frentes da investigação (uma nota cada):
 Depois das frentes, os caminhos possíveis passam por um **debate entre agentes** (cada caminho com um defensor e um
 cético atacando), registrado na mesma pasta das notas. O dossiê sai disso.
 
+## Resultado (01/12/2026)
+
+O dossiê está pronto: [`reports/Monetizar canal no YouTube com IA.md`](reports/Monetizar%20canal%20no%20YouTube%20com%20IA.md).
+Em resumo: o caminho é o **explicador visual feito com código, em inglês**, mas só como **piloto de 60 dias**
+(até 31/01/2027), com teto de 6 h por semana e US$ 50 por mês, e a agência sempre na frente. O primeiro passo é
+o teste da narração em inglês (cerca de 4 h). Infantil descartado; música arquivada até haver compositor parceiro.
+Anúncio, se vier, depois do 13º mês (no ritmo enxuto, provavelmente depois do 18º). O debate completo (as três
+defesas e o veredito do cético) está em `research_notes/`, nos arquivos `debate-*.md`.
+
 ## Parecer preliminar (30/11/2026, com 5 das 7 frentes)
 
 Baseado nas notas de regras, dinheiro real, música, nichos e ferramentas. O infantil e os impostos ainda estão
@@ -73,7 +82,11 @@ chegando, e o dossiê final pode mudar este parecer.
 
 - **30/11/2026:** investigação aberta. 5 das 7 frentes prontas (as de infantil e impostos pararam no limite de uso
   e foram retomadas). Parecer preliminar acima. Depois vem o debate e o dossiê.
+- **30/11/2026:** as 7 frentes completas; debate com três defesas (A explicador, B infantil, C música) e o veredito
+  do cético (placar de 45: A 29, C 20, B 9).
+- **01/12/2026:** dossiê final em `reports/`.
 
 ## Decisões do Kaue
 
-Nenhuma ainda. As perguntas vêm no fim do dossiê.
+Pendentes: as 8 perguntas no fim do dossiê (seção "Conclusão"), cada uma com a recomendação. Registrar aqui as
+respostas, com data.
