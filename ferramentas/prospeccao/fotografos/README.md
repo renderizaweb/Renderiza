@@ -36,7 +36,8 @@ pasta de trabalho estes scripts, mais `../ler_sinais.py`, `../sinais.mjs`, `../.
    filas com `maps-lista2.mjs` (**5 filas**; com 7, o Chromium antigo estourou a memória).
 2. `filtro4.py` → `candidatos.jsonl` (categoria, nome, nota 4,8+, 15 a 250 avaliações, fora o `ja.json`).
 3. `checa_site.py` com o site do card; `reclass.py` separa a **página grátis em subdomínio** (Alboom, 46graus, Adobe
-   Portfolio, Canva, Wix, Google Sites), que **passa**. Detalhes (`maps-lugar2.mjs`) só de quem não tem site funcionando;
+   Portfolio, Canva, Wix, Google Sites). **Desde o lote 5 ela NÃO passa** (o lote 4 mostrou que quem já tem página não
+   responde: `docs/nichos/fotografos.md`, seção 13); só a página abandonada (o modelo vazio da Alboom) passa. Detalhes (`maps-lugar2.mjs`) só de quem não tem site funcionando;
    depois `etapa_site.py` confere o site dos detalhes e grava `site.jsonl`.
 4. `ig_foto.py site.jsonl ig.jsonl` (FILAS=6), `ig_site.py` (segunda passada: o @ que está na página do site) e
    `recupera.py` (terceira: a página na Alboom pelo nome ou pelo domínio morto, só com o telefone do Google na página, e o
@@ -48,3 +49,11 @@ pasta de trabalho estes scripts, mais `../ler_sinais.py`, `../sinais.mjs`, `../.
 7. `pontua4.py` → `ranking.json`, com a fórmula aberta no topo. O que for lido à mão (dona, equipe, site conferido no
    navegador, "fora") vai num `extra.py` da pasta de trabalho (fora do git). **Antes de entregar**, confira à mão as 30
    primeiras: o @ (o da página do site vale mais que o achado pelo nome), o celular, a cidade e o site morto no navegador.
+
+## Lote 5 (01/12/2026): a régua mais alta
+
+Régua e lista em `docs/nichos/fotografos-lote5.md`. Sem varredura nova: o levantamento do lote 4 foi reaproveitado com os
+filtros novos e verificado de novo (`igler.py` para o Instagram de hoje, `alboom.py` e `dominios_foto.py` para qualquer
+página ou domínio, `sinais.mjs` para quem atende). Página da Alboom sem prova (sem telefone, @ ou cidade) pode ser homônima
+ou o modelo vazio: abra e veja antes de decidir. **Antes de ranquear, junte as reservas dos lotes anteriores** (o lote 4
+deixou de fora 14 aprovadas da reserva do lote 3 porque a nota de foto delas estava em outra sessão).

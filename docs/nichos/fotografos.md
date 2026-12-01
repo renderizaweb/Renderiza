@@ -514,3 +514,17 @@ sessão). Todas no portfólio v4, cadastradas no painel e movidas para Prontas p
   Hostinger, mudou em 19/11). Passa na régua (como a Luana Rodrigues), mas a ficha manda conferir se ela está montando um site.
 - **Tirar da página:** fotos com nome de criança no cenário ou nas letras da mesa, marca de produto (copo de café),
   carros estacionados atrás do noivo e gestante de lingerie, sutiã ou tule transparente.
+
+## 13. Lote 5: a reanálise depois do lote 4 (01/12/2026)
+
+O lote 4 (10 trabalhadas, enviadas em 23 e 24/11) teve 1 resposta em 10, contra 12 em 21 no lote 1, 12 em 24 no lote 2 e
+13 em 24 no lote 3. A causa principal: **8 das 10 já tinham página de portfólio funcionando** (Alboom ou 46graus), que a
+régua do lote 4 contou como ponto a favor. Também pesaram a especialidade aberta (casamento e eventos nem abriram a
+demo) e a mensagem sem gancho (no lote 3, com o parágrafo de Natal, 60% responderam; sem, 25%). Os 30 restantes do lote 4
+não serão trabalhados em bloco.
+
+**A régua daqui em diante** (detalhes e as 20 em `docs/nichos/fotografos-lote5.md`): nenhum site nem página de
+portfólio funcionando (página grátis também fica fora; site morto e página abandonada somam); só família, gestante,
+newborn, infantil e acompanhamento; a dona atende; 1 a 9 mil seguidores (até 6 mil é melhor); 5 a 20 avaliações por mil
+seguidores; post nos últimos 30 dias. Nos dados dos lotes 1 a 3, newborn e gestante responderam 69% e contas de até 6 mil,
+62% a 67%.
