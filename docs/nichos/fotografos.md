@@ -517,14 +517,21 @@ sessão). Todas no portfólio v4, cadastradas no painel e movidas para Prontas p
 
 ## 13. Lote 5: a reanálise depois do lote 4 (01/12/2026)
 
-O lote 4 (10 trabalhadas, enviadas em 23 e 24/11) teve 1 resposta em 10, contra 12 em 21 no lote 1, 12 em 24 no lote 2 e
-13 em 24 no lote 3. A causa principal: **8 das 10 já tinham página de portfólio funcionando** (Alboom ou 46graus), que a
-régua do lote 4 contou como ponto a favor. Também pesaram a especialidade aberta (casamento e eventos nem abriram a
-demo) e a mensagem sem gancho (no lote 3, com o parágrafo de Natal, 60% responderam; sem, 25%). Os 30 restantes do lote 4
-não serão trabalhados em bloco.
+O lote 4 (10 trabalhadas, enviadas em 23 e 24/11) teve 1 resposta em 10, contra 12 em 20 no lote 1, 12 em 23 no lote 2 e
+14 em 25 no lote 3 (com a média dos lotes 1 a 3, a chance de ser sorte é menor que 1%). O que os dados mostram, por
+ordem de peso:
+- **A mensagem sem gancho:** sem gancho, 2 de 9 responderam; com o parágrafo da página de Natal, 9 de 15.
+- **A especialidade aberta:** nos lotes 1 a 3, newborn ou gestante responderam 63% (32 de 51); o resto, 35% (6 de 17).
+  Casamento e eventos do lote 4 nem abriram a demo.
+- **A página de portfólio que elas já tinham** (8 das 10): faz sentido, mas os dados não confirmam (nos lotes 1 a 3, as
+  18 com página na Alboom com os dados delas responderam 61%).
 
-**A régua daqui em diante** (detalhes e as 20 em `docs/nichos/fotografos-lote5.md`): nenhum site nem página de
-portfólio funcionando (página grátis também fica fora; site morto e página abandonada somam); só família, gestante,
-newborn, infantil e acompanhamento; a dona atende; 1 a 9 mil seguidores (até 6 mil é melhor); 5 a 20 avaliações por mil
-seguidores; post nos últimos 30 dias. Nos dados dos lotes 1 a 3, newborn e gestante responderam 69% e contas de até 6 mil,
-62% a 67%.
+Isso revê duas leituras do estudo de 21/11 (seção 11), que olhou as 9 quentes e não quem respondeu: a especialidade
+importa para a resposta, e a página grátis não é sinal a favor. Os 30 restantes do lote 4 não serão trabalhados em
+bloco. A mensagem enviada passa a ir inteira no card do lead, para dar para medir o gancho.
+
+**A régua daqui em diante** (detalhes e as 20 em `docs/nichos/fotografos-lote5.md`): nenhum site nem página de portfólio
+funcionando (página grátis também fica fora; site morto e página abandonada passam); newborn ou gestante como foco (só
+família, infantil ou smash passa, mas vai para o fim da fila); a dona atende; 1 a 9 mil seguidores (até 6 mil é melhor:
+65% de resposta, contra 45%); ao menos 5 avaliações por mil seguidores; post nos últimos 30 dias. E a mensagem com
+gancho (em decisão em 01/12).

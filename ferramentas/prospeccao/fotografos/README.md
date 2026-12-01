@@ -57,3 +57,7 @@ filtros novos e verificado de novo (`igler.py` para o Instagram de hoje, `alboom
 página ou domínio, `sinais.mjs` para quem atende). Página da Alboom sem prova (sem telefone, @ ou cidade) pode ser homônima
 ou o modelo vazio: abra e veja antes de decidir. **Antes de ranquear, junte as reservas dos lotes anteriores** (o lote 4
 deixou de fora 14 aprovadas da reserva do lote 3 porque a nota de foto delas estava em outra sessão).
+**Especialidade pelo que aparece no perfil** (nome, bio, legendas, mais de uma avaliação), não pelo nome do estúdio nem
+pela busca que achou o lugar: newborn ou gestante como foco vale 20; só família, infantil ou smash vale 8 e vai para o
+fim da fila (nos lotes 1 a 3, 35% de resposta, contra 63%). O "último post" é o de hoje (`igler.py`), com o mesmo corte
+de 30 dias para todas.
