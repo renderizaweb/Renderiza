@@ -90,3 +90,13 @@ chegando, e o dossiê final pode mudar este parecer.
 
 Pendentes: as 8 perguntas no fim do dossiê (seção "Conclusão"), cada uma com a recomendação. Registrar aqui as
 respostas, com data.
+
+## Prévia do canal infantil (01/12/2026)
+
+Depois do dossiê, o Kaue pediu para ver o caminho infantil (musiquinhas com animais, sem criança real) com o
+Claude produzindo e ele aprovando e subindo. Primeira prévia em `previa/`: a abertura da **Turma do Pasto**
+(Mimosa, a vaquinha; Tonico, o porquinho; Lili, a patinha; Floco, a ovelhinha), com música original cantada.
+Tudo gerado por código, sem vídeo de IA: desenhos em SVG animados no Chromium (`abertura.html`, `gravar.mjs`),
+melodia e base sintetizadas e voz cantada pela MBROLA br4 (`musica.py`, `musica.json`; precisa de
+`apt install espeak-ng mbrola mbrola-br4` e `pip install scipy`). Gerar: `node docs/youtube/previa/gravar.mjs <pasta>`.
+A voz é provisória (sintética); a final sai de uma ferramenta de voz com uso comercial liberado.

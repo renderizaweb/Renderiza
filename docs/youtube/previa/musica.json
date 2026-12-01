@@ -1,0 +1,29 @@
+{
+  "titulo": "Turma do Pasto (abertura)",
+  "bpm": 126,
+  "batidas": 32,
+  "acordes": [[0,"C"],[12,"G7"],[16,"C"],[20,"F"],[22,"G"],[24,"C"],[26,"G7"],[28,"C"]],
+  "linhas": [
+    {"inicio": 4,  "fim": 8,  "texto": "Vem pro pasto cantar!"},
+    {"inicio": 8,  "fim": 12, "texto": "A vaquinha faz muuu!"},
+    {"inicio": 12, "fim": 16, "texto": "O porquinho faz óinc!"},
+    {"inicio": 16, "fim": 20, "texto": "A patinha faz quá quá!"},
+    {"inicio": 20, "fim": 24, "texto": "A ovelha faz bééé!"},
+    {"inicio": 24, "fim": 32, "texto": "É a Turma do Pasto!"}
+  ],
+  "notas": [
+    [4, 0.5, 64, "Vem ", "v en"], [4.5, 0.5, 64, "pro ", "p r u"], [5, 0.5, 67, "pas", "p a s2"], [5.5, 0.5, 64, "to ", "t u"], [6, 1, 69, "can", "k an"], [7, 1, 67, "tar!", "t a"],
+    [8, 0.5, 60, "A ", "a"], [8.5, 0.5, 62, "va", "v a"], [9, 0.5, 64, "qui", "k i"], [9.5, 0.5, 65, "nha ", "nh a"], [10, 1, 67, "faz ", "f a s2"], [11, 1, 64, "muuu!", "m u", "mugido"],
+    [12, 0.5, 62, "O ", "u"], [12.5, 0.5, 64, "por", "p o r"], [13, 0.5, 65, "qui", "k i"], [13.5, 0.5, 67, "nho ", "nh u"], [14, 1, 69, "faz ", "f a s2"], [15, 1, 65, "óinc!", "oo in k"],
+    [16, 0.5, 64, "A ", "a"], [16.5, 0.5, 65, "pa", "p a"], [17, 0.5, 67, "ti", "t i"], [17.5, 0.5, 69, "nha ", "nh a"], [18, 1, 67, "faz ", "f a s2"], [19, 0.5, 64, "quá ", "k w a"], [19.5, 0.5, 67, "quá!", "k w a"],
+    [20, 0.5, 65, "A ", "a"], [20.5, 0.5, 65, "o", "o"], [21, 0.5, 65, "ve", "v e"], [21.5, 0.5, 64, "lha ", "lh a"], [22, 1, 62, "faz ", "f a s2"], [23, 1, 67, "bééé!", "b ee", "balido"],
+    [24, 0.5, 60, "É ", "ee"], [24.5, 0.5, 64, "a ", "a"], [25, 0.5, 67, "Tur", "t u r"], [25.5, 0.5, 67, "ma ", "m a"], [26, 1, 69, "do ", "d u"], [27, 1, 67, "Pas", "p a s2"],
+    [28, 2, 60, "to!", "t u"]
+  ],
+  "bichos": [
+    {"id": "mimosa", "nome": "Mimosa", "papel": "a vaquinha", "entra": 8,  "som": [11, 12], "balao": "MUUU!"},
+    {"id": "tonico", "nome": "Tonico", "papel": "o porquinho", "entra": 12, "som": [15, 16], "balao": "ÓINC!"},
+    {"id": "lili",   "nome": "Lili",   "papel": "a patinha",   "entra": 16, "som": [19, 20], "balao": "QUÁ QUÁ!"},
+    {"id": "floco",  "nome": "Floco",  "papel": "a ovelhinha", "entra": 20, "som": [23, 24], "balao": "BÉÉÉ!"}
+  ]
+}

@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Turma do Pasto · abertura</title>
+<style>
+  @font-face { font-family: Fredoka; font-weight: 600; src: url(fontes/fredoka-latin-600-normal.woff2) format("woff2"); }
+  @font-face { font-family: Fredoka; font-weight: 700; src: url(fontes/fredoka-latin-700-normal.woff2) format("woff2"); }
+  html, body { margin: 0; background: #8fd3ff; overflow: hidden; }
+  svg { display: block; width: 1920px; height: 1080px; font-family: Fredoka, sans-serif; }
+  .ol { stroke: #3a2a22; stroke-width: 7; stroke-linejoin: round; stroke-linecap: round; }
+  .fino { stroke: #3a2a22; stroke-width: 5; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+</head>
+<body>
+<svg id="tela" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7cc8ff"/><stop offset="1" stop-color="#d8f1ff"/>
+    </linearGradient>
+    <linearGradient id="grama" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7fd15a"/><stop offset="1" stop-color="#5cb33f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#ceu)"/>
+  <g id="sol" transform="translate(1680 170)">
+    <g id="raios"></g>
+    <circle r="78" fill="#ffd84a" class="fino"/>
+    <circle cx="-26" cy="-8" r="7" fill="#3a2a22"/><circle cx="26" cy="-8" r="7" fill="#3a2a22"/>
+    <path d="M -24 18 Q 0 38 24 18" fill="none" class="fino"/>
+    <circle cx="-46" cy="14" r="11" fill="#ffab5e" opacity=".7"/><circle cx="46" cy="14" r="11" fill="#ffab5e" opacity=".7"/>
+  </g>
+  <g id="nuvens"></g>
+  <path d="M0 560 Q 300 470 640 540 T 1300 520 T 1920 540 L1920 1080 L0 1080 Z" fill="#a6dd7a"/>
+  <g id="celeiro" transform="translate(250 455)">
+    <rect x="-95" y="0" width="190" height="130" fill="#e0533f" class="fino"/>
+    <path d="M -115 5 L 0 -80 L 115 5 Z" fill="#c63f2e" class="fino"/>
+    <rect x="-38" y="50" width="76" height="80" fill="#fff4e6" class="fino"/>
+    <path d="M -38 50 L 38 130 M 38 50 L -38 130" class="fino"/>
+    <circle cy="-22" r="18" fill="#fff4e6" class="fino"/>
+  </g>
+  <g id="arvore" transform="translate(1500 470)">
+    <rect x="-16" y="10" width="32" height="90" rx="10" fill="#a86b3c" class="fino"/>
+    <circle cx="-40" cy="-10" r="60" fill="#58b84a" class="fino"/>
+    <circle cx="40" cy="-15" r="62" fill="#58b84a" class="fino"/>
+    <circle cx="0" cy="-60" r="66" fill="#64c454" class="fino"/>
+    <circle cx="-30" cy="-30" r="9" fill="#ff6b6b"/><circle cx="35" cy="-55" r="9" fill="#ff6b6b"/><circle cx="20" cy="5" r="9" fill="#ff6b6b"/>
+  </g>
+  <g id="cerca"></g>
+  <path d="M0 640 Q 480 600 960 630 T 1920 625 L1920 1080 L0 1080 Z" fill="url(#grama)"/>
+  <g id="flores"></g>
+  <g id="titulo"></g>
+  <g id="brilhos"></g>
+  <g id="bichos"></g>
+  <g id="letra"></g>
+</svg>
+<script>
+const OL = '#3a2a22';
+const $ = (id) => document.getElementById(id);
+const NS = 'http://www.w3.org/2000/svg';
+const el = (tag, attrs = {}, pai) => {
+  const e = document.createElementNS(NS, tag);
+  for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
+  if (pai) pai.appendChild(e);
+  return e;
+};
+const easeBack = (x) => { const c = 1.9; x = Math.min(1, Math.max(0, x)); return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+
+function olhos(dx, y, r) {
+  const o = (x) => `<g transform="translate(${x} ${y})"><g class="pisca">
+    <ellipse rx="${r * 0.86}" ry="${r}" fill="#fff" class="fino"/>
+    <circle cx="${r * 0.08}" cy="${r * 0.16}" r="${r * 0.56}" fill="#2b1d16"/>
+    <circle cx="${r * 0.3}" cy="${-r * 0.12}" r="${r * 0.22}" fill="#fff"/>
+    <circle cx="${-r * 0.12}" cy="${r * 0.42}" r="${r * 0.1}" fill="#fff"/></g></g>`;
+  return o(-dx) + o(dx);
+}
+const bochechas = (dx, y, cor = '#ff9fb2') =>
+  `<ellipse cx="${-dx}" cy="${y}" rx="19" ry="11" fill="${cor}" opacity=".75"/><ellipse cx="${dx}" cy="${y}" rx="19" ry="11" fill="${cor}" opacity=".75"/>`;
+const boca = (y, w = 22) => `<path class="boca-f" d="M ${-w} ${y} Q 0 ${y + 18} ${w} ${y}" fill="none" class="fino" stroke="${OL}" stroke-width="6" stroke-linecap="round"/>
+  <g class="boca-a" style="display:none"><ellipse cy="${y + 8}" rx="${w}" ry="${w * 0.85}" fill="#8c2f39" class="fino"/><ellipse cy="${y + 8 + w * 0.42}" rx="${w * 0.55}" ry="${w * 0.3}" fill="#ff8a9a"/></g>`;
+
+const DESENHOS = {
+  mimosa: `
+    <path d="M 108 -150 Q 160 -140 152 -80" fill="none" class="ol"/><ellipse cx="152" cy="-72" rx="14" ry="18" fill="#7a5644" class="fino"/>
+    <rect x="-80" y="-62" width="48" height="64" rx="20" fill="#fffaf2" class="ol"/><rect x="32" y="-62" width="48" height="64" rx="20" fill="#fffaf2" class="ol"/>
+    <rect x="-80" y="-22" width="48" height="24" rx="10" fill="#6b5446" class="fino"/><rect x="32" y="-22" width="48" height="24" rx="10" fill="#6b5446" class="fino"/>
+    <ellipse cy="-122" rx="122" ry="96" fill="#fffaf2" class="ol"/>
+    <ellipse cx="-58" cy="-136" rx="34" ry="25" fill="#7a5644" transform="rotate(-18 -58 -136)"/><ellipse cx="62" cy="-98" rx="26" ry="19" fill="#7a5644"/>
+    <ellipse cy="-92" rx="58" ry="40" fill="#ffe3ea"/>
+    <path d="M -58 -196 Q 0 -170 58 -196" fill="none" stroke="#e0533f" stroke-width="14" stroke-linecap="round"/>
+    <g transform="translate(0 -176)"><path d="M -20 -6 Q -20 -30 0 -30 Q 20 -30 20 -6 L 24 10 L -24 10 Z" fill="#f4c24d" class="fino"/><circle cy="14" r="6" fill="#3a2a22"/></g>
+    <g class="cabeca" transform="translate(0 -290)">
+      <ellipse cx="-122" cy="-26" rx="52" ry="24" fill="#fffaf2" class="ol" transform="rotate(-18 -122 -26)"/><ellipse cx="-120" cy="-25" rx="32" ry="12" fill="#ffb8c6" transform="rotate(-18 -120 -25)"/>
+      <ellipse cx="122" cy="-26" rx="52" ry="24" fill="#fffaf2" class="ol" transform="rotate(18 122 -26)"/><ellipse cx="120" cy="-25" rx="32" ry="12" fill="#ffb8c6" transform="rotate(18 120 -25)"/>
+      <path d="M -58 -88 Q -76 -128 -50 -138 Q -46 -110 -36 -96 Z" fill="#fff1c9" class="fino"/><path d="M 58 -88 Q 76 -128 50 -138 Q 46 -110 36 -96 Z" fill="#fff1c9" class="fino"/>
+      <ellipse rx="120" ry="106" fill="#fffaf2" class="ol"/>
+      <ellipse cx="-52" cy="-42" rx="44" ry="38" fill="#7a5644"/>
+      <path d="M -14 -104 Q 0 -126 12 -104 Q 26 -122 30 -100" fill="#7a5644" class="fino"/>
+      <g transform="translate(62 -88)">${[0, 72, 144, 216, 288].map(a => `<circle cx="${14 * Math.cos(a * Math.PI / 180)}" cy="${14 * Math.sin(a * Math.PI / 180)}" r="12" fill="#fff" class="fino"/>`).join('')}<circle r="9" fill="#ffd84a" class="fino"/></g>
+      ${olhos(46, -26, 27)}
+      ${bochechas(82, 14)}
+      <ellipse cy="52" rx="88" ry="54" fill="#ffc3cf" class="ol"/>
+      <ellipse cx="-30" cy="38" rx="9" ry="13" fill="#d9778d"/><ellipse cx="30" cy="38" rx="9" ry="13" fill="#d9778d"/>
+      <g transform="translate(0 -2)">${boca(74, 22)}</g>
+    </g>`,
+  tonico: `
+    <path d="M 100 -140 q 40 -10 30 18 q -8 18 -22 4 q -8 -12 8 -14" fill="none" class="ol"/>
+    <rect x="-66" y="-58" width="44" height="60" rx="18" fill="#ffb6c8" class="ol"/><rect x="22" y="-58" width="44" height="60" rx="18" fill="#ffb6c8" class="ol"/>
+    <rect x="-66" y="-20" width="44" height="22" rx="9" fill="#c96a82" class="fino"/><rect x="22" y="-20" width="44" height="22" rx="9" fill="#c96a82" class="fino"/>
+    <ellipse cy="-116" rx="110" ry="92" fill="#ffb6c8" class="ol"/>
+    <ellipse cy="-92" rx="60" ry="42" fill="#ffd2dd"/>
+    <path d="M -66 -192 Q 0 -150 66 -192 L 0 -128 Z" fill="#4a90e2" class="fino"/>
+    <circle cx="-22" cy="-170" r="6" fill="#fff"/><circle cx="14" cy="-160" r="6" fill="#fff"/><circle cx="0" cy="-142" r="5" fill="#fff"/>
+    <g class="cabeca" transform="translate(0 -282)">
+      <path d="M -96 -52 Q -118 -128 -46 -100 Z" fill="#ff9fb8" class="ol"/><path d="M 96 -52 Q 118 -128 46 -100 Z" fill="#ff9fb8" class="ol"/>
+      <circle r="112" fill="#ffbfcf" class="ol"/>
+      <path d="M -10 -110 Q -4 -128 6 -110 M 8 -108 Q 16 -126 22 -106" fill="none" class="fino"/>
+      ${olhos(44, -32, 25)}
+      ${bochechas(80, 14)}
+      <ellipse cy="22" rx="54" ry="38" fill="#ff8fab" class="ol"/>
+      <ellipse cx="-18" cy="22" rx="8" ry="13" fill="#c4566f"/><ellipse cx="18" cy="22" rx="8" ry="13" fill="#c4566f"/>
+      ${boca(72, 20)}
+    </g>`,
+  lili: `
+    <ellipse cx="-36" cy="-8" rx="34" ry="13" fill="#ff9a3c" class="fino"/><ellipse cx="36" cy="-8" rx="34" ry="13" fill="#ff9a3c" class="fino"/>
+    <ellipse cx="-96" cy="-112" rx="30" ry="50" fill="#ffc928" class="ol" transform="rotate(22 -96 -112)"/>
+    <ellipse cx="96" cy="-112" rx="30" ry="50" fill="#ffc928" class="ol" transform="rotate(-22 96 -112)"/>
+    <ellipse cy="-100" rx="102" ry="90" fill="#ffd84a" class="ol"/>
+    <ellipse cy="-80" rx="56" ry="38" fill="#ffe98a"/>
+    <g class="cabeca" transform="translate(0 -262)">
+      <circle r="100" fill="#ffe066" class="ol"/>
+      <path d="M -16 -96 Q -24 -136 0 -128 Q -6 -112 4 -100 Q 10 -132 30 -122 Q 18 -110 16 -96" fill="#ffe066" class="fino"/>
+      <g transform="translate(58 -78) rotate(20)"><path d="M 0 0 L -34 -20 L -34 20 Z M 0 0 L 34 -20 L 34 20 Z" fill="#ff6fa8" class="fino"/><circle r="10" fill="#ff4f93" class="fino"/></g>
+      ${olhos(40, -22, 25)}
+      ${bochechas(72, 16, '#ffab5e')}
+      <g class="bico-f"><ellipse cy="36" rx="50" ry="22" fill="#ff9a3c" class="ol"/><path d="M -34 38 Q 0 46 34 38" fill="none" class="fino"/></g>
+      <g class="bico-a" style="display:none"><ellipse cy="60" rx="40" ry="18" fill="#ff8a2a" class="ol"/><ellipse cy="50" rx="30" ry="14" fill="#8c2f39"/><ellipse cy="28" rx="50" ry="20" fill="#ff9a3c" class="ol"/></g>
+    </g>`,
+  floco: `
+    <rect x="-58" y="-64" width="34" height="66" rx="14" fill="#6b5d63" class="ol"/><rect x="24" y="-64" width="34" height="66" rx="14" fill="#6b5d63" class="ol"/>
+    ${[[-110, -120], [-90, -170], [-40, -200], [20, -205], [75, -185], [112, -140], [110, -88], [70, -55], [10, -45], [-55, -52], [-100, -78]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="46" fill="#fff" stroke="${OL}" stroke-width="7"/>`).join('')}
+    <ellipse cy="-125" rx="118" ry="78" fill="#fff"/>
+    <g class="cabeca" transform="translate(0 -268)">
+      <ellipse cx="-96" cy="-6" rx="44" ry="20" fill="#e8cdb5" class="ol" transform="rotate(16 -96 -6)"/>
+      <ellipse cx="96" cy="-6" rx="44" ry="20" fill="#e8cdb5" class="ol" transform="rotate(-16 96 -6)"/>
+      <ellipse rx="84" ry="94" fill="#f3dcc6" class="ol"/>
+      ${[[-62, -76], [-30, -98], [6, -104], [42, -96], [68, -72]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="32" fill="#fff" stroke="${OL}" stroke-width="6"/>`).join('')}
+      <ellipse cy="-74" rx="70" ry="26" fill="#fff"/>
+      ${olhos(34, -6, 23)}
+      ${bochechas(58, 30)}
+      <ellipse cy="38" rx="15" ry="10" fill="#b0796a"/>
+      ${boca(62, 18)}
+    </g>`,
+};
+const CORES = { mimosa: '#d9483b', tonico: '#e85a8a', lili: '#e89a00', floco: '#3d8fd1' };
+const POS = { mimosa: 330, tonico: 750, lili: 1170, floco: 1590 };
+const CHAO = 790;
+
+let S, bichos = [], letras = [], linhas = [], brilhos = [];
+
+window.iniciar = function (song) {
+  S = song;
+  // nuvens, raios, cerca, flores
+  const nv = $('nuvens');
+  [[200, 150, 1], [760, 110, 0.8], [1180, 210, 1.1], [1980, 140, 0.9]].forEach(([x, y, s], i) => {
+    const g = el('g', { 'data-x': x, 'data-y': y, 'data-v': 14 + i * 5 }, nv);
+    g.innerHTML = `<g transform="scale(${s})"><ellipse cx="0" cy="0" rx="90" ry="42" fill="#fff"/><circle cx="-40" cy="-22" r="40" fill="#fff"/><circle cx="25" cy="-34" r="50" fill="#fff"/><circle cx="70" cy="-6" r="34" fill="#fff"/></g>`;
+  });
+  const r = $('raios');
+  for (let i = 0; i < 12; i++) el('rect', { x: -9, y: -132, width: 18, height: 40, rx: 9, fill: '#ffc93c', transform: `rotate(${i * 30})` }, r);
+  const ce = $('cerca');
+  for (let x = 20; x < 1920; x += 90) el('rect', { x, y: 560, width: 26, height: 92, rx: 8, fill: '#d79a5e', class: 'fino' }, ce);
+  el('rect', { x: 0, y: 580, width: 1920, height: 18, fill: '#c8874a', class: 'fino' }, ce);
+  el('rect', { x: 0, y: 620, width: 1920, height: 18, fill: '#c8874a', class: 'fino' }, ce);
+  const fl = $('flores');
+  const cores = ['#ff6b6b', '#ffd84a', '#ffffff', '#c77dff', '#ff9a3c'];
+  for (let i = 0; i < 46; i++) {
+    const x = (i * 197) % 1920 + 20, y = 690 + ((i * 53) % 330);
+    if (Math.abs(y - 950) < 60 && x > 300 && x < 1620) continue;
+    el('circle', { cx: x, cy: y, r: 7 + (i % 3) * 2, fill: cores[i % 5] }, fl);
+    el('circle', { cx: x, cy: y, r: 3, fill: '#ffb703' }, fl);
+  }
+  // título letra a letra
+  const tit = $('titulo');
+  const texto = 'Turma do Pasto';
+  const paleta = ['#ff6b6b', '#ffb703', '#4cc9f0', '#7bd35a', '#c77dff'];
+  let x = 0; const ls = [];
+  [...texto].forEach((ch, i) => {
+    const g = el('g', {}, tit);
+    const t = el('text', { 'font-size': 168, 'font-weight': 700, 'text-anchor': 'middle', fill: paleta[i % 5],
+      stroke: OL, 'stroke-width': 16, 'paint-order': 'stroke', 'stroke-linejoin': 'round' }, g);
+    t.textContent = ch;
+    const w = ch === ' ' ? 48 : t.getComputedTextLength();
+    ls.push({ g, w, x: x + w / 2, ch }); x += w + 4;
+  });
+  ls.forEach(l => { l.x -= x / 2; });
+  letras = ls;
+  // bichos
+  const bg = $('bichos');
+  S.bichos.forEach((b) => {
+    const g = el('g', {}, bg);
+    const corpo = el('g', {}, g);
+    corpo.innerHTML = DESENHOS[b.id];
+    const balao = el('g', { style: 'display:none' }, g);
+    const larg = 70 + b.balao.length * 40;
+    balao.innerHTML = `<path d="M ${-larg / 2} -560 h ${larg} a 40 40 0 0 1 40 40 v 70 a 40 40 0 0 1 -40 40 h ${-larg / 2 + 40} l -30 46 l -6 -46 h ${-larg / 2 + 36} a 40 40 0 0 1 -40 -40 v -70 a 40 40 0 0 1 40 -40 z" fill="#fff" class="ol"/>
+      <text y="-462" text-anchor="middle" font-size="68" font-weight="700" fill="${CORES[b.id]}">${b.balao}</text>`;
+    const tag = el('g', { opacity: 0 }, g);
+    tag.innerHTML = `<rect x="-150" y="22" width="300" height="104" rx="52" fill="#fffdf6" class="ol"/>
+      <text y="72" text-anchor="middle" font-size="50" font-weight="700" fill="${CORES[b.id]}">${b.nome}</text>
+      <text y="108" text-anchor="middle" font-size="29" font-weight="600" fill="#7a6658">${b.papel}</text>`;
+    bichos.push({ ...b, g, corpo, balao, tag, pisca: [...g.querySelectorAll('.pisca')],
+      bocaF: [...g.querySelectorAll('.boca-f, .bico-f')], bocaA: [...g.querySelectorAll('.boca-a, .bico-a')],
+      cabeca: g.querySelector('.cabeca'), cabecaT: g.querySelector('.cabeca').getAttribute('transform') });
+  });
+  // letra (karaokê)
+  const lt = $('letra');
+  S.linhas.forEach((ln) => {
+    const g = el('g', { style: 'display:none' }, lt);
+    el('rect', { x: 360, y: 950, width: 1200, height: 100, rx: 50, fill: '#fffdf6', class: 'ol', opacity: 0.96 }, g);
+    const t = el('text', { x: 960, y: 1020, 'text-anchor': 'middle', 'font-size': 60, 'font-weight': 700 }, g);
+    const sil = S.notas.filter(n => n[0] >= ln.inicio && n[0] < ln.fim).map(n => {
+      const sp = el('tspan', {}, t); sp.textContent = n[3]; return { n, sp };
+    });
+    linhas.push({ ...ln, g, sil });
+  });
+  // brilhos do final
+  const br = $('brilhos');
+  [[430, 60], [470, 175], [370, 130], [1460, 55], [1500, 170], [1570, 110], [640, 200], [960, 215], [1280, 200]].forEach(([x, y], i) => {
+    const s = el('path', { d: 'M 0 -22 L 6 -6 L 22 0 L 6 6 L 0 22 L -6 6 L -22 0 L -6 -6 Z', fill: i % 2 ? '#fff6a8' : '#ffffff', class: 'fino', opacity: 0 }, br);
+    brilhos.push({ s, x, y, f: i * 0.37 });
+  });
+};
+
+window.render = function (t) {
+  const spb = 60 / S.bpm, b = t / spb;
+  // cenário
+  [...$('nuvens').children].forEach(g => {
+    const x = ((+g.dataset.x - t * +g.dataset.v + 300) % 2300 + 2300) % 2300 - 300;
+    g.setAttribute('transform', `translate(${x} ${g.dataset.y})`);
+  });
+  $('raios').setAttribute('transform', `rotate(${t * 12})`);
+  $('sol').setAttribute('transform', `translate(1680 ${170 + Math.sin(t * 2) * 4})`);
+  // título
+  const sobe = clamp((b - 4) / 0.9), volta = clamp((b - 24) / 0.8);
+  const esc = 1 - 0.47 * easeBack(sobe) + 0.17 * easeBack(volta);
+  const ty = 420 - 300 * easeBack(sobe) + 10 * volta;
+  $('titulo').setAttribute('transform', `translate(960 ${ty}) scale(${esc})`);
+  letras.forEach((l, i) => {
+    const p = easeBack((t - 0.1 - i * 0.07) / 0.55);
+    const pulo = b >= 24 ? -Math.abs(Math.sin(Math.PI * (b + i * 0.12))) * 18 : -Math.abs(Math.sin(Math.PI * b)) * 6 * clamp(b - 1);
+    l.g.setAttribute('transform', `translate(${l.x} ${(1 - p) * -500 + pulo}) rotate(${(1 - p) * 30 + (b >= 24 ? Math.sin(b * Math.PI + i) * 5 : 0)})`);
+    l.g.setAttribute('opacity', clamp(p * 3));
+  });
+  // nota soando agora
+  const tocando = S.notas.find(n => b >= n[0] && b < n[0] + n[1]);
+  const bocaAberta = tocando && (b - tocando[0]) < tocando[1] * 0.72;
+  // bichos
+  bichos.forEach((k, i) => {
+    const pop = easeBack((b - k.entra) / 0.75);
+    const dentro = b >= k.entra;
+    let y = 0, rot = 0, sx = 1, sy = 1;
+    if (dentro) {
+      const forca = b >= 24 ? 26 : 10;
+      y = -Math.abs(Math.sin(Math.PI * (b + i * 0.25))) * forca;
+      if (b >= 24) rot = Math.sin(Math.PI * b + i) * 4;
+      const ph = (b % 1);
+      if (ph < 0.12) { sy = 0.95; sx = 1.04; }
+    }
+    const [s0, s1] = k.som;
+    const somando = b >= s0 && b < s1;
+    if (somando) { const p = (b - s0) / (s1 - s0); y -= Math.sin(Math.PI * p) * 46; }
+    const esc = dentro ? pop : 0;
+    k.g.setAttribute('transform', `translate(${POS[k.id]} ${CHAO + (1 - clamp(pop)) * -120})`);
+    k.corpo.setAttribute('transform', `translate(0 ${y}) rotate(${rot}) scale(${esc * sx} ${esc * sy})`);
+    k.balao.style.display = somando ? '' : 'none';
+    if (somando) { const p = easeBack((b - s0) / 0.3); k.balao.setAttribute('transform', `translate(0 ${y}) scale(${p})`); }
+    k.tag.setAttribute('opacity', clamp((b - k.entra - 0.2) / 0.5));
+    k.tag.setAttribute('transform', `translate(0 ${(1 - clamp((b - k.entra - 0.2) / 0.5)) * 30})`);
+    // boca: abre no próprio som, na própria frase e no coro final
+    const minhaFrase = b >= k.entra && b < k.entra + 4;
+    const aberta = somando || (bocaAberta && (minhaFrase || b >= 24));
+    k.bocaF.forEach(e => e.style.display = aberta ? 'none' : '');
+    k.bocaA.forEach(e => e.style.display = aberta ? '' : 'none');
+    // piscar e balançar a cabeça
+    const ciclo = (t + i * 0.9) % 3.1;
+    const pis = ciclo < 0.13 ? 0.12 : 1;
+    k.pisca.forEach(e => e.setAttribute('transform', `scale(1 ${pis})`));
+    k.cabeca.setAttribute('transform', `${k.cabecaT} rotate(${Math.sin(Math.PI * b * 0.5 + i) * 4})`);
+  });
+  // letra
+  linhas.forEach(ln => {
+    const on = b >= ln.inicio - 0.15 && b < ln.fim - 0.05;
+    ln.g.style.display = on ? '' : 'none';
+    if (!on) return;
+    ln.sil.forEach(({ n, sp }) => {
+      const ativo = b >= n[0] && b < n[0] + n[1];
+      sp.setAttribute('fill', ativo ? '#ff6b35' : (b >= n[0] + n[1] ? OL : '#b3a497'));
+    });
+  });
+  // brilhos
+  brilhos.forEach(k => {
+    const v = b >= 27.5 ? Math.max(0, Math.sin((t * 4 + k.f * 6))) : 0;
+    k.s.setAttribute('opacity', v);
+    k.s.setAttribute('transform', `translate(${k.x} ${k.y}) scale(${0.6 + v * 0.8}) rotate(${t * 90})`);
+  });
+};
+</script>
+</body>
+</html>
