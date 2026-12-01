@@ -82,6 +82,8 @@ test("moto (01/12/2026): a ficha de moto vira moto, com a cilindrada, o estilo e
   assert.equal(bmw.preco, 119900, "o Valor anunciado colado na mesma linha");
   assert.match(bmw.descricao, /^Muito nova, quase 0 km\./);
   assert.deepEqual(bmw.semCaixa, [], "o marcador sozinho no fim da lista não vira item");
+  const frase = lerAnuncio(MOTOS[1].replace("ABS\nSobre o vendedor", "ABS\nSobre esta moto\nAceito troca em moto de até R$ 20.000\nSobre o vendedor"));
+  assert.match(frase.descricao, /Aceito troca em moto de até R\$ 20\.000/, "frase com preço no fim fica inteira");
   assert.doesNotMatch(bmw.descricao, /Itens:/);
   const xmax = lerAnuncio(MOTOS[1]);
   assert.equal(xmax.campos.tipo, "moto");

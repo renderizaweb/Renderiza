@@ -185,7 +185,7 @@ export async function montar(el, { banco, conta, nicho, pode, avisar }) {
       if (o === "editar") return editar(i);
       if (o === "destaque") return mudar(i, { destaque: !i.destaque }, i.destaque ? `${nome}: saiu do destaque.` : `${nome}: em destaque, aparece primeiro no site.`, { desfazer: false });
       if (semFotoNoSite(o, i.fotos)) {
-        avisar(`${nome}: ponha pelo menos uma foto antes. Sem foto, o ${ITEM} fica em branco no site.`, { tipo: "erro" });
+        avisar(`${nome}: ponha pelo menos uma foto antes. Sem foto, ${i.campos && i.campos.tipo === "moto" ? "a moto" : "o " + ITEM} fica em branco no site.`, { tipo: "erro" });
         return editar(i, { semFoto: true });
       }
       const fora = o === "vendido" || o === "oculto" ? { destaque: false } : {};

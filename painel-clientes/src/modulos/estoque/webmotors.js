@@ -121,7 +121,8 @@ function linhasDe(texto) {
     // copiado como lista ("* Cidade", "• ABS"): o marcador sai (01/12/2026)
     .map(l => l.replace(/^[*•·](\s+|$)/, ""))
     // o rótulo e o preço na mesma linha ("Valor anunciadoR$ 134.990", "fipeR$ 127.696"): em duas
-    .flatMap(l => { const m = l.match(/^(.*[A-Za-zÀ-ú])\s*(R\$\s*[\d.]+(?:,\d{2})?)$/); return m ? [m[1].trim(), m[2]] : [l]; })
+    // (só esses rótulos: uma frase da descrição que termina em preço fica inteira)
+    .flatMap(l => { const m = l.match(/^(valor anunciado|webmotors|fipe)\s*(R\$\s*[\d.]+(?:,\d{2})?)$/i); return m ? [m[1], m[2]] : [l]; })
     .filter(Boolean);
 }
 
