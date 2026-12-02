@@ -1,0 +1,434 @@
+{
+ "pasta": "estudio-ingoma",
+ "marca": "Estúdio Ingoma",
+ "marca_completa": "Estúdio Ingoma",
+ "dona": "Fernanda",
+ "titulo_nome": "Estúdio Ingoma",
+ "titulo_script": "fotografia",
+ "quem_a": "a Fê",
+ "quem_da": "da Fê",
+ "google": {
+  "coords": "-23.5307464,-46.5600731",
+  "fid": "0x94ce5efa30745e07:0x9aeb77970f667faf",
+  "gid": "/g/12mk_3jhj"
+ },
+ "google_nome": "Estúdio Ingoma",
+ "endereco_maps": "R. Antônio de Barros, 39 - Tatuapé, São Paulo - SP, 03089-000",
+ "google_nota": "5,0",
+ "google_total": "51",
+ "verificado": "2026-12-02",
+ "whatsapp": "5511965611559",
+ "fone_link": "+5511965611559",
+ "instagram": "estudio.ingoma",
+ "seguidores": "2.979",
+ "mensagem": "Olá! Vi o portfólio do Estúdio Ingoma e queria saber mais sobre os ensaios.",
+ "cores": {
+  "fundo": "#fcfaf8",
+  "papel": "#ffffff",
+  "areia": "#f7f1ec",
+  "linha": "#ece2da",
+  "tinta": "#272320",
+  "tinta2": "#67605a",
+  "rosa": "#f2d9cc",
+  "acento": "#b0573a",
+  "acento_escuro": "#934530",
+  "cafe": "#231e1b"
+ },
+ "estilo": {
+  "fontes": {
+   "serif": [
+    "Playfair Display",
+    "ital,wght@0,400;0,600;1,400"
+   ],
+   "sans": [
+    "Jost",
+    "wght@300;400;500;600"
+   ],
+   "script": [
+    "Sacramento",
+    ""
+   ]
+  }
+ },
+ "renderiza": {
+  "ola": "Fê",
+  "whatsapp": "5511988697165",
+  "preco_pix": "R$ 399",
+  "parcelado": "parcelado no crédito",
+  "nota_preco": "pagamento único, sem mensalidade",
+  "valido_ate": "2026-12-09",
+  "msg_garantir": "Olá! Sou a Fê, do Estúdio Ingoma. Vi o portfólio que a Renderiza montou para mim e quero garantir o meu (R$ 399 no Pix ou parcelado no crédito).",
+  "msg_negociar": "Olá! Sou a Fê, do Estúdio Ingoma. Vi o portfólio que a Renderiza montou para mim e queria conversar sobre o valor.",
+  "msg_duvida": "Olá! Sou a Fê, do Estúdio Ingoma. Vi o portfólio que a Renderiza montou para mim e queria tirar uma dúvida.",
+  "codigo": "dsf3"
+ },
+ "portfolio": {
+  "_sobre": "Portfólio online, versão 4 (ferramentas/demo/gerar-portfolio.py), feito com a skill demo-portfolio-fotografa. Originais: drive/ = a grade salva (posts de jul e ago/2023, 1440 px, todos com o alt \"Photo by Estúdio Ingoma\"); posts/ = os posts de novembro de 2026 (1440 px, pelo embed público); google/ = Perfil da Empresa. Pacotes e valores são EXEMPLOS (a demo mostra o selo).",
+  "versao": 4,
+  "local": "Tatuapé, zona leste de São Paulo",
+  "olho": "Estúdio de fotografia · Tatuapé, SP",
+  "titulo": "Estúdio de fotografia no Tatuapé, zona leste de São Paulo.",
+  "linha": "Ensaios de família, infantis e profissionais, no estúdio e em lugares da cidade: o parque, a sorveteria, o café.",
+  "tira": [
+   "familia:0",
+   "infantil:0",
+   "profissional:0",
+   "familia:1",
+   "infantil:1",
+   "profissional:1",
+   "familia:2",
+   "infantil:4"
+  ],
+  "avaliacoes": [
+   {
+    "nome": "Sylvana Madeira Barros de Oliveira",
+    "tag": "Gestante",
+    "texto": "Fizemos o ensaio gestante com ela… me deixou muito a vontade…"
+   },
+   {
+    "nome": "Nathalia Brichezi",
+    "tag": "Família",
+    "texto": "Sempre está presente nas datas importantes, casamento, ensaio gestante, aniversário da nossa filha. Sempre que precisamos de fotos, só vem um nome na cabeça, o da Fe."
+   },
+   {
+    "nome": "luciana costa",
+    "tag": "Ensaio",
+    "texto": "…É carinhosa, atenta aos detalhes, acha cenários em lugares improváveis…"
+   }
+  ],
+  "sobre": {
+   "olho": "Quem fotografa",
+   "titulo": "Fernanda, a Fê.",
+   "p": [
+    "O Estúdio Ingoma fica no Tatuapé, na zona leste de São Paulo. Quem fotografa é a Fernanda, a Fê, como as clientes escrevem nas avaliações.",
+    "Ela faz ensaios de família, infantis, de gestante, newborn e profissionais, no estúdio ou fora dele, e também fotografa aniversários e casamentos."
+   ],
+   "citacao": "Ela é muito paciente, super animada, uma energia contagiante, sempre sorrindo…",
+   "citacao_quem": "Sylvana Madeira Barros de Oliveira, no Google",
+   "fotos": [
+    {
+     "arq": "drive/Instagram_files/75291132_2717588141633697_7985051077571510272_n.jpg",
+     "alt": "O logo do Estúdio Ingoma"
+    }
+   ],
+   "numeros": [
+    [
+     "5,0",
+     "em 51 avaliações no Google"
+    ],
+    [
+     "2.979",
+     "seguidores no Instagram"
+    ]
+   ]
+  },
+  "contato": {
+   "titulo": "Agende o seu ensaio.",
+   "p": "Datas e valores pelo WhatsApp. O estúdio fica no Tatuapé, na zona leste de São Paulo.",
+   "endereco": [
+    "R. Antônio de Barros, 39",
+    "Tatuapé · São Paulo, SP"
+   ],
+   "telefone": "(11) 96561-1559"
+  },
+  "ensaios": [
+   {
+    "id": "familia",
+    "nome": "Família",
+    "chamada": "Ensaio de família",
+    "pedido": "o ensaio de família",
+    "frase": "No estúdio ou ao ar livre.",
+    "texto": "No estúdio do Tatuapé, com fundo liso ou cenário montado, ou ao ar livre, no parque. Ela também faz mini ensaios em datas como o Dia dos Pais.",
+    "depo": {
+     "nome": "Nathalia Brichezi",
+     "texto": "Sempre está presente nas datas importantes, casamento, ensaio gestante, aniversário da nossa filha. Sempre que precisamos de fotos, só vem um nome na cabeça, o da Fe."
+    },
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "fotos": [
+     {
+      "arq": "drive/Instagram_files/625893357_18118581145526055_8281704432959420637_n.webp",
+      "alt": "Pai agachado e a filha dando um beijo nele, no parque, contra a luz"
+     },
+     {
+      "arq": "drive/Instagram_files/622559201_18081206353985435_7802227939267894944_n.webp",
+      "alt": "Pai abraçando a filha no colo, no fundo laranja"
+     },
+     {
+      "arq": "drive/Instagram_files/621380087_17994146681876524_111689197797185274_n.webp",
+      "alt": "Filha abraçando o pai pelas costas, no cenário do caminhão"
+     },
+     {
+      "arq": "drive/Instagram_files/624685925_18084069503212763_5424974003905369708_n.webp",
+      "alt": "Pai com os dois filhos abraçados nele, no fundo laranja"
+     },
+     {
+      "arq": "drive/Instagram_files/622267699_17996204327728518_354908595652531646_n.webp",
+      "alt": "Senhora e menina rindo, abraçadas"
+     },
+     {
+      "arq": "drive/Instagram_files/622923692_18085552856331260_5529351391595356110_n.webp",
+      "alt": "Menina dando um beijo no rosto do pai, no fundo laranja"
+     },
+     {
+      "arq": "drive/Instagram_files/624754601_18090759826831196_5233776621752433050_n.webp",
+      "alt": "Menino e menina brincando com o cachorro no parque"
+     },
+     {
+      "arq": "drive/Instagram_files/633049469_18329630791173286_8253633138785053073_n.webp",
+      "alt": "Mãe e filho beijando o pai, no fundo laranja"
+     },
+     {
+      "arq": "drive/Instagram_files/622432506_18094635469758412_8003192249065934576_n.webp",
+      "alt": "Pai e filha deitados no tapete, com o ursinho, no cenário do caminhão"
+     },
+     {
+      "arq": "drive/Instagram_files/623803067_17996255822731818_2150431936940392215_n.webp",
+      "alt": "Pai segurando a filha no colo, frente a frente"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Mini ensaio",
+      "preco": "R$ 250",
+      "itens": [
+       "30 minutos no estúdio",
+       "10 fotos editadas",
+       "1 cenário",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Estúdio",
+      "preco": "R$ 450",
+      "itens": [
+       "1 hora no estúdio",
+       "20 fotos editadas",
+       "Fundo liso e cenário",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Externo",
+      "preco": "R$ 650",
+      "itens": [
+       "1h30 no parque",
+       "30 fotos editadas",
+       "Até 6 pessoas",
+       "Galeria online"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "infantil",
+    "nome": "Infantil",
+    "chamada": "Ensaio infantil",
+    "pedido": "o ensaio infantil",
+    "frase": "Mini ensaios, aniversários e smash the cake.",
+    "texto": "No estúdio, com balões, confete e cenários montados. No primeiro aniversário, o smash the cake, com o bolo.",
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "fotos": [
+     {
+      "arq": "posts/DgN6DC9J54S/DgN6DC9J54S_1.jpg",
+      "alt": "Bebê de jardineira com o dedo na boca, ao lado da cadeira com o bolo, no ensaio de um ano"
+     },
+     {
+      "arq": "posts/DgN5__pppgy/DgN5__pppgy_1.jpg",
+      "alt": "Menina soprando confete, entre balões coloridos"
+     },
+     {
+      "arq": "drive/Instagram_files/622220818_18081822545227852_8435068487635103402_n.webp",
+      "alt": "Menina sentada na poltrona com o ursinho, no cenário do caminhão"
+     },
+     {
+      "arq": "drive/Instagram_files/627311361_18104086795836829_5016171303413916597_n.webp",
+      "alt": "Menina mostrando a língua, de perto"
+     },
+     {
+      "arq": "drive/Instagram_files/632449015_18429824224138688_4492262680641099413_n.webp",
+      "alt": "Menina segurando o balão de número 2, na poltrona"
+     },
+     {
+      "arq": "drive/Instagram_files/669845011_18367565020200231_1473468222237956256_n.webp",
+      "alt": "Menino de braços cruzados, no cenário do caminhão"
+     },
+     {
+      "arq": "posts/DgN6Ap7pAAt/DgN6Ap7pAAt_1.jpg",
+      "alt": "Menina deitada, vista de cima, com glitter no cabelo"
+     },
+     {
+      "arq": "drive/Instagram_files/626641234_18113851123711983_5843312918350536309_n.webp",
+      "alt": "Menina pequena de laços no cabelo, sorrindo"
+     },
+     {
+      "arq": "google/fotos/g00.jpg",
+      "alt": "Duas meninas posando no parque de diversões"
+     },
+     {
+      "arq": "drive/Instagram_files/638878696_18516089224072561_3093753679656500321_n.webp",
+      "alt": "Menina de vestido florido sorrindo, entre os balões"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Mini ensaio",
+      "preco": "R$ 250",
+      "itens": [
+       "30 minutos no estúdio",
+       "10 fotos editadas",
+       "1 cenário",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Smash the cake",
+      "preco": "R$ 490",
+      "itens": [
+       "1 hora no estúdio",
+       "Cenário e bolo",
+       "25 fotos editadas",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Completo",
+      "preco": "R$ 650",
+      "itens": [
+       "1h30 no estúdio",
+       "2 cenários",
+       "35 fotos editadas",
+       "Fotos com a família"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "profissional",
+    "nome": "Profissional",
+    "chamada": "Ensaio profissional",
+    "pedido": "o ensaio profissional",
+    "frase": "No estúdio ou na rua, no café, na sorveteria.",
+    "texto": "Fotos para o trabalho e para as redes. No estúdio, com fundo liso, ou externo: na rua, no café, na sorveteria, no restaurante.",
+    "onde": "No estúdio do Tatuapé ou em um lugar da cidade combinado com ela. Datas pelo WhatsApp.",
+    "depo": {
+     "nome": "luciana costa",
+     "texto": "…É carinhosa, atenta aos detalhes, acha cenários em lugares improváveis…"
+    },
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "fotos": [
+     {
+      "arq": "drive/Instagram_files/620957703_18085592114134282_4323336016965959657_n.webp",
+      "alt": "Mulher de terno laranja atravessando a faixa de pedestres"
+     },
+     {
+      "arq": "drive/Instagram_files/622663853_18090149813049901_9091903740723226782_n.webp",
+      "alt": "Mulher tomando sorvete na sorveteria"
+     },
+     {
+      "arq": "drive/Instagram_files/624921782_18074837213570016_2960851943630261016_n.webp",
+      "alt": "Profissional de jaleco lilás, de braços cruzados, no fundo branco"
+     },
+     {
+      "arq": "drive/Instagram_files/626033367_18313544938271575_5128791865119306888_n.webp",
+      "alt": "Mulher de cardigã rosa no café, com o tablet"
+     },
+     {
+      "arq": "drive/Instagram_files/622549335_18091840387991921_3783716250257477344_n.webp",
+      "alt": "Mulher de terno laranja no bar, com o celular"
+     },
+     {
+      "arq": "drive/Instagram_files/622700419_17994711314884309_263608628037751754_n.webp",
+      "alt": "Mulher de vestido florido com a cestinha de pêssegos, entre as folhagens"
+     },
+     {
+      "arq": "drive/Instagram_files/627144041_18093391942987366_7549641268352938766_n.webp",
+      "alt": "Profissional de jaleco lilás sorrindo, no fundo escuro"
+     },
+     {
+      "arq": "drive/Instagram_files/623702338_18053809688435666_1484724279919231663_n.webp",
+      "alt": "Mulher de terno laranja à mesa, com o notebook"
+     },
+     {
+      "arq": "drive/Instagram_files/625426298_18112416976629696_7356432020251316329_n.webp",
+      "alt": "Mulher de rosa sentada à mesa do café"
+     },
+     {
+      "arq": "drive/Instagram_files/625102086_18101389984882987_7824565358351881611_n.webp",
+      "alt": "Mulher de top rosa encostada na parede de azulejos pretos"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Estúdio",
+      "preco": "R$ 390",
+      "itens": [
+       "1 hora no estúdio",
+       "Fundo liso",
+       "15 fotos editadas",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Externo",
+      "preco": "R$ 590",
+      "itens": [
+       "1h30 em um local",
+       "2 trocas de roupa",
+       "25 fotos editadas",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Completo",
+      "preco": "R$ 850",
+      "itens": [
+       "Estúdio e externo",
+       "3 trocas de roupa",
+       "40 fotos editadas",
+       "Galeria online"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
