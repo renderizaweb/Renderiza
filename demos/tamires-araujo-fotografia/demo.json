@@ -1,0 +1,339 @@
+{
+ "pasta": "tamires-araujo-fotografia",
+ "marca": "Tamires Araújo Fotógrafa",
+ "marca_completa": "Tamires Araújo Fotógrafa",
+ "dona": "Tamires",
+ "titulo_nome": "Tamires Araújo",
+ "titulo_script": "fotografia",
+ "quem_a": "a Tamires",
+ "quem_da": "da Tamires",
+ "google": {
+  "coords": "-23.6824124,-46.5952992",
+  "fid": "0xdcd8acbfe9f4277:0xc2f019128b313595",
+  "gid": "/g/11v_1hfskm"
+ },
+ "google_nome": "Tamires Araújo Fotógrafa",
+ "endereco_maps": "Perus, São Paulo - SP",
+ "google_nota": "5,0",
+ "google_total": "39",
+ "verificado": "2026-12-02",
+ "whatsapp": "5511966597474",
+ "fone_link": "+5511966597474",
+ "instagram": "tamy.araujo1",
+ "seguidores": "3.402",
+ "mensagem": "Olá! Vi o portfólio da Tamires e queria saber mais sobre os ensaios.",
+ "cores": {
+  "fundo": "#faf7f8",
+  "papel": "#ffffff",
+  "areia": "#f3eef1",
+  "linha": "#e7dfe4",
+  "tinta": "#2a2430",
+  "tinta2": "#655c69",
+  "rosa": "#efe2ec",
+  "acento": "#74507a",
+  "acento_escuro": "#5e3f63",
+  "cafe": "#241f29"
+ },
+ "estilo": {
+  "fontes": {
+   "serif": [
+    "Playfair Display",
+    "ital,wght@0,400;0,500;1,400"
+   ],
+   "sans": [
+    "Mulish",
+    "wght@300;400;500;600"
+   ],
+   "script": [
+    "Allura",
+    ""
+   ]
+  }
+ },
+ "renderiza": {
+  "ola": "Tamires",
+  "whatsapp": "5511988697165",
+  "preco_pix": "R$ 399",
+  "parcelado": "parcelado no crédito",
+  "nota_preco": "pagamento único, sem mensalidade",
+  "valido_ate": "2026-12-09",
+  "msg_garantir": "Olá! Sou a Tamires, da Tamires Araújo Fotógrafa. Vi o portfólio que a Renderiza montou para mim e quero garantir o meu (R$ 399 no Pix ou parcelado no crédito).",
+  "msg_negociar": "Olá! Sou a Tamires, da Tamires Araújo Fotógrafa. Vi o portfólio que a Renderiza montou para mim e queria conversar sobre o valor.",
+  "msg_duvida": "Olá! Sou a Tamires, da Tamires Araújo Fotógrafa. Vi o portfólio que a Renderiza montou para mim e queria tirar uma dúvida.",
+  "codigo": "4edg"
+ },
+ "portfolio": {
+  "_sobre": "Portfólio online, versão 4 (ferramentas/demo/gerar-portfolio.py), feito com a skill demo-portfolio-fotografa. Originais: drive/ = a página do Instagram salva (pasta \"ricardoaraujofotografo\" no Drive), com posts de abril e maio de 2026 em 1440 px, e a foto de perfil dela; posts/ = o Natal de 30/11/2026, pelo embed público; google/ = Perfil da Empresa (a mãe com a bebê no cenário do chá). Pacotes e valores são EXEMPLOS, na régua de mercado de docs/nichos/fotografos.md (a demo mostra o selo).",
+  "versao": 4,
+  "local": "Perus",
+  "olho": "Estúdio de fotografia · Perus, São Paulo",
+  "titulo": "Newborn e família em Perus, na zona norte de São Paulo.",
+  "linha": "No estúdio, com o cenário da época: as flores do Dia das Mães, o Natal e os cenários de newborn.",
+  "onde": "No estúdio, em Perus, na zona norte de São Paulo. Datas pelo WhatsApp.",
+  "tira": [
+   "familia:0",
+   "newborn:0",
+   "familia:1",
+   "newborn:1",
+   "familia:2",
+   "newborn:2",
+   "familia:3"
+  ],
+  "avaliacoes": [
+   {
+    "nome": "Magali Ferreira",
+    "texto": "A Tamires é uma excelente profissional, deixa a gente bem à vontade, ainda mais quem não tem muita experiência em ser fotografado por um profissional, ela dá dicas ótimas.",
+    "tag": "Primeiro ensaio"
+   },
+   {
+    "nome": "Noely Macedo",
+    "texto": "…já fiz duas seção de fotos com ela, ensaio gestante e newborn.",
+    "tag": "Gestante e newborn"
+   },
+   {
+    "nome": "Elaine Segura",
+    "texto": "…dedicada atenciosa. Amei as fotos que ela fez na Casa das rosas.",
+    "tag": "Ensaio externo"
+   }
+  ],
+  "sobre": {
+   "olho": "Quem fotografa",
+   "titulo": "Tamires Araújo.",
+   "p": [
+    "A Tamires (Tamy, no Instagram) fotografa no estúdio dela, em Perus, na zona norte de São Paulo: newborn, gestante, família, aniversários e eventos.",
+    "Os ensaios seguem a época: em maio, a campanha Flores em Vida, do Dia das Mães; em dezembro, o cenário de Natal, para onde uma família volta pelo terceiro ano. Ela também acompanha o bebê do newborn ao primeiro aniversário."
+   ],
+   "citacao": "Quando pensei nesse especial Dia das Mães, me veio à mente o tema: Flores em Vida.",
+   "citacao_quem": "Tamires Araújo, no Instagram (abril de 2026)",
+   "fotos": [
+    {
+     "arq": "drive/Instagram_files/711709579_17969674290063619_792149700575710805_n.jpg",
+     "alt": "Tamires Araújo, a fotógrafa"
+    }
+   ],
+   "numeros": [
+    [
+     "5,0",
+     "em 39 avaliações no Google"
+    ],
+    [
+     "3.402",
+     "seguidores no Instagram"
+    ]
+   ]
+  },
+  "contato": {
+   "titulo": "Agende o seu ensaio.",
+   "p": "Datas e valores pelo WhatsApp. O estúdio fica em Perus, na zona norte de São Paulo.",
+   "endereco": [
+    "Perus",
+    "São Paulo, SP"
+   ],
+   "telefone": "(11) 96659-7474",
+   "rota": false
+  },
+  "ensaios": [
+   {
+    "id": "familia",
+    "nome": "Família",
+    "chamada": "Ensaio de família",
+    "pedido": "o ensaio de família",
+    "frase": "Mães, filhos e avós, no estúdio.",
+    "texto": "No cenário da época: as flores e a poltrona rosa do Dia das Mães, a neve e o chocolate quente do Natal. Irmãos juntos, três gerações, o bebê no colo.",
+    "depo": {
+     "nome": "Magali Ferreira",
+     "texto": "A Tamires é uma excelente profissional, deixa a gente bem à vontade, ainda mais quem não tem muita experiência em ser fotografado por um profissional, ela dá dicas ótimas."
+    },
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "fotos": [
+     {
+      "arq": "drive/Instagram_files/684199385_17965161882063619_8124376616233983495_n.webp",
+      "alt": "Mãe de pé com a filha no colo, no cenário de flores"
+     },
+     {
+      "arq": "posts/DgYPMrYo8va/DgYPMrYo8va_00.jpg",
+      "alt": "Pai, mãe e os dois filhos no cenário de Natal"
+     },
+     {
+      "arq": "drive/Instagram_files/670296386_17963491557063619_34174236006219272_n.webp",
+      "alt": "Mãe e os três filhos na poltrona rosa"
+     },
+     {
+      "arq": "drive/Instagram_files/684649492_17965163307063619_6875586720267971067_n.webp",
+      "alt": "Mãe jogando a filha para o alto, as duas rindo"
+     },
+     {
+      "arq": "drive/Instagram_files/670648899_17963618775063619_6295475295617445320_n.webp",
+      "alt": "Mãe e os três filhos deitados no tapete, vistos de cima"
+     },
+     {
+      "arq": "posts/DgYPMrYo8va/DgYPMrYo8va_07.jpg",
+      "alt": "Menina sorrindo no cenário de Natal"
+     },
+     {
+      "arq": "drive/Instagram_files/689605423_17966758617063619_2402317211722619888_n.webp",
+      "alt": "Filho abraçando a mãe por trás, no cenário de flores"
+     },
+     {
+      "arq": "posts/DgYPMrYo8va/DgYPMrYo8va_10.jpg",
+      "alt": "Família de pé no cenário de Natal"
+     },
+     {
+      "arq": "drive/Instagram_files/690056426_17966759424063619_1071689015887203335_n.webp",
+      "alt": "Mãe com a bebê no colo e os dois filhos"
+     },
+     {
+      "arq": "drive/Instagram_files/681969245_17965048158063619_2906847294002958584_n.webp",
+      "alt": "Filho beijando o rosto da mãe"
+     },
+     {
+      "arq": "posts/DgYPMrYo8va/DgYPMrYo8va_01.jpg",
+      "alt": "Menino sentado na neve, no cenário de Natal"
+     },
+     {
+      "arq": "drive/Instagram_files/689605430_17966758137063619_2231491814157713718_n.webp",
+      "alt": "Avó, mãe e neto na poltrona rosa"
+     },
+     {
+      "arq": "google/fotos/g01.jpg",
+      "alt": "Mãe com a bebê no colo, no cenário do chá"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Família",
+      "preco": "R$ 490",
+      "itens": [
+       "1 hora no estúdio",
+       "15 fotos editadas",
+       "1 cenário",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Família completa",
+      "preco": "R$ 690",
+      "itens": [
+       "1h30 no estúdio",
+       "25 fotos editadas",
+       "Pais, filhos e avós",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Gerações",
+      "preco": "R$ 990",
+      "itens": [
+       "2 horas no estúdio",
+       "40 fotos editadas",
+       "2 cenários",
+       "Galeria online"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "newborn",
+    "nome": "Newborn",
+    "chamada": "Ensaio newborn",
+    "pedido": "o ensaio newborn",
+    "frase": "Os primeiros dias, no estúdio.",
+    "texto": "No estúdio, com as mantas, as tiaras de flor e o balanço. O bebê sozinho ou no colo dos pais.",
+    "quando": "Costuma ser feito nos primeiros 15 dias de vida, quando o bebê ainda dorme a maior parte do tempo.",
+    "depo": {
+     "nome": "Noely Macedo",
+     "texto": "…já fiz duas seção de fotos com ela, ensaio gestante e newborn."
+    },
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "fotos": [
+     {
+      "arq": "drive/Instagram_files/659005053_17964470586063619_5978724681582348066_n.webp",
+      "alt": "Mãe sorrindo com o recém-nascido enrolado no colo",
+      "box": [
+       0,
+       0.53,
+       1,
+       1
+      ]
+     },
+     {
+      "arq": "drive/Instagram_files/670816829_17963099601063619_4780064962617786346_n.webp",
+      "alt": "Recém-nascido dormindo no balanço, de macacão"
+     },
+     {
+      "arq": "drive/Instagram_files/684115659_17965522497063619_6409283896190406659_n.webp",
+      "alt": "Recém-nascida dormindo, de tiara de flores"
+     },
+     {
+      "arq": "drive/Instagram_files/684068487_17965532805063619_7032678336609455579_n.webp",
+      "alt": "Pai e mãe com a recém-nascida enrolada de vermelho",
+      "box": [
+       0,
+       0,
+       1,
+       0.49
+      ]
+     },
+     {
+      "arq": "drive/Instagram_files/662608186_17962652217063619_8768172606624722210_n.webp",
+      "alt": "Recém-nascido dormindo com a Bíblia nas mãos"
+     },
+     {
+      "arq": "drive/Instagram_files/684121507_17965430247063619_8318492298380347961_n.webp",
+      "alt": "Bebê de tiara de flores, deitada no barco de flores"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Essencial",
+      "preco": "R$ 890",
+      "itens": [
+       "2 horas no estúdio",
+       "15 fotos editadas",
+       "1 cenário",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Completo",
+      "preco": "R$ 1.290",
+      "itens": [
+       "3 horas no estúdio",
+       "25 fotos editadas",
+       "2 cenários",
+       "Fotos com os pais e irmãos"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Premium",
+      "preco": "R$ 1.790",
+      "itens": [
+       "Até 4 horas no estúdio",
+       "35 fotos editadas",
+       "Todos os cenários",
+       "Galeria online"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
