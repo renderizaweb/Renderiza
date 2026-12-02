@@ -2,7 +2,7 @@
 
 Voz: MBROLA br4 (voz brasileira) com a melodia nota a nota (apt: espeak-ng mbrola mbrola-br4).
 Base: ukulele (Karplus-Strong), baixo, glockenspiel e percussão, tudo sintetizado aqui.
-Uso: python3 musica.py <musica.json> <saida.wav>
+Uso: python3 musica.py <musica.json> <saida.wav> [voz.wav]  (voz.wav pronta, da voz_neural.py, no lugar da MBROLA)
 """
 import json
 import subprocess
@@ -147,7 +147,7 @@ ACORDES = {'C': ([67, 60, 64, 72], 48, 55), 'G7': ([67, 62, 65, 71], 43, 50),
            'F': ([69, 60, 65, 69], 41, 48), 'G': ([67, 62, 67, 71], 43, 50)}
 
 
-def main(entrada, saida):
+def main(entrada, saida, voz_wav=None):
     np.random.seed(7)
     d = json.load(open(entrada))
     spb = 60 / d['bpm']
@@ -213,7 +213,13 @@ def main(entrada, saida):
     put(ruido(1.2, 3, 4000, 15000), 30 * spb, 0.05)
 
     # voz, com uma dobra leve para encorpar
-    v = voz(d)
+    if voz_wav:
+        sr_v, v = wavfile.read(voz_wav)
+        v = v.astype(np.float64) / (32768 if v.dtype == np.int16 else 1)
+        if sr_v != SR:
+            v = resample_poly(v, SR, sr_v)
+    else:
+        v = voz(d)
     v = v / (np.max(np.abs(v)) + 1e-9)
     dobra = np.concatenate([np.zeros(int(0.016 * SR)), v])[:len(v)]
     v = reverb(v + 0.3 * dobra, 1.0, 0.22)
@@ -229,4 +235,4 @@ def main(entrada, saida):
 
 
 if __name__ == '__main__':
-    main(sys.argv[1], sys.argv[2])
+    main(sys.argv[1], sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None)

@@ -99,4 +99,7 @@ Claude produzindo e ele aprovando e subindo. Primeira prévia em `previa/`: a ab
 Tudo gerado por código, sem vídeo de IA: desenhos em SVG animados no Chromium (`abertura.html`, `gravar.mjs`),
 melodia e base sintetizadas e voz cantada pela MBROLA br4 (`musica.py`, `musica.json`; precisa de
 `apt install espeak-ng mbrola mbrola-br4` e `pip install scipy`). Gerar: `node docs/youtube/previa/gravar.mjs <pasta>`.
-A voz é provisória (sintética); a final sai de uma ferramenta de voz com uso comercial liberado.
+Versão 2 (02/12/2026): a voz passou a ser neural (Kokoro, voz pf_dora, licença Apache 2.0), com o "Oi, crianças!"
+falado e a música cantada nas notas (`voz_neural.py`, em Python 3.12 com torch CPU, kokoro, pyworld e librosa;
+a voz sai em `<pasta>/voz.wav` e o `gravar.mjs` usa sozinho). Para canto de verdade, o próximo degrau é uma
+ferramenta de música com voz e uso comercial liberado.

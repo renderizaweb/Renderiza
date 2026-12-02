@@ -36,7 +36,8 @@ if (soQuadros) {
   }
 } else {
   const wav = path.join(trab, 'musica.wav');
-  execFileSync('python3', [path.join(aqui, 'musica.py'), path.join(aqui, 'musica.json'), wav]);
+  const voz = path.join(trab, 'voz.wav'); // se existir, é a voz neural (voz_neural.py)
+  execFileSync('python3', [path.join(aqui, 'musica.py'), path.join(aqui, 'musica.json'), wav, ...(fs.existsSync(voz) ? [voz] : [])]);
   const dur = song.batidas * 60 / song.bpm + 1.2;
   const pasta = path.join(trab, 'quadros');
   fs.rmSync(pasta, { recursive: true, force: true }); fs.mkdirSync(pasta, { recursive: true });
