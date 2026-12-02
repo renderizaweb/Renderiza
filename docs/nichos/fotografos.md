@@ -275,9 +275,12 @@ mesmo visual, a mesma faixa da Renderiza e o mesmo rastreio (cada página conta 
   | Ensaio | Mercado (SP) | Na demo |
   |---|---|---|
   | Gestante (estúdio) | R$ 300 a 900 nos guias; R$ 600 a 1.500 nas capitais; estúdios de SP a partir de R$ 1.200 | R$ 690 (15 fotos) · 990 (25) · 1.490 (40) |
+  | Parto | fotógrafas de parto de SP: a partir de R$ 2.365; só foto R$ 2.900, foto e vídeo R$ 3.500; média de R$ 3.000 a 5.000 | R$ 3.290 (plantão a partir da 37ª semana, 80 fotos) |
+  | Newborn (estúdio) | R$ 800 a 4.000 nos guias (15 fotos R$ 450 a 1.500; 20 fotos R$ 600 a 2.000); sessão de bebê em SP ~R$ 700 | R$ 890 (15) · 1.290 (25) · 1.790 (35) |
   | Família (estúdio) | R$ 300 a 800 nos guias; estúdios: 10 fotos R$ 360 a 400, 20 fotos R$ 490 a 600, 40 fotos R$ 750 a 800 | R$ 490 (15) · 690 (25) · 990 (40); mini de 10 fotos R$ 450 |
   | Infantil e smash | sessão de bebê em SP ~R$ 700; smash a partir de ~R$ 350, estúdios R$ 369 a 1.000 e até R$ 2.250 | R$ 450 · smash R$ 690 · 990 |
   | Acompanhamento (1º ano) | newborn R$ 400 a 2.500; cada sessão R$ 200 a 500 | R$ 2.990 (newborn, 3 ensaios e smash) |
+  | Mês a mês | cada sessão R$ 200 a 500 | avulso R$ 390 (10 fotos) · 12 ensaios R$ 4.490 (um por mês, smash no 12º) |
   | Festa infantil | 3 horas: R$ 400 a 1.620; média paga em SP R$ 1.250 a 1.500 | 2h R$ 790 · 3h 1.090 · 4h 1.390 |
   | Retrato profissional | estúdio: 1h com 10 fotos ~R$ 330; 2h com 10 fotos R$ 940; retrato corporativo R$ 800 a 3.000 | R$ 590 (15) · 890 (25) · 1.290 (40) |
   | Feminino | estúdios de SP: R$ 800 (15 fotos) a R$ 1.500 (25 fotos e maquiagem); R$ 1.450 a 2.290 | R$ 790 (15) · 1.190 (25) · 1.590 (35, maquiagem) |
@@ -288,7 +291,8 @@ mesmo visual, a mesma faixa da Renderiza e o mesmo rastreio (cada página conta 
   (gestante, smash, bebês), agnaldoteixeira.com.br (tabela por nicho 2026), workfly.com.br (SP 2026), freelans.com.br,
   clapbase.com.br, mekanfoto.com.br e as tabelas de f5foto.com.br, rosielearruda.com.br, kethelenalinefotografia.com.br,
   estudiokenzo.com.br, thamiandrade.com.br, focoearte.com.br, studioriveira.com, larimoraes.com, kallphotos.com.br,
-  rsmjphoto.com.br e primeirominutofotografia.com.br. São referências de faixa (muitas páginas são de quem vende o
+  rsmjphoto.com.br e primeirominutofotografia.com.br; para o parto, as páginas de anapaulalopes.com e
+  ivetesiqueira.com.br (fotografia de parto em SP, 2026) e o guia de parto da primeirominutofotografia.com.br. São referências de faixa (muitas páginas são de quem vende o
   serviço): na dúvida, o valor mais alto.
 - Na faixa da Renderiza: "o portfólio completo (5 páginas)" e a dica "perguntaram quanto custa o newborn? Mande o link
   da página do newborn".
