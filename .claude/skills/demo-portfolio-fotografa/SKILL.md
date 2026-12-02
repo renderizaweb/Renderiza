@@ -199,6 +199,8 @@ fica na Cidade Edson, em Suzano. São duas fotógrafas: 'as meninas', como as cl
 - **Ensaio a domicílio** (Roberta): `onde` no ensaio ou no `portfolio` e `contato.rota: false` (sem "Como chegar").
   O tema escuro sai sozinho quando o fundo do estúdio é escuro (Ray).
 - **Pacotes:** são exemplo (a página mostra o selo "Pacotes e valores de exemplo"); nomes simples, itens concretos.
+  **Valores na média do mercado de SP ou acima, nunca abaixo** (a régua e as fontes: `docs/nichos/fotografos.md`,
+  "Valores de exemplo: a régua"); a quantidade de fotos acompanha o preço.
 - **Fotógrafo homem:** "o Guilherme", "do Guilherme". **Dupla ou casal:** plural, e a ficha diz para falar com os dois.
 - **`renderiza.ola`** é o nome de quem atende, confirmado nas avaliações. **Nunca deixe vazio**: o gerador escreve "Ana"
   no lugar.
