@@ -1,0 +1,436 @@
+{
+ "pasta": "day-cordeiro-fotografia",
+ "marca": "Day Cordeiro Fotografia",
+ "marca_completa": "Day Cordeiro Fotografia",
+ "dona": "Day",
+ "titulo_nome": "Day Cordeiro",
+ "titulo_script": "fotografia",
+ "quem_a": "a Day",
+ "quem_da": "da Day",
+ "google": {
+  "coords": "-23.6183607,-46.527409",
+  "fid": "0x94ce43af78cf5f27:0x143fc1dc87c3c6b7",
+  "gid": "/g/11xyg2z9ww"
+ },
+ "google_nome": "Day Cordeiro Fotografia",
+ "endereco_maps": "R. Taubaté, 460 - Utinga, Santo André - SP",
+ "google_nota": "5,0",
+ "google_total": "23",
+ "verificado": "2026-12-02",
+ "whatsapp": "5511986935777",
+ "fone_link": "+5511986935777",
+ "instagram": "daycordeirofotografia",
+ "seguidores": "1.860",
+ "mensagem": "Olá! Vi o portfólio da Day e queria saber mais sobre os ensaios.",
+ "cores": {
+  "fundo": "#fbf8f5",
+  "papel": "#ffffff",
+  "areia": "#f4ede6",
+  "linha": "#e9ded4",
+  "tinta": "#2b241f",
+  "tinta2": "#6a5d53",
+  "rosa": "#f2e4da",
+  "acento": "#a5553a",
+  "acento_escuro": "#8a4630",
+  "cafe": "#2b221d"
+ },
+ "estilo": {
+  "fontes": {
+   "serif": [
+    "Cormorant Garamond",
+    "ital,wght@0,500;0,600;1,500"
+   ],
+   "sans": [
+    "Montserrat",
+    "wght@300;400;500"
+   ],
+   "script": [
+    "Italianno",
+    ""
+   ]
+  }
+ },
+ "renderiza": {
+  "ola": "Day",
+  "whatsapp": "5511988697165",
+  "preco_pix": "R$ 399",
+  "parcelado": "parcelado no crédito",
+  "nota_preco": "pagamento único, sem mensalidade",
+  "valido_ate": "2026-12-09",
+  "msg_garantir": "Olá! Sou a Day, da Day Cordeiro Fotografia. Vi o portfólio que a Renderiza montou para mim e quero garantir o meu (R$ 399 no Pix ou parcelado no crédito).",
+  "msg_negociar": "Olá! Sou a Day, da Day Cordeiro Fotografia. Vi o portfólio que a Renderiza montou para mim e queria conversar sobre o valor.",
+  "msg_duvida": "Olá! Sou a Day, da Day Cordeiro Fotografia. Vi o portfólio que a Renderiza montou para mim e queria tirar uma dúvida.",
+  "codigo": "ymxb"
+ },
+ "portfolio": {
+  "_sobre": "Portfólio online, versão 4 (ferramentas/demo/gerar-portfolio.py), feito com a skill demo-portfolio-fotografa. Originais: drive/ = a página do Instagram salva, com a grade de novembro de 2021 a janeiro de 2022 (até 1440 px) e a foto de perfil; posts/ = os 5 carrosséis de Natal de novembro de 2026, até 3744 px, pelo embed público; google/ = Perfil da Empresa (a menina de 1 ano e a família dos balões de coração). Pacotes e valores são EXEMPLOS, na régua de mercado de docs/nichos/fotografos.md (a demo mostra o selo).",
+  "_dela": {
+   "sobre.citacao": "legenda do Natal do casal com a cachorrinha, 2026"
+  },
+  "versao": 4,
+  "local": "Santo André",
+  "olho": "Estúdio de fotografia · Santo André, SP",
+  "titulo": "Famílias, crianças e casais em Santo André.",
+  "linha": "No estúdio de luz natural, na Rua Taubaté, e ao ar livre.",
+  "tira": [
+   "familia:0",
+   "infantil:0",
+   "casal:0",
+   "familia:1",
+   "infantil:1",
+   "casal:1",
+   "familia:2"
+  ],
+  "avaliacoes": [
+   {
+    "nome": "pamela diniz",
+    "texto": "Fomos muito bem recebidos desde o primeiro momento, com um atendimento atencioso, acolhedor e profissional. O estúdio é muito agradável…",
+    "tag": "Estúdio"
+   },
+   {
+    "nome": "Vivi Holanda",
+    "texto": "…ela tem um cuidado e uma dedicação que fazem toda a diferença. Me senti super à vontade durante o ensaio…",
+    "tag": "Ensaio"
+   },
+   {
+    "nome": "Shirley Maria de Abreu Ladeia",
+    "texto": "…que registrou no meu casamento e dos meus familiares!!! … deixa o ambiente agradável, todo organizado, da todo suporte que precisamos…",
+    "tag": "Casamento e família"
+   }
+  ],
+  "sobre": {
+   "olho": "Quem fotografa",
+   "titulo": "Day Cordeiro.",
+   "p": [
+    "A Day fotografa no estúdio dela, na Rua Taubaté, em Santo André, com muita luz natural: famílias, crianças, casais e eventos. O estúdio também é alugado para outros fotógrafos.",
+    "Em dezembro, ela monta dois cenários de Natal: a sala com as árvores e a cozinha dos biscoitos. Em novembro de 2026, restavam duas vagas na agenda do Natal."
+   ],
+   "citacao": "Porque família também tem patinhas.",
+   "citacao_quem": "Day Cordeiro, no Instagram, sobre o Natal de um casal com a cachorrinha",
+   "fotos": [
+    {
+     "arq": "drive/Instagram_files/901195624_18099498359671906_1788918498257372369_n.jpg",
+     "alt": "Day Cordeiro com a câmera"
+    }
+   ],
+   "numeros": [
+    [
+     "5,0",
+     "em 23 avaliações no Google"
+    ],
+    [
+     "1.860",
+     "seguidores no Instagram"
+    ]
+   ]
+  },
+  "contato": {
+   "titulo": "Agende o seu ensaio.",
+   "p": "Datas e valores pelo WhatsApp. O estúdio fica na Rua Taubaté, em Santo André.",
+   "endereco": [
+    "Rua Taubaté, 460",
+    "Utinga, Santo André, SP"
+   ],
+   "telefone": "(11) 98693-5777",
+   "rota": true
+  },
+  "ensaios": [
+   {
+    "id": "familia",
+    "nome": "Família",
+    "chamada": "Ensaio de família",
+    "pedido": "o ensaio de família",
+    "frase": "Os pais, os filhos e até o cachorro.",
+    "texto": "No estúdio, com a luz da janela e o cenário da época (em dezembro, a sala de Natal e a cozinha dos biscoitos), ou ao ar livre, no fim da tarde.",
+    "depo": {
+     "nome": "pamela diniz",
+     "texto": "Fomos muito bem recebidos desde o primeiro momento, com um atendimento atencioso, acolhedor e profissional. O estúdio é muito agradável…"
+    },
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "fotos": [
+     {
+      "arq": "drive/Instagram_files/622564531_18104342119762063_6871577534964403248_n.jpg",
+      "alt": "Pai, mãe e a bebê de saia de tule, ao ar livre"
+     },
+     {
+      "arq": "posts/Df3hz2WG5jh/Df3hz2WG5jh_02.jpg",
+      "alt": "Pai, mãe e as três filhas no cenário de Natal"
+     },
+     {
+      "arq": "posts/Df3mbhkmwj_/Df3mbhkmwj__08.jpg",
+      "alt": "Pai de pé com as duas filhas, na cozinha de Natal"
+     },
+     {
+      "arq": "drive/Instagram_files/619818931_18060728111640909_65346277890581963_n.jpg",
+      "alt": "Pai com o filho no colo, de camisas iguais"
+     },
+     {
+      "arq": "posts/Df8ALSXm-b3/Df8ALSXm-b3_16.jpg",
+      "alt": "Casal, a filha e o cachorro no cenário de Natal"
+     },
+     {
+      "arq": "posts/Df3hz2WG5jh/Df3hz2WG5jh_04.jpg",
+      "alt": "Mãe com as duas bebês no colo"
+     },
+     {
+      "arq": "posts/Df3mbhkmwj_/Df3mbhkmwj__02.jpg",
+      "alt": "Família jogando farinha na mesa dos biscoitos"
+     },
+     {
+      "arq": "posts/Df3hz2WG5jh/Df3hz2WG5jh_06.jpg",
+      "alt": "Pais brincando com as filhas no tapete"
+     },
+     {
+      "arq": "google/fotos/g02.jpg",
+      "alt": "Pai, mãe e a filha diante dos balões de coração"
+     },
+     {
+      "arq": "posts/Df8ALSXm-b3/Df8ALSXm-b3_17.jpg",
+      "alt": "Mãe e filha brindando com as canecas"
+     },
+     {
+      "arq": "posts/Df3hz2WG5jh/Df3hz2WG5jh_05.jpg",
+      "alt": "Pai com as filhas no colo, diante da árvore"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Família",
+      "preco": "R$ 490",
+      "itens": [
+       "1 hora no estúdio",
+       "15 fotos editadas",
+       "1 cenário",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Família completa",
+      "preco": "R$ 690",
+      "itens": [
+       "1h30 de ensaio",
+       "25 fotos editadas",
+       "2 cenários",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Família estendida",
+      "preco": "R$ 990",
+      "itens": [
+       "2 horas de ensaio",
+       "40 fotos editadas",
+       "Avós e primos",
+       "Galeria online"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "infantil",
+    "nome": "Infantil",
+    "chamada": "Ensaio infantil",
+    "pedido": "o ensaio infantil",
+    "frase": "Farinha nas mãos, gorro e meia vermelha.",
+    "texto": "No estúdio, com os cenários: o de borboletas do primeiro aninho e, em dezembro, a cozinha onde as crianças fazem biscoitos de verdade.",
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "fotos": [
+     {
+      "arq": "posts/Df3lVVmG-ZY/Df3lVVmG-ZY_00.jpg",
+      "alt": "Bebê de pé, de suéter de Natal e meias vermelhas"
+     },
+     {
+      "arq": "google/fotos/g01.jpg",
+      "alt": "Menina de 1 ano de vestido lilás, no cenário de borboletas"
+     },
+     {
+      "arq": "posts/Df3lVVmG-ZY/Df3lVVmG-ZY_04.jpg",
+      "alt": "Menina abraçada ao urso de pelúcia"
+     },
+     {
+      "arq": "posts/DfucO4Lm9qR/DfucO4Lm9qR_13.jpg",
+      "alt": "Menino de gorro de Papai Noel com as mãos na farinha"
+     },
+     {
+      "arq": "posts/Df3lVVmG-ZY/Df3lVVmG-ZY_09.jpg",
+      "alt": "Duas irmãs de vestido rosa, de pé diante da árvore"
+     },
+     {
+      "arq": "posts/Df3mbhkmwj_/Df3mbhkmwj__11.jpg",
+      "alt": "Menina sorrindo com o rosto sujo de farinha"
+     },
+     {
+      "arq": "posts/Df3lVVmG-ZY/Df3lVVmG-ZY_05.jpg",
+      "alt": "Bebê de suéter vermelho, deitada de bruços"
+     },
+     {
+      "arq": "posts/DfucO4Lm9qR/DfucO4Lm9qR_05.jpg",
+      "alt": "Irmãos fazendo biscoitos na cozinha de Natal"
+     },
+     {
+      "arq": "posts/Df3lVVmG-ZY/Df3lVVmG-ZY_03.jpg",
+      "alt": "Menina de tiara vermelha apoiada no sofá"
+     },
+     {
+      "arq": "posts/DfucO4Lm9qR/DfucO4Lm9qR_15.jpg",
+      "alt": "Menina de gorro batendo a farinha das mãos"
+     },
+     {
+      "arq": "posts/Df3lVVmG-ZY/Df3lVVmG-ZY_12.jpg",
+      "alt": "Irmãs sentadas no sofá branco"
+     },
+     {
+      "arq": "posts/Df3lVVmG-ZY/Df3lVVmG-ZY_07.jpg",
+      "alt": "Menino de gorro sentado no sofá com a irmã"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Infantil",
+      "preco": "R$ 450",
+      "itens": [
+       "1 hora no estúdio",
+       "15 fotos editadas",
+       "1 cenário",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Infantil completo",
+      "preco": "R$ 690",
+      "itens": [
+       "1h30 no estúdio",
+       "25 fotos editadas",
+       "2 cenários",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Irmãos",
+      "preco": "R$ 990",
+      "itens": [
+       "2 horas no estúdio",
+       "40 fotos editadas",
+       "Fotos com os pais",
+       "Galeria online"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "casal",
+    "nome": "Casal",
+    "chamada": "Ensaio de casal",
+    "pedido": "o ensaio de casal",
+    "frase": "No jardim, na pizzaria ou de pijama no Natal.",
+    "texto": "Ao ar livre, no fim da tarde, num lugar que tenha a ver com vocês, ou no estúdio, com o cenário da época.",
+    "depo": {
+     "nome": "Léia Lopes",
+     "texto": "…ela consegue deixar o momento leve e descontraído, o que faz toda a diferença no resultado final."
+    },
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "fotos": [
+     {
+      "arq": "drive/Instagram_files/621809180_18079577222249165_6045303576858385559_n.jpg",
+      "alt": "Casal de pé no jardim, ela de vestido pink"
+     },
+     {
+      "arq": "posts/Df8ALSXm-b3/Df8ALSXm-b3_04.jpg",
+      "alt": "Casal de pijama xadrez com o cachorro, no cenário de Natal"
+     },
+     {
+      "arq": "drive/Instagram_files/626599904_18092912422789429_7459022359608255856_n.jpg",
+      "alt": "Ele abraçando ela por trás, os dois sorrindo"
+     },
+     {
+      "arq": "drive/Instagram_files/628354416_18443966791105797_405427959368925307_n.jpg",
+      "alt": "Casal se beijando entre as árvores"
+     },
+     {
+      "arq": "posts/Df8ALSXm-b3/Df8ALSXm-b3_09.jpg",
+      "alt": "Casal de pijama sentado no sofá"
+     },
+     {
+      "arq": "drive/Instagram_files/620978727_18052925330438283_6797590961824418425_n.jpg",
+      "alt": "Ela beijando o rosto dele, na pizzaria"
+     },
+     {
+      "arq": "drive/Instagram_files/622914116_18113502436625582_2339240436538938981_n.jpg",
+      "alt": "Casal abraçado, rindo, no jardim"
+     },
+     {
+      "arq": "posts/Df8ALSXm-b3/Df8ALSXm-b3_02.jpg",
+      "alt": "Casal no tapete, diante das árvores de Natal"
+     },
+     {
+      "arq": "drive/Instagram_files/621085160_18035406194547239_829413537260434161_n.jpg",
+      "alt": "Casal de mãos dadas entre as palmeiras"
+     },
+     {
+      "arq": "posts/Df8ALSXm-b3/Df8ALSXm-b3_10.jpg",
+      "alt": "Casal de rosto colado, de pijama xadrez"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Casal",
+      "preco": "R$ 490",
+      "itens": [
+       "1 hora de ensaio",
+       "15 fotos editadas",
+       "1 local",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Casal completo",
+      "preco": "R$ 690",
+      "itens": [
+       "1h30 de ensaio",
+       "25 fotos editadas",
+       "2 looks",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Pré-wedding",
+      "preco": "R$ 990",
+      "itens": [
+       "2 horas de ensaio",
+       "40 fotos editadas",
+       "2 locais",
+       "Galeria online"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
