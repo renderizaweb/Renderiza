@@ -1,0 +1,430 @@
+{
+ "pasta": "as-fotos-de-daniela",
+ "marca": "As fotos de Daniela",
+ "marca_completa": "As fotos de Daniela",
+ "dona": "Daniela",
+ "titulo_nome": "As fotos de",
+ "titulo_script": "Daniela",
+ "quem_a": "a Dani",
+ "quem_da": "da Dani",
+ "google": {
+  "coords": "-23.6824124,-46.5399359",
+  "fid": "0x66175d074d8c4b69:0x291feec7bb89afea",
+  "gid": "/g/11wtkfnm45"
+ },
+ "google_nome": "As fotos de Daniela / As fotos para dois",
+ "endereco_maps": "São Paulo - SP",
+ "google_nota": "5,0",
+ "google_total": "48",
+ "verificado": "2026-12-02",
+ "whatsapp": "5511987087518",
+ "fone_link": "+5511987087518",
+ "instagram": "asfotosdedaniela",
+ "seguidores": "3.529",
+ "mensagem": "Olá! Vi o portfólio da Dani e queria saber mais sobre os ensaios.",
+ "cores": {
+  "fundo": "#fbfaf7",
+  "papel": "#ffffff",
+  "areia": "#f3f1ea",
+  "linha": "#e4e0d4",
+  "tinta": "#24251f",
+  "tinta2": "#62625a",
+  "rosa": "#e6e3d3",
+  "acento": "#5f6b3e",
+  "acento_escuro": "#4b5531",
+  "cafe": "#1f201b"
+ },
+ "estilo": {
+  "fontes": {
+   "serif": [
+    "EB Garamond",
+    "ital,wght@0,400;0,500;1,400"
+   ],
+   "sans": [
+    "Karla",
+    "wght@300;400;500;600"
+   ],
+   "script": [
+    "Pinyon Script",
+    ""
+   ]
+  }
+ },
+ "renderiza": {
+  "ola": "Dani",
+  "whatsapp": "5511988697165",
+  "preco_pix": "R$ 399",
+  "parcelado": "parcelado no crédito",
+  "nota_preco": "pagamento único, sem mensalidade",
+  "valido_ate": "2026-12-09",
+  "msg_garantir": "Olá! Sou a Dani, d’As fotos de Daniela. Vi o portfólio que a Renderiza montou para mim e quero garantir o meu (R$ 399 no Pix ou parcelado no crédito).",
+  "msg_negociar": "Olá! Sou a Dani, d’As fotos de Daniela. Vi o portfólio que a Renderiza montou para mim e queria conversar sobre o valor.",
+  "msg_duvida": "Olá! Sou a Dani, d’As fotos de Daniela. Vi o portfólio que a Renderiza montou para mim e queria tirar uma dúvida.",
+  "codigo": "m3n4"
+ },
+ "portfolio": {
+  "_sobre": "Portfólio online, versão 4 (ferramentas/demo/gerar-portfolio.py), feito com a skill demo-portfolio-fotografa. Originais: google/ = Perfil da Empresa (casais, casamentos e a foto dela com a câmera); drive/ = a grade salva (posts de dez/2021, ensaios femininos, 1440 px); posts/ = os carrosséis de Natal de novembro de 2026 (até 3072 x 4096). Pacotes e valores são EXEMPLOS (a demo mostra o selo).",
+  "versao": 4,
+  "local": "São Paulo",
+  "olho": "Fotógrafa · São Paulo, SP",
+  "titulo": "Retratos de mulheres, casais e famílias em São Paulo.",
+  "linha": "Ensaio feminino, pré-wedding, casamento e família. O lugar do ensaio é combinado com ela.",
+  "onde": "O lugar do ensaio é combinado com ela, em São Paulo. Datas pelo WhatsApp.",
+  "tira": [
+   "casal:0",
+   "feminino:0",
+   "casal:1",
+   "feminino:1",
+   "casal:2",
+   "feminino:2",
+   "casal:3"
+  ],
+  "avaliacoes": [
+   {
+    "nome": "Rarine nicacio",
+    "tag": "Pré-wedding",
+    "texto": "…fez com que nosso pré-wedding fosse leve, gostoso e cheio de momentos que guardarei com muito carinho. Não foi só sobre fotografar, foi sobre nos fazer sentir à vontade…"
+   },
+   {
+    "nome": "Aldenisse Albino",
+    "tag": "Ensaio com os filhos",
+    "texto": "Sempre dá dicas de poses para que as fotos fiquem ainda mais bonitas e tem todo o cuidado de ajustar os pequenos detalhes…"
+   },
+   {
+    "nome": "Barbara Kumagai",
+    "tag": "Há vários anos",
+    "texto": "Há vários anos, tenho o privilégio de ter essa profissional… registrando alguns dos momentos mais importantes e especiais da minha vida."
+   }
+  ],
+  "sobre": {
+   "olho": "Quem fotografa",
+   "titulo": "Daniela Sobral, a Dani.",
+   "p": [
+    "A Dani fotografa mulheres, casais e famílias em São Paulo. Os casais e casamentos também estão no @asfotosparadois, e as gestantes e famílias no @asfotospararecordar.",
+    "Nos destaques do Instagram estão ainda gestante, bebês, aniversário infantil, eventos, parto e corporativo."
+   ],
+   "citacao": "Meu segundo encontro com essa princesa.",
+   "citacao_quem": "Daniela Sobral, no Instagram (o Natal de uma bebê que ela já tinha fotografado)",
+   "fotos": [
+    {
+     "arq": "google/fotos/g00.jpg",
+     "alt": "A Dani com a câmera"
+    }
+   ],
+   "numeros": [
+    [
+     "5,0",
+     "em 48 avaliações no Google"
+    ],
+    [
+     "3.529",
+     "seguidores no Instagram"
+    ]
+   ]
+  },
+  "contato": {
+   "titulo": "Agende o seu ensaio.",
+   "p": "Datas e valores pelo WhatsApp. O lugar do ensaio é combinado com ela, em São Paulo.",
+   "endereco": [
+    "Ensaios em São Paulo, SP"
+   ],
+   "telefone": "(11) 98708-7518",
+   "rota": false
+  },
+  "ensaios": [
+   {
+    "id": "casal",
+    "nome": "Casal",
+    "chamada": "Pré-wedding e casamento",
+    "pedido": "o ensaio de casal",
+    "frase": "Pré-wedding, casamento civil e a festa.",
+    "texto": "O pré-wedding é na rua ou no lugar que o casal escolher. No casamento, ela fotografa o making of, a cerimônia e a festa.",
+    "onde": "O lugar é combinado com o casal, em São Paulo. Datas pelo WhatsApp.",
+    "depo": {
+     "nome": "sara santos",
+     "texto": "Ela fotografou meu casamento civil, making of e a festa de casamento. Eu e o meu esposo não somos acostumado com fotos e ela conseguiu nos deixar super confortável."
+    },
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "fotos": [
+     {
+      "arq": "google/fotos/g03.jpg",
+      "alt": "Casal se beijando numa rua estreita do centro"
+     },
+     {
+      "arq": "google/fotos/g04.jpg",
+      "alt": "Casal rindo junto, em preto e branco"
+     },
+     {
+      "arq": "google/fotos/g07.jpg",
+      "alt": "Noiva mostrando a aliança, abraçada pelo noivo"
+     },
+     {
+      "arq": "google/fotos/g02.jpg",
+      "alt": "Casal abraçado, em preto e branco"
+     },
+     {
+      "arq": "google/fotos/g08.jpg",
+      "alt": "Noivos à noite, sobre a avenida iluminada"
+     },
+     {
+      "arq": "google/fotos/g06.jpg",
+      "alt": "Casamento civil: os noivos com o buquê"
+     },
+     {
+      "arq": "google/fotos/g01.jpg",
+      "alt": "Casal de rosto colado, em preto e branco"
+     },
+     {
+      "arq": "google/fotos/g09.jpg",
+      "alt": "Noivos e convidados depois da cerimônia"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Pré-wedding",
+      "preco": "R$ 590",
+      "itens": [
+       "1h30 em um local",
+       "2 trocas de roupa",
+       "40 fotos editadas",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Casamento civil",
+      "preco": "R$ 990",
+      "itens": [
+       "Making of e cerimônia",
+       "Fotos com a família",
+       "150 fotos editadas",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Casamento e festa",
+      "preco": "R$ 1.890",
+      "itens": [
+       "Making of, cerimônia e festa",
+       "Até 6 horas",
+       "300 fotos editadas",
+       "Galeria online"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "feminino",
+    "nome": "Feminino",
+    "chamada": "Ensaio feminino",
+    "pedido": "o ensaio feminino",
+    "frase": "Só ela, ao ar livre ou num lugar fechado.",
+    "texto": "Retratos de uma mulher, sozinha: na rua, entre plantas, num campo de lavanda ou diante de uma porta colorida.",
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "fotos": [
+     {
+      "arq": "drive/Instagram_files/650212101_18102723128509473_1911853763275076441_n.jpg",
+      "alt": "Moça de vestido verde com um buquê de flores secas, ao ar livre"
+     },
+     {
+      "arq": "drive/Instagram_files/630116566_18416470429189528_5301761781880484037_n.jpg",
+      "alt": "Moça de blusa vermelha e bandana, na rua"
+     },
+     {
+      "arq": "drive/Instagram_files/652768351_18104090914842255_2103198384636088423_n.jpg",
+      "alt": "Moça entre folhas grandes"
+     },
+     {
+      "arq": "drive/Instagram_files/639625736_18568865662042321_993970811740837006_n.jpg",
+      "alt": "Moça encostada na porta vermelha"
+     },
+     {
+      "arq": "drive/Instagram_files/654692567_18093599158847542_3402504130784456428_n.jpg",
+      "alt": "Moça de preto num campo de lavanda"
+     },
+     {
+      "arq": "drive/Instagram_files/651428007_18056940758427919_2418756622970773116_n.jpg",
+      "alt": "Moça de camisa xadrez, de lado"
+     },
+     {
+      "arq": "drive/Instagram_files/658736499_18512152441078555_3943134666880670647_n.jpg",
+      "alt": "Moça com borboletas no cabelo"
+     },
+     {
+      "arq": "drive/Instagram_files/653535974_18108667051697585_3865116880359766031_n.jpg",
+      "alt": "Moça de vestido preto olhando por cima do ombro, entre as plantas"
+     },
+     {
+      "arq": "drive/Instagram_files/650951455_18096696251476026_6305884926654886340_n.jpg",
+      "alt": "Moça de cabelo cacheado e jaqueta jeans"
+     },
+     {
+      "arq": "google/fotos/g12.jpg",
+      "alt": "Mulher lendo um livro, de camisa verde"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Essencial",
+      "preco": "R$ 390",
+      "itens": [
+       "1 hora",
+       "1 troca de roupa",
+       "20 fotos editadas",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Completo",
+      "preco": "R$ 590",
+      "itens": [
+       "2 horas",
+       "3 trocas de roupa",
+       "35 fotos editadas",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Com maquiagem",
+      "preco": "R$ 790",
+      "itens": [
+       "2 horas",
+       "Maquiagem",
+       "3 trocas de roupa",
+       "45 fotos editadas"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "natal",
+    "nome": "Natal",
+    "chamada": "Ensaio de Natal em família",
+    "pedido": "o ensaio de Natal",
+    "frase": "Em família, com a árvore montada.",
+    "texto": "No estúdio com o cenário de Natal: a árvore, o sofá xadrez, as luzes. Pais, filhos e bebês, de pijama combinando ou de roupa clara.",
+    "quando": "Em novembro e dezembro. A agenda do Natal 2026 está aberta.",
+    "depo": {
+     "nome": "Aldenisse Albino",
+     "texto": "Como tenho filhos… a paciência e a criatividade dela para distraí-los, conquistar a atenção deles e registrar… momentos espontâneos."
+    },
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "fotos": [
+     {
+      "arq": "posts/DgLhz6_HVZU/DgLhz6_HVZU_04.jpg",
+      "alt": "Família de pijama de Natal ao pé da árvore"
+     },
+     {
+      "arq": "posts/DgROkW6ltF3/DgROkW6ltF3_07.jpg",
+      "alt": "Pais e o filho rindo, sentados diante da árvore"
+     },
+     {
+      "arq": "posts/DgLhz6_HVZU/DgLhz6_HVZU_00.jpg",
+      "alt": "Pai com o filho nos ombros e a mãe com a bebê, no cenário de Natal"
+     },
+     {
+      "arq": "posts/DgROkW6ltF3/DgROkW6ltF3_02.jpg",
+      "alt": "Pai levantando o filho no ar, ao lado da mãe"
+     },
+     {
+      "arq": "posts/DgS_wDdmfoH/DgS_wDdmfoH_01.jpg",
+      "alt": "Bebê de braços abertos diante da árvore"
+     },
+     {
+      "arq": "posts/DgLrCHjmYO8/DgLrCHjmYO8_01.jpg",
+      "alt": "Irmãos abraçados no sofá xadrez"
+     },
+     {
+      "arq": "posts/DgROkW6ltF3/DgROkW6ltF3_01.jpg",
+      "alt": "Mãe e filho de rosto colado"
+     },
+     {
+      "arq": "posts/DgLrCHjmYO8/DgLrCHjmYO8_02.jpg",
+      "alt": "Irmãos deitados no tapete, diante da árvore"
+     },
+     {
+      "arq": "posts/DgS_wDdmfoH/DgS_wDdmfoH_00.jpg",
+      "alt": "Bebê sorrindo, com as luzes ao fundo"
+     },
+     {
+      "arq": "posts/DgLhz6_HVZU/DgLhz6_HVZU_09.jpg",
+      "alt": "Irmãos ao lado da árvore e da cortina vermelha"
+     },
+     {
+      "arq": "google/fotos/g11.jpg",
+      "alt": "Família sentada no sofá, no cenário verde"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Mini",
+      "preco": "R$ 350",
+      "itens": [
+       "30 minutos no cenário",
+       "15 fotos editadas",
+       "Até 4 pessoas",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Família",
+      "preco": "R$ 490",
+      "itens": [
+       "1 hora no cenário",
+       "25 fotos editadas",
+       "Até 6 pessoas",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Completo",
+      "preco": "R$ 690",
+      "itens": [
+       "1h30 no cenário",
+       "40 fotos editadas",
+       "Avós e tios também",
+       "Galeria online"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
