@@ -1,0 +1,410 @@
+{
+ "pasta": "nicolly-souza-fotografia",
+ "marca": "Fotógrafa Nicolly Souza",
+ "marca_completa": "Fotógrafa Nicolly Souza",
+ "dona": "Nicolly",
+ "titulo_nome": "Nicolly Souza",
+ "titulo_script": "fotografia",
+ "quem_a": "a Nicolly",
+ "quem_da": "da Nicolly",
+ "google": {
+  "coords": "-23.474138,-46.6775432",
+  "fid": "0x94cef960777bc85d:0xf3fa604402d8cf25",
+  "gid": "/g/11t82rmx6s"
+ },
+ "google_nome": "Fotógrafa Nicolly Souza",
+ "endereco_maps": "R. Antônio Joaquim da Silva, 80 - Jardim Almanara, São Paulo - SP",
+ "google_nota": "5,0",
+ "google_total": "48",
+ "verificado": "2026-12-02",
+ "whatsapp": "5511991570763",
+ "fone_link": "+5511991570763",
+ "instagram": "nicfotografa",
+ "seguidores": "2.025",
+ "mensagem": "Olá! Vi o portfólio da Nicolly e queria saber mais sobre os ensaios.",
+ "cores": {
+  "fundo": "#f9f7f4",
+  "papel": "#ffffff",
+  "areia": "#f1ece6",
+  "linha": "#e4ddd4",
+  "tinta": "#29251f",
+  "tinta2": "#665e54",
+  "rosa": "#efe6dc",
+  "acento": "#7b6450",
+  "acento_escuro": "#634f3e",
+  "cafe": "#2a241e"
+ },
+ "estilo": {
+  "fontes": {
+   "serif": [
+    "EB Garamond",
+    "ital,wght@0,400;0,500;1,400"
+   ],
+   "sans": [
+    "Jost",
+    "wght@300;400;500"
+   ],
+   "script": [
+    "Sacramento",
+    ""
+   ]
+  }
+ },
+ "renderiza": {
+  "ola": "Nicolly",
+  "whatsapp": "5511988697165",
+  "preco_pix": "R$ 399",
+  "parcelado": "parcelado no crédito",
+  "nota_preco": "pagamento único, sem mensalidade",
+  "valido_ate": "2026-12-09",
+  "msg_garantir": "Olá! Sou a Nicolly, da Fotógrafa Nicolly Souza. Vi o portfólio que a Renderiza montou para mim e quero garantir o meu (R$ 399 no Pix ou parcelado no crédito).",
+  "msg_negociar": "Olá! Sou a Nicolly, da Fotógrafa Nicolly Souza. Vi o portfólio que a Renderiza montou para mim e queria conversar sobre o valor.",
+  "msg_duvida": "Olá! Sou a Nicolly, da Fotógrafa Nicolly Souza. Vi o portfólio que a Renderiza montou para mim e queria tirar uma dúvida.",
+  "codigo": "x4q5"
+ },
+ "portfolio": {
+  "_sobre": "Portfólio online, versão 4 (ferramentas/demo/gerar-portfolio.py), feito com a skill demo-portfolio-fotografa. Originais: drive/ = a página do Instagram salva, com a grade de maio a setembro de 2023 (1440 px); posts/ = os carrosséis de novembro de 2026 (Natal, chá de bebê, chá revelação), pelo embed público, até 4096 px; google/ = Perfil da Empresa (o ensaio de 25 anos, a festa de 18, a foto dela com a câmera). Pacotes e valores são EXEMPLOS, na régua de mercado de docs/nichos/fotografos.md (a demo mostra o selo).",
+  "_dela": {
+   "sobre.citacao": "legenda do ensaio de aniversário dela, novembro de 2026"
+  },
+  "versao": 4,
+  "local": "Jardim Almanara",
+  "olho": "Estúdio de fotografia · Jardim Almanara, São Paulo",
+  "titulo": "Aniversários, bebês e festas na zona norte de São Paulo.",
+  "linha": "No estúdio, no Jardim Almanara, e no salão da festa: o ensaio de 25 anos, o primeiro aninho, o chá revelação.",
+  "tira": [
+   "aniversario:0",
+   "infantil:0",
+   "festa:0",
+   "aniversario:1",
+   "infantil:1",
+   "festa:1",
+   "infantil:2"
+  ],
+  "avaliacoes": [
+   {
+    "nome": "Gabriela Maccheroni Pires",
+    "texto": "Tive a oportunidade de ser fotografada por ela, eu e minha Família somos muito gratos por ter contratado uma excelente profissional, carinhosa, super profissional…",
+    "tag": "Ensaio de família"
+   },
+   {
+    "nome": "Gabrieli Vidal",
+    "texto": "…fez as fotos do meu aniversário e eu amei muito, extremamente pontual e comprometida.",
+    "tag": "Aniversário"
+   },
+   {
+    "nome": "Tatiane Figueiredo",
+    "texto": "…foi super atenciosa comigo e todos meus convidados da festa, virou minha fotógrafa oficial.",
+    "tag": "Festa"
+   }
+  ],
+  "sobre": {
+   "olho": "Quem fotografa",
+   "titulo": "Nicolly Souza.",
+   "p": [
+    "A Nicolly (a Nic, como as clientes escrevem) fotografa no estúdio dela, no Jardim Almanara, na zona norte de São Paulo, e nas festas: gestante, newborn, bebê, família, aniversários e eventos.",
+    "Em dezembro, o estúdio ganha o cenário de Natal. Nas festas, ela fotografa do chá revelação ao aniversário de 18 anos."
+   ],
+   "citacao": "Dessa vez, troquei de lado e deixei a fotografia, que tanto amo, contar um pouquinho da minha própria história.",
+   "citacao_quem": "Nicolly Souza, no Instagram, sobre o ensaio dos 27 anos dela",
+   "fotos": [
+    {
+     "arq": "google/fotos/g00.jpg",
+     "alt": "Nicolly Souza com a câmera"
+    }
+   ],
+   "numeros": [
+    [
+     "5,0",
+     "em 48 avaliações no Google"
+    ],
+    [
+     "2.025",
+     "seguidores no Instagram"
+    ]
+   ]
+  },
+  "contato": {
+   "titulo": "Agende o seu ensaio.",
+   "p": "Datas e valores pelo WhatsApp. O estúdio fica no Jardim Almanara, na zona norte de São Paulo.",
+   "endereco": [
+    "R. Antônio Joaquim da Silva, 80",
+    "Jardim Almanara, São Paulo, SP"
+   ],
+   "telefone": "(11) 99157-0763",
+   "rota": true
+  },
+  "ensaios": [
+   {
+    "id": "aniversario",
+    "nome": "Aniversário",
+    "chamada": "Ensaio de aniversário",
+    "pedido": "o ensaio de aniversário",
+    "frase": "Os balões com a idade, a vela e o bolo.",
+    "texto": "No estúdio, com os balões da idade e o fundo liso, ou na festa, com a família em volta da mesa do bolo.",
+    "onde": "No estúdio, no Jardim Almanara, ou no local da festa. Datas pelo WhatsApp.",
+    "depo": {
+     "nome": "Gabrieli Vidal",
+     "texto": "…fez as fotos do meu aniversário e eu amei muito, extremamente pontual e comprometida."
+    },
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "fotos": [
+     {
+      "arq": "google/fotos/g03.jpg",
+      "alt": "Mulher de vestido azul de pé entre os balões prateados de 25, no estúdio"
+     },
+     {
+      "arq": "google/fotos/g01.jpg",
+      "alt": "Mulher jogando um balão para o alto, no estúdio"
+     },
+     {
+      "arq": "google/fotos/g07.jpg",
+      "alt": "Família reunida diante da mesa do bolo, na festa de 18 anos"
+     },
+     {
+      "arq": "google/fotos/g04.jpg",
+      "alt": "Mulher soprando a vela de 25, no estúdio"
+     },
+     {
+      "arq": "google/fotos/g09.jpg",
+      "alt": "Moça soprando a vela do bolo de 18 anos"
+     },
+     {
+      "arq": "google/fotos/g02.jpg",
+      "alt": "Mulher de vestido escuro sentada entre os balões de 25"
+     },
+     {
+      "arq": "google/fotos/g06.jpg",
+      "alt": "O bolo, as rosas e as velas da festa de 18 anos"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Ensaio",
+      "preco": "R$ 490",
+      "itens": [
+       "1 hora no estúdio",
+       "15 fotos editadas",
+       "Balões da idade",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Ensaio completo",
+      "preco": "R$ 690",
+      "itens": [
+       "1h30 no estúdio",
+       "25 fotos editadas",
+       "2 looks",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Ensaio e festa",
+      "preco": "R$ 990",
+      "itens": [
+       "Ensaio no estúdio",
+       "1 hora na festa",
+       "40 fotos editadas",
+       "Galeria online"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "infantil",
+    "nome": "Infantil",
+    "chamada": "Bebê, 1 aninho e Natal",
+    "pedido": "o ensaio infantil",
+    "frase": "No estúdio, ao ar livre e no cenário de Natal.",
+    "texto": "No estúdio, com os cenários de cor e o de Natal em dezembro, ou ao ar livre, com os balões do primeiro aniversário.",
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "fotos": [
+     {
+      "arq": "drive/Instagram_files/626793901_18037180190536670_6431608926386118591_n.jpg",
+      "alt": "Menino de 1 ano na bicicletinha de madeira, entre os balões"
+     },
+     {
+      "arq": "drive/Instagram_files/619266322_17995535084734059_7586835442330135592_n.webp",
+      "alt": "Bebê de capuz verde olhando para a câmera"
+     },
+     {
+      "arq": "posts/Df9irZslXfy/Df9irZslXfy_00.jpg",
+      "alt": "Menina com o telefone amarelo, no cenário de Natal"
+     },
+     {
+      "arq": "drive/Instagram_files/621167953_17993859986913834_8044305639049442076_n.webp",
+      "alt": "Bebê de vestido rosa no cenário cor-de-rosa"
+     },
+     {
+      "arq": "drive/Instagram_files/619694939_17983453187949953_5841951473892745018_n.jpg",
+      "alt": "Bebê de roupa de Super-Homem deitada no fundo vermelho"
+     },
+     {
+      "arq": "drive/Instagram_files/621681507_18084128167914934_2804476608253100800_n.jpg",
+      "alt": "Bebê rindo, sentado diante dos balões"
+     },
+     {
+      "arq": "posts/DfiVSe1o8jU/DfiVSe1o8jU_00.jpg",
+      "alt": "Irmãos no cenário de Natal, com a lanterna"
+     },
+     {
+      "arq": "drive/Instagram_files/621999182_18121911283497362_981493613469197326_n.webp",
+      "alt": "Menino de camiseta laranja sorrindo"
+     },
+     {
+      "arq": "drive/Instagram_files/625299828_17971624040840556_4702142940628186468_n.jpg",
+      "alt": "Bebê de boné vermelho deitado na manta branca"
+     },
+     {
+      "arq": "posts/Df9irZslXfy/Df9irZslXfy_01.jpg",
+      "alt": "Menina com a lanterna, sentada no cenário de Natal"
+     },
+     {
+      "arq": "drive/Instagram_files/622139442_18052384517443590_1006490301964392100_n.jpg",
+      "alt": "Bebê de vestido vermelho de renda, deitada"
+     },
+     {
+      "arq": "posts/DfiVSe1o8jU/DfiVSe1o8jU_01.jpg",
+      "alt": "Menina de vestido dourado sentada no cenário de Natal"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Infantil",
+      "preco": "R$ 450",
+      "itens": [
+       "1 hora no estúdio",
+       "15 fotos editadas",
+       "1 cenário",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "1 aninho",
+      "preco": "R$ 690",
+      "itens": [
+       "1h30 de ensaio",
+       "25 fotos editadas",
+       "2 cenários ou ao ar livre",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Irmãos",
+      "preco": "R$ 990",
+      "itens": [
+       "2 horas de ensaio",
+       "40 fotos editadas",
+       "Fotos com os pais",
+       "Galeria online"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "festa",
+    "nome": "Festa",
+    "chamada": "Chá revelação, chá de bebê e festa",
+    "pedido": "a cobertura da festa",
+    "frase": "Da fumaça rosa ao parabéns.",
+    "texto": "Ela vai até o salão e fotografa a festa: a fumaça do chá revelação, a mesa decorada, as crianças fantasiadas e a família com o aniversariante.",
+    "onde": "No local da festa, em São Paulo. Datas pelo WhatsApp.",
+    "depo": {
+     "nome": "Tatiane Figueiredo",
+     "texto": "…foi super atenciosa comigo e todos meus convidados da festa, virou minha fotógrafa oficial."
+    },
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "fotos": [
+     {
+      "arq": "posts/Dfk6hIYI2OR/Dfk6hIYI2OR_01.jpg",
+      "alt": "Casal se beijando na fumaça rosa do chá revelação"
+     },
+     {
+      "arq": "drive/Instagram_files/624850707_18112601278722506_4930498430215417037_n.webp",
+      "alt": "Menina de Branca de Neve diante da mesa da festa"
+     },
+     {
+      "arq": "posts/Df426C9I6_J/Df426C9I6_J_02.jpg",
+      "alt": "Casal no chá de bebê, a mãe de vestido rosa"
+     },
+     {
+      "arq": "drive/Instagram_files/640430199_18564334828056100_3949567311724270131_n.jpg",
+      "alt": "Menino de Homem-Aranha com o personagem, na festa"
+     },
+     {
+      "arq": "posts/Dfk6hIYI2OR/Dfk6hIYI2OR_00.jpg",
+      "alt": "Casal olhando a fumaça subir, no chá revelação"
+     },
+     {
+      "arq": "drive/Instagram_files/623431994_18097961881921214_4842551880803716236_n.webp",
+      "alt": "Menina fantasiada de princesa ao lado do bolo"
+     },
+     {
+      "arq": "drive/Instagram_files/625326154_18095302906944090_1794860235536611503_n.jpg",
+      "alt": "Pais e o menino de Homem de Ferro diante da mesa de super-heróis"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Festa",
+      "preco": "R$ 790",
+      "itens": [
+       "Até 2 horas de festa",
+       "Decoração, bolo e parabéns",
+       "100 fotos editadas",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Festa completa",
+      "preco": "R$ 1.090",
+      "itens": [
+       "Até 3 horas de festa",
+       "Convidados, brincadeiras e parabéns",
+       "200 fotos editadas",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Festa e ensaio",
+      "preco": "R$ 1.390",
+      "itens": [
+       "Até 4 horas de festa",
+       "Ensaio antes da festa",
+       "250 fotos editadas",
+       "Galeria online"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
