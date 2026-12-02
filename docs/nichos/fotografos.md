@@ -267,6 +267,29 @@ mesmo visual, a mesma faixa da Renderiza e o mesmo rastreio (cada página conta 
 - **Valores:** ela não publica preço. A demo usa **pacotes e valores de exemplo** (decisão do Kaue, 09/11), com o selo
   "Pacotes e valores de exemplo: você coloca os seus" (some no vídeo, `?video=1`). Ficam no `demo.json`
   (`portfolio.ensaios[].pacotes`), junto com os títulos (das legendas dela) e os selos (só fatos).
+- **Valores de exemplo: a régua** (pedido do Kaue, 02/12/2026: "não podemos colocar um preço abaixo para o trabalho de
+  uma profissional"). Os exemplos ficam **na média do mercado de São Paulo ou acima, nunca abaixo**, e a quantidade de
+  fotos acompanha o preço (mais fotos pelo mesmo valor também é preço baixo). Faixas usadas no lote 5, tiradas de guias
+  de preço de 2026 e de tabelas publicadas por estúdios de SP:
+
+  | Ensaio | Mercado (SP) | Na demo |
+  |---|---|---|
+  | Gestante (estúdio) | R$ 300 a 900 nos guias; R$ 600 a 1.500 nas capitais; estúdios de SP a partir de R$ 1.200 | R$ 690 (15 fotos) · 990 (25) · 1.490 (40) |
+  | Família (estúdio) | R$ 300 a 800 nos guias; estúdios: 10 fotos R$ 360 a 400, 20 fotos R$ 490 a 600, 40 fotos R$ 750 a 800 | R$ 490 (15) · 690 (25) · 990 (40); mini de 10 fotos R$ 450 |
+  | Infantil e smash | sessão de bebê em SP ~R$ 700; smash a partir de ~R$ 350, estúdios R$ 369 a 1.000 e até R$ 2.250 | R$ 450 · smash R$ 690 · 990 |
+  | Acompanhamento (1º ano) | newborn R$ 400 a 2.500; cada sessão R$ 200 a 500 | R$ 2.990 (newborn, 3 ensaios e smash) |
+  | Festa infantil | 3 horas: R$ 400 a 1.620; média paga em SP R$ 1.250 a 1.500 | 2h R$ 790 · 3h 1.090 · 4h 1.390 |
+  | Retrato profissional | estúdio: 1h com 10 fotos ~R$ 330; 2h com 10 fotos R$ 940; retrato corporativo R$ 800 a 3.000 | R$ 590 (15) · 890 (25) · 1.290 (40) |
+  | Feminino | estúdios de SP: R$ 800 (15 fotos) a R$ 1.500 (25 fotos e maquiagem); R$ 1.450 a 2.290 | R$ 790 (15) · 1.190 (25) · 1.590 (35, maquiagem) |
+  | Casal | pré-wedding em SP R$ 810 a 2.700; civil R$ 400 a 2.500; casamento completo em SP R$ 2.500 a 7.500 | pré-wedding R$ 1.290 · civil 1.490 · casamento 4.900 |
+  | Natal (mini) | estúdio na zona leste: R$ 270 a 990 | R$ 450 · 690 · 990 |
+
+  Fontes (02/12/2026): acharfotografo.com.br (guia 2026), fotografiadetododia.com.br (gestante 2025), cronoshare.com.br
+  (gestante, smash, bebês), agnaldoteixeira.com.br (tabela por nicho 2026), workfly.com.br (SP 2026), freelans.com.br,
+  clapbase.com.br, mekanfoto.com.br e as tabelas de f5foto.com.br, rosielearruda.com.br, kethelenalinefotografia.com.br,
+  estudiokenzo.com.br, thamiandrade.com.br, focoearte.com.br, studioriveira.com, larimoraes.com, kallphotos.com.br,
+  rsmjphoto.com.br e primeirominutofotografia.com.br. São referências de faixa (muitas páginas são de quem vende o
+  serviço): na dúvida, o valor mais alto.
 - Na faixa da Renderiza: "o portfólio completo (5 páginas)" e a dica "perguntaram quanto custa o newborn? Mande o link
   da página do newborn".
 
