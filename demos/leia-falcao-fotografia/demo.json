@@ -1,0 +1,440 @@
+{
+ "pasta": "leia-falcao-fotografia",
+ "marca": "Léia Falcão Fotografias",
+ "marca_completa": "Léia Falcão Fotografias",
+ "dona": "Léia",
+ "titulo_nome": "Léia Falcão",
+ "titulo_script": "fotografias",
+ "quem_a": "a Léia",
+ "quem_da": "da Léia",
+ "google": {
+  "coords": "-23.6442381,-46.4503642",
+  "fid": "0x94ce699912f1d991:0xe77bd91804551074",
+  "gid": "/g/11trmyzb6p"
+ },
+ "google_nome": "Léia Falcão Fotografias",
+ "endereco_maps": "R. Orlando Mariano, 73 - Mauá - SP",
+ "google_nota": "5,0",
+ "google_total": "39",
+ "verificado": "2026-12-02",
+ "whatsapp": "5511984430617",
+ "fone_link": "+5511984430617",
+ "instagram": "leiafalcaofotografias",
+ "seguidores": "2.410",
+ "mensagem": "Olá! Vi o portfólio da Léia e queria saber mais sobre os ensaios.",
+ "cores": {
+  "fundo": "#fbf8f7",
+  "papel": "#ffffff",
+  "areia": "#f5eeee",
+  "linha": "#eadfe1",
+  "tinta": "#2b2326",
+  "tinta2": "#6a5c61",
+  "rosa": "#f3e3e8",
+  "acento": "#9a3f62",
+  "acento_escuro": "#7e3150",
+  "cafe": "#2a2025"
+ },
+ "estilo": {
+  "fontes": {
+   "serif": [
+    "Lora",
+    "ital,wght@0,400;0,500;1,400"
+   ],
+   "sans": [
+    "Lato",
+    "wght@300;400;700"
+   ],
+   "script": [
+    "Parisienne",
+    ""
+   ]
+  }
+ },
+ "renderiza": {
+  "ola": "Léia",
+  "whatsapp": "5511988697165",
+  "preco_pix": "R$ 399",
+  "parcelado": "parcelado no crédito",
+  "nota_preco": "pagamento único, sem mensalidade",
+  "valido_ate": "2026-12-09",
+  "msg_garantir": "Olá! Sou a Léia, da Léia Falcão Fotografias. Vi o portfólio que a Renderiza montou para mim e quero garantir o meu (R$ 399 no Pix ou parcelado no crédito).",
+  "msg_negociar": "Olá! Sou a Léia, da Léia Falcão Fotografias. Vi o portfólio que a Renderiza montou para mim e queria conversar sobre o valor.",
+  "msg_duvida": "Olá! Sou a Léia, da Léia Falcão Fotografias. Vi o portfólio que a Renderiza montou para mim e queria tirar uma dúvida.",
+  "codigo": "g65t"
+ },
+ "portfolio": {
+  "_sobre": "Portfólio online, versão 4 (ferramentas/demo/gerar-portfolio.py), feito com a skill demo-portfolio-fotografa. Originais: drive/ = a página do Instagram salva, com a grade de junho a agosto de 2021 (1080 px) e a foto de perfil; posts/ = o Natal de novembro de 2026 (3 carrosséis), pelo embed público; google/ = Perfil da Empresa (os irmãos na poltrona e a mulher de vermelho no parque). Pacotes e valores são EXEMPLOS, na régua de mercado de docs/nichos/fotografos.md (a demo mostra o selo).",
+  "_dela": {
+   "sobre.citacao": "bio do Instagram"
+  },
+  "versao": 4,
+  "local": "Mauá",
+  "olho": "Estúdio de fotografia · Mauá, SP",
+  "titulo": "Ensaios infantis, de família e individuais em Mauá.",
+  "linha": "No estúdio, na Rua Orlando Mariano, ou ao ar livre, nos parques e em Paranapiacaba.",
+  "tira": [
+   "infantil:0",
+   "familia:0",
+   "individual:0",
+   "infantil:1",
+   "familia:1",
+   "individual:1",
+   "infantil:2"
+  ],
+  "avaliacoes": [
+   {
+    "nome": "Fernanda O'Silva",
+    "texto": "Contratar a Léia Falcão para o ensaio fotográfico de um ano da minha bebê… ela nos deixou super à vontade durante todo o ensaio, o que fez toda a diferença.",
+    "tag": "Ensaio de 1 ano"
+   },
+   {
+    "nome": "Erika Simião dos Santos",
+    "texto": "Uma excelente profissional, uma alegria em pessoa, e uma paciência com as crianças e comigo, me ajudou com tudo, até mesmo com os pequenos… o ambiente muito aconchegante.",
+    "tag": "Ensaio com as crianças"
+   },
+   {
+    "nome": "Claudia Regina",
+    "tag": "Atendimento",
+    "texto": "Leia é fantástica e atenciosa, recomendo, ótima profissional, bons preços e qualidade garantida."
+   }
+  ],
+  "sobre": {
+   "olho": "Quem fotografa",
+   "titulo": "Léia Falcão.",
+   "p": [
+    "A Léia fotografa no estúdio dela, na Rua Orlando Mariano, em Mauá, e ao ar livre: crianças, famílias, ensaios individuais e de 15 anos, casais e eventos.",
+    "Em dezembro, o estúdio ganha o cenário de Natal, com a árvore, a guirlanda, o cavalinho de madeira e os livros de histórias."
+   ],
+   "citacao": "Fotografia com simplicidade e amor, como deve ser.",
+   "citacao_quem": "Léia Falcão, na bio do Instagram",
+   "fotos": [
+    {
+     "arq": "drive/Instagram_files/831492678_18119717357514493_8783884555913231603_n.jpg",
+     "alt": "Léia Falcão com a câmera"
+    }
+   ],
+   "numeros": [
+    [
+     "5,0",
+     "em 39 avaliações no Google"
+    ],
+    [
+     "2.410",
+     "seguidores no Instagram"
+    ]
+   ]
+  },
+  "contato": {
+   "titulo": "Agende o seu ensaio.",
+   "p": "Datas e valores pelo WhatsApp. O estúdio fica na Rua Orlando Mariano, em Mauá.",
+   "endereco": [
+    "Rua Orlando Mariano, 73",
+    "Mauá, SP"
+   ],
+   "telefone": "(11) 98443-0617",
+   "rota": true
+  },
+  "ensaios": [
+   {
+    "id": "infantil",
+    "nome": "Infantil",
+    "chamada": "Ensaio infantil",
+    "pedido": "o ensaio infantil",
+    "frase": "Ao ar livre, no estúdio ou no cenário de Natal.",
+    "texto": "Nos parques e em Paranapiacaba, ou no estúdio, com o cenário da época. Do primeiro aniversário aos irmãos juntos.",
+    "depo": {
+     "nome": "Fernanda O'Silva",
+     "texto": "Contratar a Léia Falcão para o ensaio fotográfico de um ano da minha bebê… ela nos deixou super à vontade durante todo o ensaio, o que fez toda a diferença."
+    },
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "fotos": [
+     {
+      "arq": "drive/Instagram_files/620408622_18092213065955722_2244032787701558517_n.jpg",
+      "alt": "Menina de vestido da Minnie, de pé no gramado"
+     },
+     {
+      "arq": "drive/Instagram_files/624565066_18110137831646617_9051128633939196905_n.jpg",
+      "alt": "Menino de camiseta vermelha encostado na parede de madeira"
+     },
+     {
+      "arq": "posts/DfR-G76m7EA/DfR-G76m7EA_02.jpg",
+      "alt": "Menina segurando a vela, no cenário de Natal"
+     },
+     {
+      "arq": "google/fotos/g03.jpg",
+      "alt": "Três irmãos na poltrona, as meninas beijando o rosto do irmão"
+     },
+     {
+      "arq": "drive/Instagram_files/652490399_18156884929432232_4926544429435618993_n.jpg",
+      "alt": "Menina de cachecol sentada na mureta do parque"
+     },
+     {
+      "arq": "drive/Instagram_files/649233607_18054037376480677_3050061541652269232_n.jpg",
+      "alt": "Bebê de vestido preto e laço branco, no estúdio"
+     },
+     {
+      "arq": "posts/DfR-G76m7EA/DfR-G76m7EA_00.jpg",
+      "alt": "Irmã e irmão no cavalinho de madeira, no cenário de Natal"
+     },
+     {
+      "arq": "drive/Instagram_files/624998042_18205084999325768_6704749232420244632_n.jpg",
+      "alt": "Menino de camiseta do Batman, encostado na árvore"
+     },
+     {
+      "arq": "drive/Instagram_files/654021755_18124976170569136_5842543856421429650_n.jpg",
+      "alt": "Menina de vestido da Minnie no banco, entre balões cor-de-rosa"
+     },
+     {
+      "arq": "posts/DfR-G76m7EA/DfR-G76m7EA_04.jpg",
+      "alt": "Menina sorrindo atrás de um livro aberto"
+     },
+     {
+      "arq": "posts/Dfwun82m9rF/Dfwun82m9rF_01.jpg",
+      "alt": "Menino de camiseta vermelha com a vela, no cenário de Natal"
+     },
+     {
+      "arq": "drive/Instagram_files/649823009_18067258229289522_279901145859445166_n.jpg",
+      "alt": "Menino de pintor, com a paleta e o cavalete"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Infantil",
+      "preco": "R$ 450",
+      "itens": [
+       "1 hora de ensaio",
+       "15 fotos editadas",
+       "No estúdio ou ao ar livre",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Infantil completo",
+      "preco": "R$ 690",
+      "itens": [
+       "1h30 de ensaio",
+       "25 fotos editadas",
+       "2 cenários",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Irmãos",
+      "preco": "R$ 990",
+      "itens": [
+       "2 horas de ensaio",
+       "40 fotos editadas",
+       "Fotos com os pais",
+       "Galeria online"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "familia",
+    "nome": "Família",
+    "chamada": "Ensaio de família",
+    "pedido": "o ensaio de família",
+    "frase": "Pais, filhos e o bebê no colo.",
+    "texto": "No estúdio, com o cenário de Natal em dezembro, ou ao ar livre, no gramado do parque. Pai e filho, os irmãos, a família toda.",
+    "depo": {
+     "nome": "Erika Simião dos Santos",
+     "texto": "Uma excelente profissional, uma alegria em pessoa, e uma paciência com as crianças e comigo, me ajudou com tudo, até mesmo com os pequenos… o ambiente muito aconchegante."
+    },
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "fotos": [
+     {
+      "arq": "posts/DfR-G76m7EA/DfR-G76m7EA_03.jpg",
+      "alt": "Pai de pé, mãe com o bebê no colo e a filha, no cenário de Natal"
+     },
+     {
+      "arq": "drive/Instagram_files/655899643_18357441715233192_2899205278673507317_n.jpg",
+      "alt": "Pai, mãe e a filha de vestido da Minnie, no gramado"
+     },
+     {
+      "arq": "posts/DfFiZdaGopc/DfFiZdaGopc_02.jpg",
+      "alt": "Pai, mãe e os dois filhos lendo um livro, no cenário de Natal"
+     },
+     {
+      "arq": "drive/Instagram_files/651501467_18123492022581307_153808716138943524_n.jpg",
+      "alt": "Pai e filho de camiseta de estrela, encostados na porta vermelha"
+     },
+     {
+      "arq": "posts/Dfwun82m9rF/Dfwun82m9rF_02.jpg",
+      "alt": "Pai, mãe e filho de vermelho, sentados no cenário de Natal"
+     },
+     {
+      "arq": "posts/DfR-G76m7EA/DfR-G76m7EA_01.jpg",
+      "alt": "Pais sentados com os filhos no cavalinho de madeira"
+     },
+     {
+      "arq": "drive/Instagram_files/650145085_18096137567000954_5339721719941469564_n.jpg",
+      "alt": "Pai e filho de braços cruzados, de costas um para o outro, no gramado"
+     },
+     {
+      "arq": "posts/DfFiZdaGopc/DfFiZdaGopc_05.jpg",
+      "alt": "Pai, mãe e os dois filhos sorrindo diante da guirlanda"
+     },
+     {
+      "arq": "posts/Dfwun82m9rF/Dfwun82m9rF_03.jpg",
+      "alt": "Família de vermelho sentada no chão do cenário"
+     },
+     {
+      "arq": "posts/DfFiZdaGopc/DfFiZdaGopc_04.jpg",
+      "alt": "Família sentada no tapete com o livro de histórias"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Família",
+      "preco": "R$ 490",
+      "itens": [
+       "1 hora de ensaio",
+       "15 fotos editadas",
+       "1 cenário",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Família completa",
+      "preco": "R$ 690",
+      "itens": [
+       "1h30 de ensaio",
+       "25 fotos editadas",
+       "Estúdio ou ao ar livre",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Família estendida",
+      "preco": "R$ 990",
+      "itens": [
+       "2 horas de ensaio",
+       "40 fotos editadas",
+       "Avós e primos",
+       "Galeria online"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "individual",
+    "nome": "Individual",
+    "chamada": "Ensaio individual",
+    "pedido": "o ensaio individual",
+    "frase": "Os 30 anos, os 16 ou um ensaio só seu.",
+    "texto": "No estúdio, com fundo liso e os balões do aniversário, ou ao ar livre, no parque e à beira do lago.",
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "fotos": [
+     {
+      "arq": "drive/Instagram_files/662417642_18581302819017785_6649520929326095563_n.jpg",
+      "alt": "Mulher de vestido preto com os balões dourados de 30, no estúdio"
+     },
+     {
+      "arq": "google/fotos/g01.jpg",
+      "alt": "Mulher de vestido vermelho e chapéu, sentada no parque"
+     },
+     {
+      "arq": "drive/Instagram_files/652776271_18116101189570070_6522023375568212376_n.jpg",
+      "alt": "Moça de jaqueta jeans encostada na árvore"
+     },
+     {
+      "arq": "drive/Instagram_files/627392064_18406960381130209_6619024161894176179_n.jpg",
+      "alt": "Moça de cabelo cacheado com uma rosa vermelha"
+     },
+     {
+      "arq": "drive/Instagram_files/625118522_18082596646975413_3285602951030042206_n.jpg",
+      "alt": "Mulher de macacão verde sentada no estúdio"
+     },
+     {
+      "arq": "drive/Instagram_files/634051103_18512887540074487_4695768146435413582_n.jpg",
+      "alt": "Moça de chapéu lendo, deitada na toalha"
+     },
+     {
+      "arq": "drive/Instagram_files/622844735_18198772609332231_5509129752058295101_n.jpg",
+      "alt": "Mulher de casaco e gorro na alameda"
+     },
+     {
+      "arq": "drive/Instagram_files/653402356_18181079065372890_6463466325672589154_n.jpg",
+      "alt": "Moça de cabelo cacheado olhando por cima do ombro"
+     },
+     {
+      "arq": "drive/Instagram_files/650752193_18108472360832212_6873608706442141948_n.jpg",
+      "alt": "Mulher de blusa branca no fundo preto"
+     },
+     {
+      "arq": "drive/Instagram_files/628357076_18430994872112894_5141474436655566619_n.jpg",
+      "alt": "Moça com os balões dourados de 16, à beira do lago"
+     },
+     {
+      "arq": "drive/Instagram_files/626137727_18126743380549318_958354366769591539_n.jpg",
+      "alt": "Menina de vestido rosa sentada na mureta"
+     },
+     {
+      "arq": "drive/Instagram_files/649921826_18076902326390629_3775964533551302761_n.jpg",
+      "alt": "Menina de coroa de flores lendo na grama"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Individual",
+      "preco": "R$ 490",
+      "itens": [
+       "1 hora de ensaio",
+       "15 fotos editadas",
+       "1 local",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Individual completo",
+      "preco": "R$ 690",
+      "itens": [
+       "1h30 de ensaio",
+       "25 fotos editadas",
+       "2 looks",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Aniversário",
+      "preco": "R$ 990",
+      "itens": [
+       "2 horas de ensaio",
+       "40 fotos editadas",
+       "Estúdio e ao ar livre",
+       "Galeria online"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
