@@ -1,0 +1,413 @@
+{
+ "pasta": "nina-queen-fotografia",
+ "marca": "Nina Queen Fotografia",
+ "marca_completa": "Nina Queen Fotografia",
+ "dona": "Nina",
+ "titulo_nome": "Nina Queen",
+ "titulo_script": "fotografia",
+ "quem_a": "a Nina",
+ "quem_da": "da Nina",
+ "google": {
+  "coords": "-23.7183231,-46.5401043",
+  "fid": "0x94ce41062c403679:0x9caaf1c3016d538a",
+  "gid": "/g/11kc2s8c4g"
+ },
+ "google_nome": "Nina Queen Fotografia",
+ "endereco_maps": "R. Machado de Assis, 92 - Santa Terezinha, São Bernardo do Campo - SP",
+ "google_nota": "5,0",
+ "google_total": "48",
+ "verificado": "2026-12-02",
+ "whatsapp": "5511942095409",
+ "fone_link": "+5511942095409",
+ "instagram": "ninaqueenfotografia",
+ "seguidores": "2.322",
+ "mensagem": "Olá! Vi o portfólio da Nina e queria saber mais sobre os ensaios.",
+ "cores": {
+  "fundo": "#fbf8f4",
+  "papel": "#ffffff",
+  "areia": "#f4ece4",
+  "linha": "#e8ddd2",
+  "tinta": "#2b241d",
+  "tinta2": "#695c4f",
+  "rosa": "#f5e4e2",
+  "acento": "#8c6a2e",
+  "acento_escuro": "#735624",
+  "cafe": "#2a2119"
+ },
+ "estilo": {
+  "fontes": {
+   "serif": [
+    "Libre Caslon Text",
+    "ital,wght@0,400;0,700;1,400"
+   ],
+   "sans": [
+    "Jost",
+    "wght@300;400;500"
+   ],
+   "script": [
+    "Great Vibes",
+    ""
+   ]
+  }
+ },
+ "renderiza": {
+  "ola": "Nina",
+  "whatsapp": "5511988697165",
+  "preco_pix": "R$ 399",
+  "parcelado": "parcelado no crédito",
+  "nota_preco": "pagamento único, sem mensalidade",
+  "valido_ate": "2026-12-09",
+  "msg_garantir": "Olá! Sou a Nina, da Nina Queen Fotografia. Vi o portfólio que a Renderiza montou para mim e quero garantir o meu (R$ 399 no Pix ou parcelado no crédito).",
+  "msg_negociar": "Olá! Sou a Nina, da Nina Queen Fotografia. Vi o portfólio que a Renderiza montou para mim e queria conversar sobre o valor.",
+  "msg_duvida": "Olá! Sou a Nina, da Nina Queen Fotografia. Vi o portfólio que a Renderiza montou para mim e queria tirar uma dúvida.",
+  "codigo": "w8gw"
+ },
+ "portfolio": {
+  "_sobre": "Portfólio online, versão 4 (ferramentas/demo/gerar-portfolio.py), feito com a skill demo-portfolio-fotografa. Originais: drive/ = a página do Instagram salva, com a grade de dezembro de 2024 e janeiro de 2025 (1440 px, o cenário de Natal) e o logo; posts/ = os carrosséis de Natal de novembro de 2026, pelo embed público; google/ = Perfil da Empresa (fotos e a galeria: newborn, smash the cake e a gestante). Pacotes e valores são EXEMPLOS, na régua de mercado de docs/nichos/fotografos.md (a demo mostra o selo).",
+  "_dela": {
+   "sobre.citacao": "legenda de 30/11/2026"
+  },
+  "versao": 4,
+  "local": "São Bernardo do Campo",
+  "olho": "Estúdio de fotografia · São Bernardo do Campo, SP",
+  "titulo": "Newborn, famílias e crianças em São Bernardo do Campo.",
+  "linha": "No estúdio, na Santa Terezinha: o recém-nascido, o primeiro aninho e a família no cenário de Natal.",
+  "tira": [
+   "familia:0",
+   "newborn:0",
+   "infantil:0",
+   "newborn:2",
+   "familia:2",
+   "infantil:1",
+   "newborn:4"
+  ],
+  "avaliacoes": [
+   {
+    "nome": "Mariane Sousa",
+    "texto": "…Desde os registros da minha gestação até as fotos com a chegada da nossa Maitê, ela demonstrou um carinho, cuidado e profissionalismo…",
+    "tag": "Gestante e newborn"
+   },
+   {
+    "nome": "Priscila Ferreira",
+    "texto": "A Nina é super simpática, fez fotos lindas do meu bebê, usou máscara, teve todo cuidado em ligar o aquecedor para manter ele confortável…",
+    "tag": "Newborn"
+   },
+   {
+    "nome": "Rayara Oliveira",
+    "texto": "…Teve muita paciência para direcionar as poses, pois eu estava com a barriga muito grande e pouca mobilidade…",
+    "tag": "Gestante"
+   }
+  ],
+  "sobre": {
+   "olho": "Quem fotografa",
+   "titulo": "Nina Queen.",
+   "p": [
+    "A Nina fotografa no estúdio dela, na Rua Machado de Assis, na Santa Terezinha, em São Bernardo do Campo: gestantes, newborn, famílias, smash the cake e o ensaio de Natal.",
+    "Muitas clientes chegam na gravidez e voltam com o bebê, como contam as avaliações mais recentes no Google. No newborn, ela liga o aquecedor e usa máscara."
+   ],
+   "citacao": "O ano nem terminou e eu só tenho a agradecer a Deus e a cada cliente que confiou no meu trabalho.",
+   "citacao_quem": "Nina, no Instagram (novembro de 2026)",
+   "fotos": [
+    {
+     "arq": "posts/DgQ5iGsFRRG/DgQ5iGsFRRG_01.jpg",
+     "alt": "O cenário de Natal de 2026 no estúdio da Nina"
+    }
+   ],
+   "numeros": [
+    [
+     "5,0",
+     "em 48 avaliações no Google"
+    ],
+    [
+     "2.322",
+     "seguidores no Instagram"
+    ]
+   ]
+  },
+  "contato": {
+   "titulo": "Agende o seu ensaio.",
+   "p": "Datas e valores pelo WhatsApp. O estúdio fica na Santa Terezinha, em São Bernardo do Campo.",
+   "endereco": [
+    "Rua Machado de Assis, 92",
+    "Santa Terezinha, São Bernardo do Campo, SP"
+   ],
+   "telefone": "(11) 94209-5409",
+   "rota": true
+  },
+  "ensaios": [
+   {
+    "id": "newborn",
+    "nome": "Newborn",
+    "chamada": "Ensaio newborn",
+    "pedido": "o ensaio newborn",
+    "frase": "Na manta, no bercinho ou no colo dos pais.",
+    "texto": "No estúdio, com o aquecedor ligado. O bebê enrolado na manta, no bercinho de ferro ou no colo dos pais e dos irmãos.",
+    "quando": "Costuma ser feito nos primeiros 15 dias de vida, quando o bebê ainda dorme a maior parte do tempo.",
+    "depo": {
+     "nome": "Priscila Santana",
+     "texto": "…A Nina é extremamente atenciosa, paciente e carinhosa, o que nos deixou super à vontade e seguros, principalmente com o bebê no ensaio newborn…"
+    },
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "fotos": [
+     {
+      "arq": "google/galeria/m08.jpg",
+      "alt": "Recém-nascida dormindo, enrolada na manta lilás, com tiara de laço verde"
+     },
+     {
+      "arq": "drive/Instagram_files/472384308_18265525090255544_83687250813743157_n.jpg",
+      "alt": "Mãe e pai com o recém-nascido no colo, no cenário de Natal"
+     },
+     {
+      "arq": "google/galeria/m07.jpg",
+      "alt": "Recém-nascida de macacão branco no bercinho de ferro, no fundo lilás"
+     },
+     {
+      "arq": "google/galeria/m04.jpg",
+      "alt": "Os pezinhos do recém-nascido com as alianças dos pais"
+     },
+     {
+      "arq": "drive/Instagram_files/472994359_18265525015255544_1577192034156667158_n.jpg",
+      "alt": "Pai, mãe com o recém-nascido e o irmão erguendo o ursinho, no Natal"
+     },
+     {
+      "arq": "google/galeria/m10.jpg",
+      "alt": "Recém-nascida de laço branco no bercinho, de perto"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Essencial",
+      "preco": "R$ 890",
+      "itens": [
+       "2 horas no estúdio",
+       "15 fotos editadas",
+       "1 cenário",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Completo",
+      "preco": "R$ 1.290",
+      "itens": [
+       "3 horas no estúdio",
+       "25 fotos editadas",
+       "2 cenários",
+       "Fotos com os pais e irmãos"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Premium",
+      "preco": "R$ 1.790",
+      "itens": [
+       "Até 4 horas no estúdio",
+       "35 fotos editadas",
+       "Todos os cenários",
+       "Galeria online"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "familia",
+    "nome": "Família",
+    "chamada": "Ensaio de família",
+    "pedido": "o ensaio de família",
+    "frase": "O casal, os irmãos, a família toda.",
+    "texto": "No estúdio, no cenário montado para a época: em dezembro, a lareira de tijolinho, a árvore, a cama e o sofá com os ursinhos.",
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "fotos": [
+     {
+      "arq": "drive/Instagram_files/470674269_18262937851255544_8095284594570365112_n.jpg",
+      "alt": "Pai, mãe e o bebê de pé junto à árvore de Natal"
+     },
+     {
+      "arq": "drive/Instagram_files/470909604_18263192635255544_3611021831159056072_n.jpg",
+      "alt": "Pai, mãe e as duas filhas sentados na cama, com o ursinho"
+     },
+     {
+      "arq": "drive/Instagram_files/472966274_18265530553255544_1812246493574592078_n.jpg",
+      "alt": "Pai, mãe e a filha de vestido vermelho, de pé, rindo"
+     },
+     {
+      "arq": "drive/Instagram_files/471355677_18263417950255544_2023758676677277894_n.jpg",
+      "alt": "Pai, mãe e os dois filhos no sofá, junto à lareira"
+     },
+     {
+      "arq": "drive/Instagram_files/472336069_18265530604255544_1784921087913340754_n.jpg",
+      "alt": "Mãe dando um beijo no rosto da filha, no sofá"
+     },
+     {
+      "arq": "drive/Instagram_files/470853927_18262920100255544_2795749508117714279_n.jpg",
+      "alt": "Pai, mãe e o bebê deitados na cama de Natal"
+     },
+     {
+      "arq": "drive/Instagram_files/472446324_18265527994255544_5887062339759131586_n.jpg",
+      "alt": "Pai e mãe beijando o filho pequeno, um de cada lado"
+     },
+     {
+      "arq": "drive/Instagram_files/472527884_18265530532255544_2124471367585695238_n.jpg",
+      "alt": "Pai sorrindo com a filha no colo, na poltrona"
+     },
+     {
+      "arq": "drive/Instagram_files/470907620_18263192233255544_6772821069538282550_n.jpg",
+      "alt": "Pai, mãe e as duas filhas no tapete, com o presente"
+     },
+     {
+      "arq": "drive/Instagram_files/471693710_18263910055255544_4092511605116710370_n.jpg",
+      "alt": "Mãe abraçada ao filho, com o presente nas mãos"
+     },
+     {
+      "arq": "drive/Instagram_files/472845752_18265530337255544_6456875987365770050_n.jpg",
+      "alt": "Pai e mãe com a filha de pé na cama, de braços abertos"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Família",
+      "preco": "R$ 490",
+      "itens": [
+       "1 hora no estúdio",
+       "15 fotos editadas",
+       "1 cenário",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Família completa",
+      "preco": "R$ 690",
+      "itens": [
+       "1h30 no estúdio",
+       "25 fotos editadas",
+       "2 cenários",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Família grande",
+      "preco": "R$ 990",
+      "itens": [
+       "2 horas no estúdio",
+       "40 fotos editadas",
+       "Avós, pais e netos",
+       "Galeria online"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "infantil",
+    "nome": "Infantil",
+    "chamada": "Ensaio infantil e smash the cake",
+    "pedido": "o ensaio infantil",
+    "frase": "Do primeiro aninho ao Natal no estúdio.",
+    "texto": "O smash the cake com os balões e o cenário do tema (abelhinha, bosque, rosa e dourado) e o Natal, com o cavalinho de balanço e o trenó.",
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "fotos": [
+     {
+      "arq": "posts/DgQ5iGsFRRG/DgQ5iGsFRRG_00.jpg",
+      "alt": "Menina de macacão vermelho, de pé, no cenário de Natal de 2026"
+     },
+     {
+      "arq": "google/galeria/m09.jpg",
+      "alt": "Bebê de abelhinha batendo palmas no smash the cake"
+     },
+     {
+      "arq": "drive/Instagram_files/470326344_18262361095255544_6742957550371043975_n.jpg",
+      "alt": "Menina rindo no cavalinho de balanço, junto à árvore"
+     },
+     {
+      "arq": "google/fotos/g01.jpg",
+      "alt": "Bebê de vestido rosa no cavalinho, entre os balões rosa e dourados"
+     },
+     {
+      "arq": "drive/Instagram_files/471650139_18263909608255544_5503704767999314231_n.jpg",
+      "alt": "Menino de pé alcançando a estrela da árvore de Natal"
+     },
+     {
+      "arq": "posts/DgQ5iGsFRRG/DgQ5iGsFRRG_02.jpg",
+      "alt": "Menina sentada no tapete, com as mãos no queixo, no Natal de 2026"
+     },
+     {
+      "arq": "google/galeria/m03.jpg",
+      "alt": "Bebê de coroa de flores com o bolo, no cenário do bosque"
+     },
+     {
+      "arq": "drive/Instagram_files/470172494_18262360615255544_5856631816645476508_n.jpg",
+      "alt": "Menina sentada no sofá ao lado do ursinho de gorro"
+     },
+     {
+      "arq": "drive/Instagram_files/472341015_18265527226255544_9078528309352692311_n.jpg",
+      "alt": "Os irmãos junto à árvore, o menor no cavalinho"
+     },
+     {
+      "arq": "drive/Instagram_files/470857127_18262926718255544_4292514054047248554_n.jpg",
+      "alt": "Bebê no trenó vermelho com o ursinho de gorro"
+     },
+     {
+      "arq": "drive/Instagram_files/470901880_18263192338255544_6462061978844655447_n.jpg",
+      "alt": "Duas irmãs deitadas na cama, com o ursinho"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Infantil",
+      "preco": "R$ 450",
+      "itens": [
+       "1 hora no estúdio",
+       "15 fotos editadas",
+       "1 cenário",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Smash the cake",
+      "preco": "R$ 690",
+      "itens": [
+       "1h30 no estúdio",
+       "Cenário com balões do tema",
+       "25 fotos editadas",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Irmãos",
+      "preco": "R$ 990",
+      "itens": [
+       "2 horas no estúdio",
+       "40 fotos editadas",
+       "Fotos com os pais",
+       "Galeria online"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
