@@ -1,0 +1,440 @@
+{
+ "pasta": "ane-ervaz-fotografia",
+ "marca": "Ane Ervaz Fotografia",
+ "marca_completa": "Ane Ervaz Fotografia",
+ "dona": "Ane",
+ "titulo_nome": "Ane Ervaz",
+ "titulo_script": "fotografia",
+ "quem_a": "a Ane",
+ "quem_da": "da Ane",
+ "google": {
+  "coords": "-23.6824124,-46.5952992",
+  "fid": "0x280a3c82c4a1addb:0xf63088568b478f35",
+  "gid": "/g/11jz16tzn3"
+ },
+ "google_nome": "Ane Ervaz Fotografia",
+ "endereco_maps": "São Paulo - SP",
+ "google_nota": "5,0",
+ "google_total": "22",
+ "verificado": "2026-12-02",
+ "whatsapp": "5511964378775",
+ "fone_link": "+5511964378775",
+ "instagram": "anervaz",
+ "seguidores": "2.116",
+ "mensagem": "Olá! Vi o portfólio da Ane e queria saber mais sobre os ensaios.",
+ "cores": {
+  "fundo": "#f9f7f2",
+  "papel": "#ffffff",
+  "areia": "#f1eee5",
+  "linha": "#e3dfd3",
+  "tinta": "#262a25",
+  "tinta2": "#5e635b",
+  "rosa": "#e3e9e1",
+  "acento": "#3f5f50",
+  "acento_escuro": "#324c40",
+  "cafe": "#202520"
+ },
+ "estilo": {
+  "fontes": {
+   "serif": [
+    "Spectral",
+    "ital,wght@0,400;0,500;1,400"
+   ],
+   "sans": [
+    "Work Sans",
+    "wght@300;400;500;600"
+   ],
+   "script": [
+    "Great Vibes",
+    ""
+   ]
+  }
+ },
+ "renderiza": {
+  "ola": "Ane",
+  "whatsapp": "5511988697165",
+  "preco_pix": "R$ 399",
+  "parcelado": "parcelado no crédito",
+  "nota_preco": "pagamento único, sem mensalidade",
+  "valido_ate": "2026-12-09",
+  "msg_garantir": "Olá! Sou a Ane, da Ane Ervaz Fotografia. Vi o portfólio que a Renderiza montou para mim e quero garantir o meu (R$ 399 no Pix ou parcelado no crédito).",
+  "msg_negociar": "Olá! Sou a Ane, da Ane Ervaz Fotografia. Vi o portfólio que a Renderiza montou para mim e queria conversar sobre o valor.",
+  "msg_duvida": "Olá! Sou a Ane, da Ane Ervaz Fotografia. Vi o portfólio que a Renderiza montou para mim e queria tirar uma dúvida.",
+  "codigo": "utjd"
+ },
+ "portfolio": {
+  "_sobre": "Portfólio online, versão 4 (ferramentas/demo/gerar-portfolio.py), feito com a skill demo-portfolio-fotografa. Originais: posts/ = os carrosséis de 26/10 a 30/11/2026 (a gestante em casa, a festa do jipe de 3 anos, a festa de 2 anos e a família da bebê de 7 meses), 1280 px, pelo embed público; drive/ = a grade salva (posts de 2021, 1080 px) e a foto de perfil dela; google/ = Perfil da Empresa (a família na escadaria). Sem página de parto: as fotos de parto publicadas mostram pele ou o bebê sem roupa. Pacotes e valores são EXEMPLOS, na régua de mercado de docs/nichos/fotografos.md (a demo mostra o selo).",
+  "_dela": {
+   "ensaios[0].frase": "legenda de 26/10/2026 (ensaio de gestante)",
+   "ensaios[2].frase": "legenda de 11/11/2026 (a festa do jipe)"
+  },
+  "versao": 4,
+  "local": "São Paulo",
+  "olho": "Fotógrafa · São Paulo, SP",
+  "titulo": "Gestantes, partos e famílias em São Paulo.",
+  "linha": "Da barriga ao parto, e depois os ensaios e as festas da família. Em casa, no hospital ou ao ar livre.",
+  "onde": "Em casa, no hospital ou ao ar livre, em São Paulo. Datas pelo WhatsApp.",
+  "tira": [
+   "gestante:0",
+   "familia:0",
+   "festa:0",
+   "gestante:1",
+   "familia:2",
+   "festa:1",
+   "gestante:2",
+   "familia:1"
+  ],
+  "avaliacoes": [
+   {
+    "nome": "Bruna Buscaratto",
+    "texto": "A Ariane fez as fotos do nascimento da minha filha e 10 dias depois… Amei todas as fotos e a delicadeza no dia do parto.",
+    "tag": "Parto e newborn"
+   },
+   {
+    "nome": "Larissa Reis",
+    "texto": "A Ane é a fotógrafa dos nossos eventos familiares há 3 anos já… As fotos carregam sempre a sutileza e doçura do momento capturado, além da espontaneidade.",
+    "tag": "Eventos da família"
+   },
+   {
+    "nome": "Carolina Duarte",
+    "texto": "…desde o portfólio ao contrato mega seguro para ambas as partes, ao ensaio em si e, por fim, ao tratamento e entrega das fotos.",
+    "tag": "Do contrato à entrega"
+   }
+  ],
+  "sobre": {
+   "olho": "Quem fotografa",
+   "titulo": "Ane Ervaz.",
+   "p": [
+    "A Ane fotografa partos, gestantes e famílias em São Paulo: no hospital, na casa da família, em parques e nas festas de aniversário.",
+    "Muitas famílias voltam: ela acompanhou um menino da barriga da mãe até a festa de 2 anos, e uma cliente conta que a Ane fotografa os eventos da família dela há 3 anos. Nas avaliações, as clientes falam também do contrato, da entrega das fotos e do álbum."
+   ],
+   "citacao": "Talvez a gente não perceba o quanto as fotos são importantes até elas serem tudo que a gente tem. Eu mesma só tenho 3 fotos do meu avô paterno em casa.",
+   "citacao_quem": "Ane Ervaz, no Instagram (julho de 2021)",
+   "fotos": [
+    {
+     "arq": "drive/Instagram_files/763617835_18617979817049482_5718778470815094077_n.jpg",
+     "alt": "Ane Ervaz, a fotógrafa, com a câmera"
+    }
+   ],
+   "numeros": [
+    [
+     "5,0",
+     "em 22 avaliações no Google"
+    ],
+    [
+     "2.116",
+     "seguidores no Instagram"
+    ]
+   ]
+  },
+  "contato": {
+   "titulo": "Agende o seu ensaio.",
+   "p": "Datas e valores pelo WhatsApp. O lugar do ensaio é combinado com ela, em São Paulo.",
+   "endereco": [
+    "Ensaios em São Paulo, SP"
+   ],
+   "telefone": "(11) 96437-8775",
+   "rota": false
+  },
+  "ensaios": [
+   {
+    "id": "gestante",
+    "nome": "Gestante",
+    "chamada": "Gestante e parto",
+    "pedido": "o ensaio de gestante",
+    "frase": "Como é bom registrar pessoas autênticas, que são elas mesmas.",
+    "texto": "Em casa, no jardim ou ao ar livre, com o parceiro e até os cachorros. O parto ela fotografa no hospital.",
+    "quando": "O ensaio da barriga costuma ser feito entre a 28ª e a 34ª semana. Para o parto, o combinado é feito durante a gravidez.",
+    "depo": {
+     "nome": "Carolina Duarte",
+     "texto": "…desde o portfólio ao contrato mega seguro para ambas as partes, ao ensaio em si e, por fim, ao tratamento e entrega das fotos."
+    },
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "fotos": [
+     {
+      "arq": "posts/De-Q3bNGTUC/De-Q3bNGTUC_18.jpg",
+      "alt": "Gestante sorrindo de pé no jardim, o parceiro encostado na barriga"
+     },
+     {
+      "arq": "drive/Instagram_files/651016631_18081731789041130_8095309568098470147_n.jpg",
+      "alt": "Gestante de pé no alto da montanha, com a mão na barriga"
+     },
+     {
+      "arq": "posts/De-Q3bNGTUC/De-Q3bNGTUC_08.jpg",
+      "alt": "Gestante de perfil, de camisa listrada, na sala de papel de parede florido"
+     },
+     {
+      "arq": "posts/De-Q3bNGTUC/De-Q3bNGTUC_13.jpg",
+      "alt": "Casal sentado no banco do jardim, ele beijando o rosto dela"
+     },
+     {
+      "arq": "drive/Instagram_files/652455746_18092450410874084_3664748675474422875_n.jpg",
+      "alt": "Casal abraçado na alameda de árvores, as mãos na barriga"
+     },
+     {
+      "arq": "posts/De-Q3bNGTUC/De-Q3bNGTUC_07.jpg",
+      "alt": "Gestante rindo com o cachorro no colo, em preto e branco"
+     },
+     {
+      "arq": "posts/De-Q3bNGTUC/De-Q3bNGTUC_17.jpg",
+      "alt": "Casal se beijando com a roupinha do bebê nas mãos"
+     },
+     {
+      "arq": "drive/Instagram_files/654592741_18123016909525287_8079389872210955173_n.jpg",
+      "alt": "Casal entre os eucaliptos, ela de vestido florido"
+     },
+     {
+      "arq": "posts/De-Q3bNGTUC/De-Q3bNGTUC_02.jpg",
+      "alt": "Gestante deitada no sofá, rindo, com a mão na barriga"
+     },
+     {
+      "arq": "posts/De-Q3bNGTUC/De-Q3bNGTUC_12.jpg",
+      "alt": "Casal de pé na sala, ele beijando o rosto dela"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Gestante",
+      "preco": "R$ 690",
+      "itens": [
+       "1 hora, em casa ou ao ar livre",
+       "15 fotos editadas",
+       "1 troca de roupa",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Gestante e família",
+      "preco": "R$ 990",
+      "itens": [
+       "1h30, em casa ou ao ar livre",
+       "25 fotos editadas",
+       "Parceiro, filhos e os bichos da casa",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Parto",
+      "preco": "R$ 3.290",
+      "itens": [
+       "Plantão a partir da 37ª semana",
+       "Cobertura no hospital",
+       "80 fotos editadas",
+       "Galeria online"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "familia",
+    "nome": "Família",
+    "chamada": "Ensaio de família",
+    "pedido": "o ensaio de família",
+    "frase": "Em casa ou no parque, sem pose ensaiada.",
+    "texto": "Na casa da família ou ao ar livre. O bebê no colo, no chão da sala e no quarto; os irmãos juntos, com a bola.",
+    "onde": "Na casa da família ou ao ar livre, em São Paulo. Datas pelo WhatsApp.",
+    "depo": {
+     "nome": "Luiza Lis Direito Helfman",
+     "texto": "Nunca fui fã de fotos muito posadas ou com produção exagerada, e a Ane conseguiu captar exatamente o que eu queria. Ela nos deixou super à vontade…"
+    },
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "fotos": [
+     {
+      "arq": "posts/DgYUlcllp_X/DgYUlcllp_X_03.jpg",
+      "alt": "Pai, mãe e a bebê no colo, rindo, na porta de casa"
+     },
+     {
+      "arq": "drive/Instagram_files/660781596_18146916802468710_8559017791882280261_n.jpg",
+      "alt": "Pai, mãe e os dois filhos no parque"
+     },
+     {
+      "arq": "posts/DgYUlcllp_X/DgYUlcllp_X_08.jpg",
+      "alt": "Bebê sentada com a bolinha de tênis na boca"
+     },
+     {
+      "arq": "google/fotos/g01.jpg",
+      "alt": "Família sentada na escadaria de pedra"
+     },
+     {
+      "arq": "posts/DgYUlcllp_X/DgYUlcllp_X_11.jpg",
+      "alt": "Mãe com a bebê no colo, ao lado do berço"
+     },
+     {
+      "arq": "drive/Instagram_files/645652372_18081238847588667_5615141433598748458_n.jpg",
+      "alt": "Três irmãos abraçados no gramado, com a bola"
+     },
+     {
+      "arq": "posts/DgYUlcllp_X/DgYUlcllp_X_09.jpg",
+      "alt": "Pai, mãe e a bebê de rosto colado, em preto e branco"
+     },
+     {
+      "arq": "posts/DgYUlcllp_X/DgYUlcllp_X_14.jpg",
+      "alt": "Pai e a bebê refletidos no espelho de flor"
+     },
+     {
+      "arq": "drive/Instagram_files/651520893_18108384907865021_5556774484255459332_n.jpg",
+      "alt": "Menina pulando na cama elástica"
+     },
+     {
+      "arq": "posts/DgYUlcllp_X/DgYUlcllp_X_10.jpg",
+      "alt": "Pai, mãe e a bebê sentados no chão da sala"
+     },
+     {
+      "arq": "posts/DgYUlcllp_X/DgYUlcllp_X_05.jpg",
+      "alt": "Pais segurando a bebê de cabeça para baixo, rindo"
+     },
+     {
+      "arq": "posts/DgYUlcllp_X/DgYUlcllp_X_15.jpg",
+      "alt": "Pai abraçando a bebê no quarto"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Família",
+      "preco": "R$ 490",
+      "itens": [
+       "1 hora, em casa ou ao ar livre",
+       "15 fotos editadas",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Família completa",
+      "preco": "R$ 690",
+      "itens": [
+       "1h30, em casa ou ao ar livre",
+       "30 fotos editadas",
+       "Pais, filhos, avós e o pet",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Com álbum",
+      "preco": "R$ 990",
+      "itens": [
+       "1h30, em casa ou ao ar livre",
+       "40 fotos editadas",
+       "Álbum impresso",
+       "Galeria online"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "festa",
+    "nome": "Festa infantil",
+    "chamada": "Aniversários em família",
+    "pedido": "a cobertura da festa",
+    "frase": "É gostoso fotografar festas assim porque sempre rendem registros divertidos e diferentes.",
+    "texto": "A decoração, o bolo, as crianças brincando e a família reunida. Há famílias que a chamam todo ano.",
+    "onde": "Onde for a festa, em São Paulo. Datas pelo WhatsApp.",
+    "depo": {
+     "nome": "Larissa Reis",
+     "texto": "A Ane é a fotógrafa dos nossos eventos familiares há 3 anos já… As fotos carregam sempre a sutileza e doçura do momento capturado, além da espontaneidade."
+    },
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "fotos": [
+     {
+      "arq": "posts/DfslPgtmedV/DfslPgtmedV_08.jpg",
+      "alt": "Mãe abraçando o filho no colo, os dois rindo, na festa de 2 anos"
+     },
+     {
+      "arq": "posts/DfnZbDvFu5K/DfnZbDvFu5K_00.jpg",
+      "alt": "Menino na janela do jipe verde, na festa de 3 anos"
+     },
+     {
+      "arq": "posts/DfslPgtmedV/DfslPgtmedV_17.jpg",
+      "alt": "Pai, mãe e o filho ao lado do bolo de carrinhos"
+     },
+     {
+      "arq": "posts/DfnZbDvFu5K/DfnZbDvFu5K_13.jpg",
+      "alt": "Meninas correndo no gramado, em preto e branco"
+     },
+     {
+      "arq": "posts/DfslPgtmedV/DfslPgtmedV_09.jpg",
+      "alt": "Menino de capacete na motoca azul"
+     },
+     {
+      "arq": "posts/DfnZbDvFu5K/DfnZbDvFu5K_07.jpg",
+      "alt": "Pai rindo ao volante do jipe"
+     },
+     {
+      "arq": "posts/DfslPgtmedV/DfslPgtmedV_01.jpg",
+      "alt": "Pais beijando o filho entre os balões"
+     },
+     {
+      "arq": "posts/DfnZbDvFu5K/DfnZbDvFu5K_04.jpg",
+      "alt": "Menino sorrindo atrás do vidro molhado"
+     },
+     {
+      "arq": "posts/DfslPgtmedV/DfslPgtmedV_06.jpg",
+      "alt": "Avó com o neto no colo, em preto e branco"
+     },
+     {
+      "arq": "posts/DfslPgtmedV/DfslPgtmedV_05.jpg",
+      "alt": "Pais e o filho na hora do parabéns, em preto e branco"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Festa",
+      "preco": "R$ 790",
+      "itens": [
+       "Até 2 horas de festa",
+       "Decoração, bolo e parabéns",
+       "100 fotos editadas",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Festa completa",
+      "preco": "R$ 1.090",
+      "itens": [
+       "Até 3 horas de festa",
+       "Convidados, brincadeiras e parabéns",
+       "200 fotos editadas",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Festa e álbum",
+      "preco": "R$ 1.390",
+      "itens": [
+       "Até 4 horas de festa",
+       "250 fotos editadas",
+       "Álbum impresso",
+       "Galeria online"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
