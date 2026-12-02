@@ -1,0 +1,592 @@
+{
+ "pasta": "vitoria-lopes-fotografia",
+ "marca": "Vitória Lopes Fotografia",
+ "marca_completa": "Vitória Lopes Fotografia",
+ "dona": "Vitória",
+ "titulo_nome": "Vitória Lopes",
+ "titulo_script": "fotografia",
+ "quem_a": "a Vitória",
+ "quem_da": "da Vitória",
+ "google": {
+  "coords": "-23.5333097,-46.9219095",
+  "fid": "0x94cf074ac5c26335:0x801139afd66bf0f2",
+  "gid": "/g/11hybhgvkm"
+ },
+ "google_nome": "Vitória Lopes Fotografia",
+ "endereco_maps": "R. Amarela, 135 - Itaparica, Itapevi - SP, 06654-795",
+ "google_nota": "5,0",
+ "google_total": "108",
+ "verificado": "2026-12-02",
+ "whatsapp": "5511940293710",
+ "fone_link": "+5511940293710",
+ "instagram": "vlopesfotografia",
+ "seguidores": "3.709",
+ "mensagem": "Olá! Vi o portfólio da Vitória e queria saber mais sobre os ensaios.",
+ "cores": {
+  "fundo": "#fbf9f7",
+  "papel": "#ffffff",
+  "areia": "#f4efea",
+  "linha": "#e8e0d8",
+  "tinta": "#23292b",
+  "tinta2": "#5d6668",
+  "rosa": "#f6dfd0",
+  "acento": "#2e7480",
+  "acento_escuro": "#245e68",
+  "cafe": "#1e2426"
+ },
+ "estilo": {
+  "fontes": {
+   "serif": [
+    "EB Garamond",
+    "ital,wght@0,400;0,500;1,400"
+   ],
+   "sans": [
+    "Jost",
+    "wght@300;400;500;600"
+   ],
+   "script": [
+    "Sacramento",
+    ""
+   ]
+  }
+ },
+ "renderiza": {
+  "ola": "Vitória",
+  "whatsapp": "5511988697165",
+  "preco_pix": "R$ 399",
+  "parcelado": "parcelado no crédito",
+  "nota_preco": "pagamento único, sem mensalidade",
+  "valido_ate": "2026-12-09",
+  "msg_garantir": "Olá! Sou a Vitória, da Vitória Lopes Fotografia. Vi o portfólio que a Renderiza montou para mim e quero garantir o meu (R$ 399 no Pix ou parcelado no crédito).",
+  "msg_negociar": "Olá! Sou a Vitória, da Vitória Lopes Fotografia. Vi o portfólio que a Renderiza montou para mim e queria conversar sobre o valor.",
+  "msg_duvida": "Olá! Sou a Vitória, da Vitória Lopes Fotografia. Vi o portfólio que a Renderiza montou para mim e queria tirar uma dúvida.",
+  "codigo": "x2na"
+ },
+ "portfolio": {
+  "_sobre": "Portfólio online, versão 4 (ferramentas/demo/gerar-portfolio.py), feito com a skill demo-portfolio-fotografa. Originais: posts/ = os 6 carrosséis de 24 a 30/11/2026 (1 ano da Allana e da Yasmin, 4 anos da Bella, três de Natal), até 4096 px, pelo embed público; drive/ = a grade salva (posts de 2025, 1440 e 2160 px) e a foto de perfil dela; google/ = Perfil da Empresa (o smash e o bebê do cenário da vila). Pacotes e valores são EXEMPLOS, na régua de mercado de docs/nichos/fotografos.md (a demo mostra o selo).",
+  "_dela": {
+   "ensaios[0].frase": "legenda de 25/11/2026 (Allana, 1 aninho)",
+   "ensaios[3].frase": "legenda de 30/11/2026 (Bella, 4 anos)"
+  },
+  "versao": 4,
+  "local": "Itapevi",
+  "olho": "Estúdio de fotografia · Itapevi, SP",
+  "titulo": "Newborn, mês a mês e aniversários em Itapevi.",
+  "linha": "No estúdio do Itaparica, com um cenário para cada tema. Fotografando desde 2018.",
+  "tira": [
+   "um-ano:0",
+   "mes-a-mes:0",
+   "aniversario:0",
+   "newborn:0",
+   "familia:0",
+   "um-ano:1",
+   "mes-a-mes:2",
+   "aniversario:1"
+  ],
+  "avaliacoes": [
+   {
+    "nome": "Thais Felizardo",
+    "tag": "Família",
+    "texto": "…nossa família foi acolhida e guiada para os registros… A cada ensaio finalizado, saio com o coração cheio de amor e gratidão!"
+   },
+   {
+    "nome": "Felipe Perassolo",
+    "tag": "O estúdio",
+    "texto": "…O ambiente é muito agradável, organizado e proporciona todo o conforto durante a sessão…"
+   },
+   {
+    "nome": "Celma Silva",
+    "tag": "Ensaio do bebê",
+    "texto": "…A fotógrafa teve muito carinho, paciência e profissionalismo durante todo o ensaio, o que nos deixou muito á vontade…"
+   }
+  ],
+  "sobre": {
+   "olho": "Quem fotografa",
+   "titulo": "Vitória Lopes.",
+   "p": [
+    "A Vitória fotografa desde 2018, no estúdio dela no Itaparica, em Itapevi. Na bio do Instagram, ela se apresenta como fotógrafa de gestantes e infantil.",
+    "Cada ensaio tem o seu cenário, montado com o tema que a família escolhe, e no fim do ano o estúdio ganha o Natal. Nas avaliações, as clientes falam do estúdio organizado e do acompanhamento mensal dos bebês."
+   ],
+   "citacao": "Quando eu deixo a brincadeira guiar o ensaio, aparecem aquelas fotos que fazem a família dizer: \"É muito a cara dele!\"",
+   "citacao_quem": "Vitória Lopes, no Instagram (novembro de 2026)",
+   "fotos": [
+    {
+     "arq": "drive/Instagram_files/902584836_18399154117227862_7311059800054333821_n.jpg",
+     "alt": "Vitória Lopes, a fotógrafa"
+    }
+   ],
+   "numeros": [
+    [
+     "5,0",
+     "em 108 avaliações no Google"
+    ],
+    [
+     "2018",
+     "o ano em que começou"
+    ]
+   ]
+  },
+  "contato": {
+   "titulo": "Agende o seu ensaio.",
+   "p": "O estúdio fica no Itaparica, em Itapevi. Atende de terça a sexta, das 8h às 18h, e no sábado, das 9h às 17h.",
+   "endereco": [
+    "R. Amarela, 135",
+    "Itaparica · Itapevi, SP"
+   ],
+   "telefone": "(11) 94029-3710"
+  },
+  "ensaios": [
+   {
+    "id": "um-ano",
+    "nome": "1 ano",
+    "chamada": "Ensaio de 1 ano",
+    "pedido": "o ensaio de 1 ano",
+    "frase": "As mãozinhas curiosas, os sorrisos espontâneos e aquele olhar que procura a mamãe no meio da brincadeira.",
+    "texto": "No estúdio, com o cenário do tema escolhido e os balões. Os pais e os irmãos podem entrar nas fotos.",
+    "quando": "No mês do aniversário: ela pede o mês para mandar as datas e os pacotes.",
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "fotos": [
+     {
+      "arq": "posts/DgQPTutljap/DgQPTutljap_01.jpg",
+      "alt": "Bebê de 1 ano de pé, com o coração e o número 1 de neon"
+     },
+     {
+      "arq": "posts/DgLFD1FlqH7/DgLFD1FlqH7_00.jpg",
+      "alt": "Bebê de 1 ano de vestido rosa, sentada entre os balões"
+     },
+     {
+      "arq": "drive/Instagram_files/565676945_18339358387227862_6744408341270594095_n.jpg",
+      "alt": "Bebê de 1 ano de tutu preto e óculos escuros, no cenário azul"
+     },
+     {
+      "arq": "drive/Instagram_files/561693328_18338528626227862_3578810470266494243_n.jpg",
+      "alt": "Bebê de 1 ano engatinhando no cenário laranja"
+     },
+     {
+      "arq": "posts/DgLFD1FlqH7/DgLFD1FlqH7_05.jpg",
+      "alt": "Bebê de 1 ano de coroa de flores, de perto"
+     },
+     {
+      "arq": "google/fotos/g01.jpg",
+      "alt": "Bebê de 1 ano no smash, com o bolo e o número 1"
+     },
+     {
+      "arq": "drive/Instagram_files/581384665_18343120867227862_839032444482642590_n.jpg",
+      "alt": "Bebê de 1 ano de vestido pink, no cenário de princesa"
+     },
+     {
+      "arq": "posts/DgLFD1FlqH7/DgLFD1FlqH7_01.jpg",
+      "alt": "Bebê de 1 ano engatinhando entre os balões rosa"
+     },
+     {
+      "arq": "posts/DgLFD1FlqH7/DgLFD1FlqH7_02.jpg",
+      "alt": "Bebê de 1 ano sentada no cenário de balões rosa e borboletas"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Ensaio de 1 ano",
+      "preco": "R$ 690",
+      "itens": [
+       "1 hora no estúdio",
+       "Cenário com o tema",
+       "25 fotos editadas",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "1 ano e família",
+      "preco": "R$ 990",
+      "itens": [
+       "1h30 no estúdio",
+       "Cenário com o tema",
+       "Fotos com os pais e irmãos",
+       "35 fotos editadas"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "1 ano e smash",
+      "preco": "R$ 1.290",
+      "itens": [
+       "2 horas no estúdio",
+       "Ensaio e smash the cake",
+       "2 cenários",
+       "45 fotos editadas"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "newborn",
+    "nome": "Newborn",
+    "chamada": "Ensaio newborn",
+    "pedido": "o ensaio newborn",
+    "frase": "Os primeiros dias, no estúdio.",
+    "texto": "No estúdio, com mantas, laços e os cenários dela. O bebê sozinho, com o irmão mais velho ou, no caso dos gêmeos, os dois juntos.",
+    "quando": "Costuma ser feito nos primeiros 15 dias de vida, quando o bebê ainda dorme a maior parte do tempo.",
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "fotos": [
+     {
+      "arq": "drive/Instagram_files/572948600_18341768854227862_6020527858303355013_n.jpg",
+      "alt": "Recém-nascida de laço vermelho, enrolada em vermelho"
+     },
+     {
+      "arq": "drive/Instagram_files/568575412_18340362247227862_7050009985396475297_n.jpg",
+      "alt": "Gêmeas recém-nascidas dormindo juntas no fundo rosa"
+     },
+     {
+      "arq": "drive/Instagram_files/538258580_18332477800227862_734407316138354275_n.jpg",
+      "alt": "Recém-nascido dormindo de bruços no travesseiro"
+     },
+     {
+      "arq": "drive/Instagram_files/573470125_18342374497227862_7634635226983871080_n.jpg",
+      "alt": "Irmão abraçado ao recém-nascido enrolado"
+     },
+     {
+      "arq": "drive/Instagram_files/568417558_18340058398227862_2734044835785841430_n.jpg",
+      "alt": "Recém-nascida de touca de gatinho no cesto"
+     },
+     {
+      "arq": "drive/Instagram_files/561322154_18338532268227862_4660451235055853254_n.jpg",
+      "alt": "Recém-nascida de vermelho no travesseiro xadrez"
+     },
+     {
+      "arq": "drive/Instagram_files/561161057_18338627323227862_3483272462300306357_n.jpg",
+      "alt": "Recém-nascido na caminha, no cenário do País das Maravilhas"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Essencial",
+      "preco": "R$ 890",
+      "itens": [
+       "2 horas no estúdio",
+       "15 fotos editadas",
+       "1 cenário",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Completo",
+      "preco": "R$ 1.290",
+      "itens": [
+       "3 horas no estúdio",
+       "25 fotos editadas",
+       "2 cenários",
+       "Fotos com os pais e irmãos"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Premium",
+      "preco": "R$ 1.790",
+      "itens": [
+       "Até 4 horas no estúdio",
+       "35 fotos editadas",
+       "Todos os cenários",
+       "Álbum impresso"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "mes-a-mes",
+    "nome": "Mês a mês",
+    "chamada": "Acompanhamento mensal",
+    "pedido": "o acompanhamento mês a mês",
+    "frase": "Um ensaio por mês, com um tema por mês.",
+    "texto": "A cada mês, um cenário diferente montado no estúdio, com o número do mês do bebê. Do banho de banheira à fazendinha.",
+    "quando": "Começa depois do newborn e segue até o aniversário de 1 ano, um ensaio por mês.",
+    "depo": {
+     "nome": "Bruna Fernanda",
+     "texto": "…comecei a fazer o acompanhamento mensal da minha filha com elas, e agora só vou la."
+    },
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "fotos": [
+     {
+      "arq": "drive/Instagram_files/566076719_18339357499227862_7715812427722901935_n.jpg",
+      "alt": "Bebê de 6 meses sorrindo, de orelhas de rato e suspensório"
+     },
+     {
+      "arq": "drive/Instagram_files/553231240_18336226069227862_3626454351988183332_n.jpg",
+      "alt": "Bebê rindo de laço pink, no cenário rosa"
+     },
+     {
+      "arq": "drive/Instagram_files/572957665_18341971309227862_1361281187962825148_n.jpg",
+      "alt": "Bebê de 5 meses rindo no cesto, entre os brinquedos"
+     },
+     {
+      "arq": "drive/Instagram_files/565940548_18339134710227862_8744710070126435706_n.jpg",
+      "alt": "Bebê de bruços no tapete, no cenário rosa da ratinha"
+     },
+     {
+      "arq": "drive/Instagram_files/575722122_18341972860227862_7848477055170400152_n.jpg",
+      "alt": "Bebê de laço azul sorrindo, na manta azul"
+     },
+     {
+      "arq": "drive/Instagram_files/552178370_18335681053227862_1577120633972939286_n.jpg",
+      "alt": "Bebê de roupão de dinossauro na banheira, na hora do banho"
+     },
+     {
+      "arq": "drive/Instagram_files/558162261_18337655983227862_5835721328395060456_n.jpg",
+      "alt": "Bebê de 3 meses de jardineira, no aro da fazendinha"
+     },
+     {
+      "arq": "drive/Instagram_files/560589374_18338194783227862_8957489161959981511_n.jpg",
+      "alt": "Bebê com a mão na boca, no cenário da vaquinha"
+     },
+     {
+      "arq": "drive/Instagram_files/583079903_18344928895227862_4537008103071289863_n.jpg",
+      "alt": "Bebê de bruços no tapete, no cenário do arco-íris"
+     },
+     {
+      "arq": "google/fotos/g04.jpg",
+      "alt": "Bebê de suspensório deitado na pelúcia cinza"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Ensaio do mês",
+      "preco": "R$ 390",
+      "itens": [
+       "1 ensaio no estúdio",
+       "Cenário temático",
+       "10 fotos editadas",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Trimestral",
+      "preco": "R$ 2.990",
+      "itens": [
+       "Newborn, 3, 6 e 9 meses",
+       "Smash de 1 ano",
+       "15 fotos editadas por ensaio",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Mês a mês",
+      "preco": "R$ 4.490",
+      "itens": [
+       "12 ensaios, um por mês",
+       "Um cenário novo a cada mês",
+       "10 fotos editadas por ensaio",
+       "Smash no 12º mês"
+      ],
+      "destaque": true
+     }
+    ]
+   },
+   {
+    "id": "aniversario",
+    "nome": "Aniversário",
+    "chamada": "De 2 a 11 anos",
+    "pedido": "o ensaio de aniversário",
+    "frase": "Aos 4 anos, uma brincadeira vira história, uma pose vira dancinha.",
+    "texto": "Com o número da idade, os balões e o tema que a criança escolher. Antes do ensaio, ela pergunta o que a criança mais gosta de brincar.",
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "fotos": [
+     {
+      "arq": "posts/DgX5ETFFg2W/DgX5ETFFg2W_12.jpg",
+      "alt": "Menina de 4 anos de pé, com o balão do número 4, no cenário da praia"
+     },
+     {
+      "arq": "drive/Instagram_files/539601729_18332907112227862_3330090731347977613_n.jpg",
+      "alt": "Menina de 6 anos de vestido laranja, com os balões"
+     },
+     {
+      "arq": "posts/DgX5ETFFg2W/DgX5ETFFg2W_02.jpg",
+      "alt": "Menina de 4 anos de colar de conchas, de perto"
+     },
+     {
+      "arq": "drive/Instagram_files/540147879_18332934004227862_3584348370048844380_n.jpg",
+      "alt": "Menino de 3 anos sentado no cubo, com o balão do número 3"
+     },
+     {
+      "arq": "drive/Instagram_files/560468293_18338150470227862_6519697983789209297_n.jpg",
+      "alt": "Menino de 3 anos no cenário dos dinossauros"
+     },
+     {
+      "arq": "drive/Instagram_files/574378191_18342208336227862_3316710770256599464_n.jpg",
+      "alt": "Menina de 3 anos de vestido rosa, com os balões"
+     },
+     {
+      "arq": "drive/Instagram_files/579676938_18342374755227862_3162852298407164217_n.jpg",
+      "alt": "Menino tocando bateria, com as guitarras"
+     },
+     {
+      "arq": "drive/Instagram_files/574366177_18342065770227862_5225611805349697312_n.jpg",
+      "alt": "Menina de 4 anos de vestido vermelho, no cenário da ratinha"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Ensaio",
+      "preco": "R$ 450",
+      "itens": [
+       "1 hora no estúdio",
+       "Balões e o número da idade",
+       "15 fotos editadas",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Temático",
+      "preco": "R$ 690",
+      "itens": [
+       "1 hora no estúdio",
+       "Cenário com o tema escolhido",
+       "25 fotos editadas",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Com a família",
+      "preco": "R$ 990",
+      "itens": [
+       "1h30 no estúdio",
+       "Cenário com o tema escolhido",
+       "Fotos com os pais e irmãos",
+       "35 fotos editadas"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "familia",
+    "nome": "Família",
+    "chamada": "Ensaio de família",
+    "pedido": "o ensaio de família",
+    "frase": "Pais, filhos e irmãos, no estúdio.",
+    "texto": "No estúdio, no fundo claro ou no escuro. No fim do ano, com o cenário de Natal, a árvore e o sofá.",
+    "depo": {
+     "nome": "Thais Felizardo",
+     "texto": "…nossa família foi acolhida e guiada para os registros… A cada ensaio finalizado, saio com o coração cheio de amor e gratidão!"
+    },
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "fotos": [
+     {
+      "arq": "drive/Instagram_files/561609857_18338629786227862_6370143118246978527_n.jpg",
+      "alt": "Pai, mãe e a filha de pé no cubo, no fundo escuro"
+     },
+     {
+      "arq": "posts/DgQFkxpFvPC/DgQFkxpFvPC_19.jpg",
+      "alt": "Família no chão, no cenário de Natal"
+     },
+     {
+      "arq": "drive/Instagram_files/566564690_18342084625227862_1813543571152360306_n.jpg",
+      "alt": "Família empilhada, os quatro rindo, no fundo claro"
+     },
+     {
+      "arq": "posts/DgITmuDluW2/DgITmuDluW2_08.jpg",
+      "alt": "Família com os dois filhos no sofá, no cenário de Natal"
+     },
+     {
+      "arq": "drive/Instagram_files/540459117_18332962648227862_4828954254901639988_n.jpg",
+      "alt": "Mãe e filha abraçadas, no fundo claro"
+     },
+     {
+      "arq": "posts/DgLFD1FlqH7/DgLFD1FlqH7_04.jpg",
+      "alt": "Pais e a filha sentados no cenário rosa"
+     },
+     {
+      "arq": "posts/DgQFkxpFvPC/DgQFkxpFvPC_15.jpg",
+      "alt": "Pai, mãe e filho de rosto colado, no Natal"
+     },
+     {
+      "arq": "posts/DgQPTutljap/DgQPTutljap_00.jpg",
+      "alt": "Pais e a filha de 1 ano, de vermelho"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Mini",
+      "preco": "R$ 450",
+      "itens": [
+       "40 minutos no estúdio",
+       "10 fotos editadas",
+       "1 cenário",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Família",
+      "preco": "R$ 690",
+      "itens": [
+       "1 hora no estúdio",
+       "25 fotos editadas",
+       "2 trocas de roupa",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Completo",
+      "preco": "R$ 990",
+      "itens": [
+       "1h30 no estúdio",
+       "40 fotos editadas",
+       "2 cenários",
+       "Galeria online"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
