@@ -1,0 +1,404 @@
+{
+ "pasta": "dani-izidoro-fotografia",
+ "marca": "Dani Izidoro Fotografia",
+ "marca_completa": "Dani Izidoro Fotografia",
+ "dona": "Dani",
+ "titulo_nome": "Dani Izidoro",
+ "titulo_script": "fotografia",
+ "quem_a": "a Dani",
+ "quem_da": "da Dani",
+ "google": {
+  "coords": "-23.6824124,-46.5952992",
+  "fid": "0xa40cb5f643d901ff:0x669233be8db1893",
+  "gid": "/g/11zcsj0fnw"
+ },
+ "google_nome": "Dani Izidoro Fotografia",
+ "endereco_maps": "São Paulo - SP",
+ "google_nota": "5,0",
+ "google_total": "31",
+ "verificado": "2026-12-02",
+ "whatsapp": "5511991817101",
+ "fone_link": "+5511991817101",
+ "instagram": "danizidorofotografia",
+ "seguidores": "5.346",
+ "mensagem": "Olá! Vi o portfólio da Dani e queria saber mais sobre os ensaios.",
+ "cores": {
+  "fundo": "#f8f9f8",
+  "papel": "#ffffff",
+  "areia": "#edf2f3",
+  "linha": "#dce4e6",
+  "tinta": "#22292c",
+  "tinta2": "#5c676b",
+  "rosa": "#d5e4ea",
+  "acento": "#477385",
+  "acento_escuro": "#385d6c",
+  "cafe": "#1d2326"
+ },
+ "estilo": {
+  "fontes": {
+   "serif": [
+    "Spectral",
+    "ital,wght@0,400;0,500;1,400"
+   ],
+   "sans": [
+    "Raleway",
+    "wght@300;400;600;700"
+   ],
+   "script": [
+    "Italianno",
+    ""
+   ]
+  }
+ },
+ "renderiza": {
+  "ola": "Dani",
+  "whatsapp": "5511988697165",
+  "preco_pix": "R$ 399",
+  "parcelado": "parcelado no crédito",
+  "nota_preco": "pagamento único, sem mensalidade",
+  "valido_ate": "2026-12-09",
+  "msg_garantir": "Olá! Sou a Dani, da Dani Izidoro Fotografia. Vi o portfólio que a Renderiza montou para mim e quero garantir o meu (R$ 399 no Pix ou parcelado no crédito).",
+  "msg_negociar": "Olá! Sou a Dani, da Dani Izidoro Fotografia. Vi o portfólio que a Renderiza montou para mim e queria conversar sobre o valor.",
+  "msg_duvida": "Olá! Sou a Dani, da Dani Izidoro Fotografia. Vi o portfólio que a Renderiza montou para mim e queria tirar uma dúvida.",
+  "codigo": "vd3f"
+ },
+ "portfolio": {
+  "_sobre": "Portfólio online, versão 4 (ferramentas/demo/gerar-portfolio.py), feito com a skill demo-portfolio-fotografa. Originais: posts/ = o pré-parto (DfilHCEG8i3) e o newborn (DgXoWfmm3fM) de novembro de 2026, pelo embed público; drive/ = a grade salva (posts de 2017 e 2018, 1080 px, com a marca pequena dela); google/ = Perfil da Empresa (o recém-nascido de azul). Pacotes e valores são EXEMPLOS, na régua de mercado de docs/nichos/fotografos.md (a demo mostra o selo).",
+  "versao": 4,
+  "local": "São Paulo",
+  "olho": "Fotógrafa · São Paulo, SP",
+  "titulo": "Gestação, parto e newborn em São Paulo.",
+  "linha": "Do ensaio da barriga ao dia do nascimento, e depois os ensaios do bebê. Em casa, no estúdio ou no hospital.",
+  "onde": "Em casa, no estúdio ou no hospital, em São Paulo. Datas pelo WhatsApp.",
+  "tira": [
+   "gestacao:0",
+   "newborn:0",
+   "infantil:0",
+   "gestacao:3",
+   "newborn:2",
+   "infantil:1",
+   "gestacao:4",
+   "newborn:1"
+  ],
+  "avaliacoes": [
+   {
+    "nome": "Bruno Peniche",
+    "tag": "Da gravidez ao bebê",
+    "texto": "…Fez ensaio da minha esposa grávida com participação do nosso mascote, depois cobriu o parto, fez ensaio newborn e vários ensaios com a minha pequena!"
+   },
+   {
+    "nome": "Mariana Souza Campos",
+    "tag": "Duas gestações e o parto",
+    "texto": "Ela fez fotos lindas dos ensaios das minhas duas gestações, tanto em casa quanto em estúdio, e também registrou o meu parto…"
+   },
+   {
+    "nome": "Rafaella Araujo Lima",
+    "tag": "Aniversário de 1 ano",
+    "texto": "…cobrindo a parte de foto e vídeo do aniversário da minha filha de 1 ano. Foi super pontual com o horário combinado, sempre muito atenciosa…"
+   }
+  ],
+  "sobre": {
+   "olho": "Quem fotografa",
+   "titulo": "Dani Izidoro.",
+   "p": [
+    "A Dani fotografa em São Paulo, em casa, no estúdio e no hospital. Os destaques do Instagram dela são partos, gestantes e festas. Ela também faz vídeo.",
+    "Muitas famílias voltam: a gravidez, o parto, o newborn e os ensaios do bebê, como contam as avaliações. Nos ensaios, ela dá dicas de pose."
+   ],
+   "citacao": "Em poucas semanas, tudo se transforma. Os traços mudam, o corpo cresce e aqueles primeiros dias ficam só na saudade.",
+   "citacao_quem": "Dani Izidoro, no Instagram (novembro de 2026)",
+   "fotos": [
+    {
+     "arq": "drive/Instagram_files/618980228_18337571266215361_8186579898660201048_n.jpg",
+     "alt": "Um cenário de newborn da Dani, com o ursinho"
+    }
+   ],
+   "numeros": [
+    [
+     "5,0",
+     "em 31 avaliações no Google"
+    ],
+    [
+     "5.346",
+     "seguidores no Instagram"
+    ]
+   ]
+  },
+  "contato": {
+   "titulo": "Agende o seu ensaio.",
+   "p": "Datas e valores pelo WhatsApp. O lugar do ensaio é combinado com ela, em São Paulo.",
+   "endereco": [
+    "Ensaios em São Paulo, SP"
+   ],
+   "telefone": "(11) 99181-7101",
+   "rota": false
+  },
+  "ensaios": [
+   {
+    "id": "gestacao",
+    "nome": "Gestação",
+    "chamada": "Gestante e parto",
+    "pedido": "o ensaio de gestante",
+    "frase": "O ensaio da barriga e o dia do nascimento.",
+    "texto": "Em casa, no estúdio ou ao ar livre, com o parceiro, os filhos e até o cachorro. No dia do parto, ela fotografa no hospital, com discrição.",
+    "quando": "O ensaio da barriga costuma ser feito entre a 28ª e a 34ª semana. Para o parto, o combinado é feito antes, durante a gravidez.",
+    "depo": {
+     "nome": "Mariana Souza Campos",
+     "texto": "Confesso que estava um pouco receosa em relação às fotos do parto, mas ficaram lindas e muito discretas."
+    },
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "fotos": [
+     {
+      "arq": "drive/Instagram_files/629425433_18408062692122169_5875412025492349274_n.jpg",
+      "alt": "Casal e a filha abraçando a barriga, ao ar livre"
+     },
+     {
+      "arq": "drive/Instagram_files/624684955_18393983698183806_5075754737660102485_n.jpg",
+      "alt": "Casal abraçado, ele com as mãos na barriga, em preto e branco"
+     },
+     {
+      "arq": "posts/DfilHCEG8i3/DfilHCEG8i3_00.jpg",
+      "alt": "Gestante sorrindo no hospital, antes do parto",
+      "box": [
+       0,
+       0,
+       1,
+       0.71
+      ]
+     },
+     {
+      "arq": "drive/Instagram_files/627333880_18375347323095504_6864039326715200657_n.jpg",
+      "alt": "Casal se beijando no estúdio, ele com as mãos na barriga"
+     },
+     {
+      "arq": "posts/DfilHCEG8i3/DfilHCEG8i3_02.jpg",
+      "alt": "Pai beijando a testa da mãe antes do parto, em preto e branco"
+     },
+     {
+      "arq": "posts/DfilHCEG8i3/DfilHCEG8i3_03.jpg",
+      "alt": "Mãe rindo na maca, com o médico ao lado",
+      "box": [
+       0,
+       0,
+       0.495,
+       1
+      ]
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Gestante",
+      "preco": "R$ 690",
+      "itens": [
+       "1 hora, em casa ou no estúdio",
+       "15 fotos editadas",
+       "1 troca de roupa",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Gestante e família",
+      "preco": "R$ 990",
+      "itens": [
+       "1h30, em casa ou no estúdio",
+       "25 fotos editadas",
+       "Parceiro, filhos e o pet",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Parto",
+      "preco": "R$ 3.290",
+      "itens": [
+       "Plantão a partir da 37ª semana",
+       "Cobertura no hospital",
+       "80 fotos editadas",
+       "Galeria online"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "newborn",
+    "nome": "Newborn",
+    "chamada": "Ensaio newborn",
+    "pedido": "o ensaio newborn",
+    "frase": "Os primeiros dias do bebê.",
+    "texto": "No estúdio, com mantas, cestos e toucas, e com os pais no colo. As fotos passam pela edição dela antes da entrega.",
+    "quando": "Costuma ser feito nos primeiros 15 dias de vida, quando o bebê ainda dorme a maior parte do tempo.",
+    "onde": "No estúdio, em São Paulo. Datas pelo WhatsApp.",
+    "depo": {
+     "nome": "Mariana Curione",
+     "texto": "…Foi a responsável pelos registros mais lindos da minha vida (gravidez, nascimento e newborn)…"
+    },
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "fotos": [
+     {
+      "arq": "drive/Instagram_files/640067241_18568669543038851_1458976667143823203_n.jpg",
+      "alt": "Pais de testa colada com o recém-nascido no colo"
+     },
+     {
+      "arq": "google/fotos/g01.jpg",
+      "alt": "Recém-nascido enrolado em azul, com as mãos no rosto"
+     },
+     {
+      "arq": "posts/DgXoWfmm3fM/DgXoWfmm3fM_02.jpg",
+      "alt": "Recém-nascido dormindo na manta cinza"
+     },
+     {
+      "arq": "drive/Instagram_files/651477255_18459847618102954_2763600820441386208_n.jpg",
+      "alt": "Recém-nascido enrolado em verde, dentro do cesto"
+     },
+     {
+      "arq": "drive/Instagram_files/625309489_18420504817138235_354753510661824231_n.jpg",
+      "alt": "Pais beijando o recém-nascido, no fundo escuro"
+     },
+     {
+      "arq": "drive/Instagram_files/639847145_18560381788020349_4506962974983988710_n.jpg",
+      "alt": "Mãe beijando o recém-nascido, em preto e branco"
+     },
+     {
+      "arq": "drive/Instagram_files/640448222_18566654347015399_6996932298874271039_n.jpg",
+      "alt": "Recém-nascida de tiara, de olhos abertos"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Essencial",
+      "preco": "R$ 890",
+      "itens": [
+       "2 horas no estúdio",
+       "15 fotos editadas",
+       "1 cenário",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Completo",
+      "preco": "R$ 1.290",
+      "itens": [
+       "3 horas no estúdio",
+       "25 fotos editadas",
+       "2 cenários",
+       "Fotos com os pais e irmãos"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Premium",
+      "preco": "R$ 1.790",
+      "itens": [
+       "Até 4 horas no estúdio",
+       "35 fotos editadas",
+       "Todos os cenários",
+       "Álbum impresso"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "infantil",
+    "nome": "Infantil",
+    "chamada": "Bebês e 1 ano",
+    "pedido": "o ensaio infantil",
+    "frase": "Os ensaios do bebê, até o primeiro bolo.",
+    "texto": "No estúdio, com os bichinhos de crochê, as fantasias e o cenário da época. No ensaio de 1 ano, o bebê ganha o primeiro bolo e põe as mãos na massa. Ela também cobre a festa, com foto e vídeo.",
+    "onde": "No estúdio, em São Paulo. A festa, onde ela acontecer. Datas pelo WhatsApp.",
+    "depo": {
+     "nome": "Rafaella Araujo Lima",
+     "texto": "…cobrindo a parte de foto e vídeo do aniversário da minha filha de 1 ano. Foi super pontual com o horário combinado…"
+    },
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "fotos": [
+     {
+      "arq": "drive/Instagram_files/626743025_18383090620082040_1893924055318805786_n.jpg",
+      "alt": "Bebê de laço vermelho sorrindo, com o ursinho de crochê"
+     },
+     {
+      "arq": "drive/Instagram_files/622261064_18354927199206210_8478560311045717472_n.jpg",
+      "alt": "Bebê de vestido branco sentada entre os bichinhos de crochê"
+     },
+     {
+      "arq": "drive/Instagram_files/618937795_18360051907201492_1654135129321979850_n.jpg",
+      "alt": "Bebê de tiara rindo, deitada"
+     },
+     {
+      "arq": "drive/Instagram_files/626832811_18387731065151910_7402001583999025264_n.jpg",
+      "alt": "Bebê com a máscara de super-herói, na manta azul"
+     },
+     {
+      "arq": "posts/DfIsO_2G2Yc/DfIsO_2G2Yc_00.jpg",
+      "alt": "Bebê de 1 ano rindo, com bolo no rosto"
+     },
+     {
+      "arq": "drive/Instagram_files/623523948_18392641840195135_5589630953206950144_n.jpg",
+      "alt": "Bebê rindo ao lado da meia de Natal"
+     },
+     {
+      "arq": "drive/Instagram_files/640130955_18561912610058025_5942988465281581100_n.jpg",
+      "alt": "Duas bebês sentadas no cenário de Natal"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Ensaio",
+      "preco": "R$ 450",
+      "itens": [
+       "1 hora no estúdio",
+       "1 cenário",
+       "15 fotos editadas",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "1 ano",
+      "preco": "R$ 690",
+      "itens": [
+       "1h30 no estúdio",
+       "Cenário e bolo",
+       "25 fotos editadas",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Festa de aniversário",
+      "preco": "R$ 1.090",
+      "itens": [
+       "3 horas de cobertura",
+       "Decoração e parabéns",
+       "Fotos com a família",
+       "Galeria online"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
