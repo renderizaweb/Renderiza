@@ -1,0 +1,452 @@
+{
+ "pasta": "thammy-martins-fotografia",
+ "marca": "Thammy Martins Fotografia",
+ "marca_completa": "Thammy Martins Fotografia",
+ "dona": "Thammy",
+ "titulo_nome": "Thammy Martins",
+ "titulo_script": "fotografia",
+ "quem_a": "a Thammy",
+ "quem_da": "da Thammy",
+ "google": {
+  "coords": "-23.5031363,-46.8744137",
+  "fid": "0x94cf0165aec8e6ad:0x9898ac6b5eaf3daa",
+  "gid": "/g/11tg6zqtff"
+ },
+ "google_nome": "Thammy Martins Fotografia",
+ "endereco_maps": "R. Carlos de Campos, 205 - Vila Boa Vista, Barueri - SP, 06411-210",
+ "google_nota": "5,0",
+ "google_total": "48",
+ "verificado": "2026-12-02",
+ "whatsapp": "5511987291521",
+ "fone_link": "+5511987291521",
+ "instagram": "thammymartinsfotografia",
+ "seguidores": "3.661",
+ "mensagem": "Olá! Vi o portfólio da Thammy e queria saber mais sobre os ensaios.",
+ "cores": {
+  "fundo": "#fbf8f8",
+  "papel": "#ffffff",
+  "areia": "#f6edef",
+  "linha": "#ecdfe3",
+  "tinta": "#2b2326",
+  "tinta2": "#6a5c61",
+  "rosa": "#f2d9e1",
+  "acento": "#a64f6d",
+  "acento_escuro": "#8a3f59",
+  "cafe": "#241d20"
+ },
+ "estilo": {
+  "fontes": {
+   "serif": [
+    "Playfair Display",
+    "ital,wght@0,400;0,500;1,400"
+   ],
+   "sans": [
+    "Montserrat",
+    "wght@300;400;600;700"
+   ],
+   "script": [
+    "Allura",
+    ""
+   ]
+  }
+ },
+ "renderiza": {
+  "ola": "Thammy",
+  "whatsapp": "5511988697165",
+  "preco_pix": "R$ 399",
+  "parcelado": "parcelado no crédito",
+  "nota_preco": "pagamento único, sem mensalidade",
+  "valido_ate": "2026-12-09",
+  "msg_garantir": "Olá! Sou a Thammy, da Thammy Martins Fotografia. Vi o portfólio que a Renderiza montou para mim e quero garantir o meu (R$ 399 no Pix ou parcelado no crédito).",
+  "msg_negociar": "Olá! Sou a Thammy, da Thammy Martins Fotografia. Vi o portfólio que a Renderiza montou para mim e queria conversar sobre o valor.",
+  "msg_duvida": "Olá! Sou a Thammy, da Thammy Martins Fotografia. Vi o portfólio que a Renderiza montou para mim e queria tirar uma dúvida.",
+  "codigo": "ffe4"
+ },
+ "portfolio": {
+  "_sobre": "Portfólio online, versão 4 (ferramentas/demo/gerar-portfolio.py), feito com a skill demo-portfolio-fotografa. Originais: drive/ = a grade salva (posts de 2023 a 2026, 1440 px; os quadrados de 1080 px têm borda branca, tirada com box); posts/ = a pré festa (DfYBfJkFpF_), a mini sessão de Natal (Df44MCcFryD) e o mês a mês da Lorena (DgSRwNzFgQp), de novembro de 2026, pelo embed público; google/ = Perfil da Empresa (a fachada, o Natal e três bebês). Fotos com a plaquinha do nome do bebê ficaram de fora ou foram recortadas (box). Pacotes e valores são EXEMPLOS, na régua de mercado de docs/nichos/fotografos.md (a demo mostra o selo).",
+  "versao": 4,
+  "local": "Barueri",
+  "olho": "Estúdio de fotografia · Barueri, SP",
+  "titulo": "Gestante, mês a mês e smash em Barueri.",
+  "linha": "Ensaios no estúdio da Vila Boa Vista, com um cenário temático montado para cada ensaio do bebê.",
+  "tira": [
+   "mes-a-mes:0",
+   "gestante:0",
+   "infantil:1",
+   "mes-a-mes:2",
+   "gestante:1",
+   "infantil:0",
+   "mes-a-mes:5",
+   "gestante:2"
+  ],
+  "avaliacoes": [
+   {
+    "nome": "angélica Couto",
+    "tag": "Mês a mês",
+    "texto": "Fizemos todo o acompanhamento mensal do nosso bebê com a Thammy… sem contar a pontualidade, ela sempre entrega as fotos antes do prazo previsto…"
+   },
+   {
+    "nome": "Stacy Batista da Silva",
+    "tag": "Mês a mês",
+    "texto": "Amei cada acompanhamento mensal do Derik! Um trabalho lindo, feito com muito carinho e cuidado…"
+   },
+   {
+    "nome": "Laisa Neves",
+    "tag": "Bebês e crianças",
+    "texto": "…muito carismática e muito atenciosa e faz a gente se sentir confortável!!"
+   }
+  ],
+  "sobre": {
+   "olho": "Quem fotografa",
+   "titulo": "Thammy Martins.",
+   "p": [
+    "O estúdio da Thammy fica na Vila Boa Vista, em Barueri. Ela fotografa gestantes, o acompanhamento mensal do bebê e o smash the cake, como diz a bio do Instagram dela.",
+    "Cada ensaio tem um cenário montado no estúdio, de desenho animado a fazendinha, e o Natal tem cenário próprio. Nas avaliações, as mães contam o acompanhamento do bebê mês a mês, algumas desde a gravidez."
+   ],
+   "citacao": "Registrando o amor que cresce.",
+   "citacao_quem": "Thammy Martins, na bio do Instagram",
+   "fotos": [
+    {
+     "arq": "google/fotos/g00.jpg",
+     "alt": "A placa do estúdio Thammy Martins Fotografia, na fachada",
+     "box": [
+      0,
+      0.38,
+      1,
+      0.7
+     ]
+    }
+   ],
+   "numeros": [
+    [
+     "5,0",
+     "em 48 avaliações no Google"
+    ],
+    [
+     "3.661",
+     "seguidores no Instagram"
+    ]
+   ]
+  },
+  "contato": {
+   "titulo": "Agende o seu ensaio.",
+   "p": "O estúdio fica na Vila Boa Vista, em Barueri. Atende de segunda a sexta, das 9h às 18h, e no sábado, das 9h às 16h.",
+   "endereco": [
+    "R. Carlos de Campos, 205",
+    "Vila Boa Vista · Barueri, SP"
+   ],
+   "telefone": "(11) 98729-1521"
+  },
+  "ensaios": [
+   {
+    "id": "mes-a-mes",
+    "nome": "Mês a mês",
+    "chamada": "Acompanhamento mensal",
+    "pedido": "o acompanhamento mês a mês",
+    "frase": "Um ensaio por mês, até o primeiro aniversário.",
+    "texto": "A cada mês, um cenário novo montado no estúdio, com a fantasia e os bichinhos do tema. O acompanhamento vai do primeiro mês ao smash de 1 ano.",
+    "quando": "Começa no primeiro mês de vida e segue até o aniversário de 1 ano, um ensaio por mês.",
+    "depo": {
+     "nome": "Stephanie Bianca",
+     "texto": "…fiz acompanhamento mensal da minha filha com ela, se tiver outro com certeza farei com ela também! Preço justo para o que a mesma entrega…"
+    },
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "fotos": [
+     {
+      "arq": "drive/Instagram_files/570594540_18060888884573165_1119222486649725366_n.webp",
+      "alt": "Bebê de pé com a roupa de esqueleto, no cenário mexicano, de braços para cima"
+     },
+     {
+      "arq": "google/fotos/g04.jpg",
+      "alt": "Bebê de capuz de monstrinho azul na poltrona"
+     },
+     {
+      "arq": "drive/Instagram_files/622629602_18069544070573165_3365414968825221365_n.webp",
+      "alt": "Bebê de óculos e pirulito, no cenário da vila"
+     },
+     {
+      "arq": "drive/Instagram_files/567289386_18060008834573165_1852477898324534388_n.webp",
+      "alt": "Bebê de vestido de bolinhas no cenário da ratinha",
+      "box": [
+       0,
+       0,
+       0.92,
+       1
+      ]
+     },
+     {
+      "arq": "drive/Instagram_files/565831628_18061163849573165_5546421805500136368_n.webp",
+      "alt": "Bebê sorrindo dentro da fantasia de leão, visto de cima"
+     },
+     {
+      "arq": "posts/DgSRwNzFgQp/DgSRwNzFgQp_01.jpg",
+      "alt": "Bebê de 9 meses mostrando a língua, no cenário mexicano"
+     },
+     {
+      "arq": "google/fotos/g05.jpg",
+      "alt": "Bebê de roupa preta e branca, no pufe"
+     },
+     {
+      "arq": "drive/Instagram_files/566452265_18059712281573165_5106536445045632089_n.webp",
+      "alt": "Recém-nascido dormindo na caminha, no cenário do bebê chefinho",
+      "box": [
+       0,
+       0,
+       0.78,
+       1
+      ]
+     },
+     {
+      "arq": "drive/Instagram_files/541911491_18054243974573165_8359540505386488607_n.webp",
+      "alt": "Bebê com as mãos no rosto, no cenário da fazendinha",
+      "box": [
+       0,
+       0,
+       0.9,
+       1
+      ]
+     },
+     {
+      "arq": "drive/Instagram_files/480416655_18033033284573165_3200016100351405561_n.webp",
+      "alt": "Bebê de vestido vermelho apontando para cima, no cenário do jardim"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Ensaio do mês",
+      "preco": "R$ 390",
+      "itens": [
+       "1 ensaio no estúdio",
+       "Cenário temático",
+       "10 fotos editadas",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Trimestral",
+      "preco": "R$ 2.990",
+      "itens": [
+       "Newborn, 3, 6 e 9 meses",
+       "Smash de 1 ano",
+       "15 fotos editadas por ensaio",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Mês a mês",
+      "preco": "R$ 4.490",
+      "itens": [
+       "12 ensaios, um por mês",
+       "Um cenário novo a cada mês",
+       "10 fotos editadas por ensaio",
+       "Smash no 12º mês"
+      ],
+      "destaque": true
+     }
+    ]
+   },
+   {
+    "id": "gestante",
+    "nome": "Gestante",
+    "chamada": "Ensaio gestante",
+    "pedido": "o ensaio gestante",
+    "frase": "Sozinha, a dois ou com os filhos.",
+    "texto": "No estúdio, no fundo claro ou no escuro, em cor ou em preto e branco. Há clientes que voltam depois para o acompanhamento do bebê.",
+    "quando": "Costuma ser feito entre a 28ª e a 34ª semana, quando a barriga já aparece bem.",
+    "depo": {
+     "nome": "Daniele Meneses",
+     "texto": "…fiz o ensaio gestante com ela e agora minha bebê está fazendo o acompanhamento mensal, as fotos são simplesmente lindas."
+    },
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "fotos": [
+     {
+      "arq": "drive/Instagram_files/607684264_18066655010573165_6248666505814606692_n.webp",
+      "alt": "Gestante de camisa jeans, de perfil, no fundo claro"
+     },
+     {
+      "arq": "drive/Instagram_files/656255822_18071264603245059_3185065097470491829_n.webp",
+      "alt": "Casal no banquinho, ela de vestido bege",
+      "box": [
+       0.168,
+       0,
+       0.832,
+       1
+      ]
+     },
+     {
+      "arq": "drive/Instagram_files/648738315_17966543052023436_5250657202743433691_n.webp",
+      "alt": "Gestante com a filha e o marido, no fundo de flores"
+     },
+     {
+      "arq": "drive/Instagram_files/654009780_18003291116722514_7538867599975267366_n.webp",
+      "alt": "Gestante correndo, de blusa branca e short jeans",
+      "box": [
+       0.168,
+       0,
+       0.832,
+       1
+      ]
+     },
+     {
+      "arq": "drive/Instagram_files/657374460_18309363157273238_2023918144115405109_n.webp",
+      "alt": "Casal rindo, ele apontando para a barriga, em preto e branco"
+     },
+     {
+      "arq": "drive/Instagram_files/607947937_18066655274573165_4291549279102841629_n.webp",
+      "alt": "Gestante com o marido e o filho nas costas dele"
+     },
+     {
+      "arq": "drive/Instagram_files/669685978_18431971156139585_7074067132845151715_n.webp",
+      "alt": "Casal abraçado, ela de camisa, em preto e branco",
+      "box": [
+       0.168,
+       0,
+       0.832,
+       1
+      ]
+     },
+     {
+      "arq": "drive/Instagram_files/654576805_18095047052048974_4113042864388579787_n.webp",
+      "alt": "Gestante de blusa branca com as mãos na barriga"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Gestante",
+      "preco": "R$ 690",
+      "itens": [
+       "1 hora no estúdio",
+       "15 fotos editadas",
+       "1 troca de roupa",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Gestante e família",
+      "preco": "R$ 990",
+      "itens": [
+       "1h30 no estúdio",
+       "25 fotos editadas",
+       "Parceiro e filhos",
+       "2 trocas de roupa"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Completo",
+      "preco": "R$ 1.490",
+      "itens": [
+       "2 horas no estúdio",
+       "40 fotos editadas",
+       "Fundo claro e escuro",
+       "3 trocas de roupa"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "infantil",
+    "nome": "Infantil",
+    "chamada": "Smash, pré festa e Natal",
+    "pedido": "o ensaio infantil",
+    "frase": "Os ensaios temáticos das crianças.",
+    "texto": "O smash the cake, com o bolo e o cenário do tema; a pré festa, o ensaio com o tema do aniversário antes da festa; e a mini sessão de Natal, que em 2026 tem o cenário do Grinch.",
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "fotos": [
+     {
+      "arq": "posts/DfYBfJkFpF_/DfYBfJkFpF__02.jpg",
+      "alt": "Menina de chapéu e roupa de vaqueira rosa, de pé"
+     },
+     {
+      "arq": "drive/Instagram_files/649537061_18073615709573165_6920605129915583237_n.webp",
+      "alt": "Bebê de gravata-borboleta no smash, com o bolo"
+     },
+     {
+      "arq": "posts/Df44MCcFryD/Df44MCcFryD_04.jpg",
+      "alt": "Menina deitada na manta verde, no cenário de Natal do Grinch"
+     },
+     {
+      "arq": "drive/Instagram_files/609677366_18067219709573165_2177001638067372608_n.webp",
+      "alt": "Bebê no banquinho, no cenário de balões e brinquedos"
+     },
+     {
+      "arq": "posts/DfYBfJkFpF_/DfYBfJkFpF__00.jpg",
+      "alt": "Menina vaqueira montada no cavalinho de pelúcia"
+     },
+     {
+      "arq": "google/fotos/g01.jpg",
+      "alt": "Menina de duende no cenário de Natal, com o urso"
+     },
+     {
+      "arq": "posts/Df44MCcFryD/Df44MCcFryD_02.jpg",
+      "alt": "Menina de pijama de Natal, de pé no cenário do Grinch"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Mini sessão de Natal",
+      "preco": "R$ 450",
+      "itens": [
+       "30 minutos no estúdio",
+       "Cenário de Natal",
+       "10 fotos editadas",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Smash the cake",
+      "preco": "R$ 690",
+      "itens": [
+       "1 hora no estúdio",
+       "Cenário temático e bolo",
+       "25 fotos editadas",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Pré festa",
+      "preco": "R$ 990",
+      "itens": [
+       "1h30 no estúdio",
+       "Cenário com o tema da festa",
+       "2 trocas de roupa",
+       "30 fotos editadas"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -27,7 +27,7 @@
   pré-parto no hospital (post de 10/11/2026) e o pacote "Parto" fica dentro da gestação.
 - **Sem página de Natal**: as duas fotos de Natal entraram no infantil.
 
-## Fotos (20 escolhidas de 68, mais 1 pequena)
+## Fotos (21 escolhidas: 20 nos ensaios e 1 no "quem fotografa")
 - **Fontes**: (1) `posts/`: o pré-parto (DfilHCEG8i3, 10/11/2026), o newborn (DgXoWfmm3fM, 30/11/2026, 3072 px) e o
   ensaio de 1 ano (DfIsO_2G2Yc, 30/10/2026), pelo embed público; (2) `drive/`: a grade salva, com **posts de 2017 e
   2018** (1080 px, com a marca pequena "Dani Izidoro | fotografia"); (3) `google/`: o recém-nascido enrolado em azul.
