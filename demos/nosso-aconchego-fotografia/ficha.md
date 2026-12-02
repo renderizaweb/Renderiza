@@ -26,7 +26,7 @@
   Natal não abre a conversa; três fotos do cenário entraram na família.
 - **Sem página de gestante**: só duas fotos limpas (uma do Google, no alto do morro). A avaliação de gestante vai na vitrine.
 
-## Fotos (37 escolhidas de 57)
+## Fotos (31 escolhidas de 57)
 - **Fontes**: (1) `posts/`: o newborn (Dfi1VsFDTCz), o Natal (DfysnRMlklQ) e o bebê com os patinhos (DgI0EE_FjEE), de
   novembro de 2026 (1440 × 1920); (2) `drive/`: a grade salva, com posts de ago a nov/2023 (1440 px, alt "Photo by Nosso
   Aconchego Fotografia" ou a descrição dela); (3) `google/`: a recém-nascida no balde e o casamento (828 px, por último).
