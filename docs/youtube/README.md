@@ -91,18 +91,25 @@ chegando, e o dossiê final pode mudar este parecer.
 Pendentes: as 8 perguntas no fim do dossiê (seção "Conclusão"), cada uma com a recomendação. Registrar aqui as
 respostas, com data.
 
-## Prévia do canal infantil (01/12/2026)
+## Prévia do canal infantil (02/12/2026)
 
 Depois do dossiê, o Kaue pediu para ver o caminho infantil (musiquinhas com animais, sem criança real) com o
-Claude produzindo e ele aprovando e subindo. Primeira prévia em `previa/`: a abertura da **Turma do Pasto**
-(Mimosa, a vaquinha; Tonico, o porquinho; Lili, a patinha; Floco, a ovelhinha), com música original cantada.
-Tudo gerado por código, sem vídeo de IA: desenhos em SVG animados no Chromium (`abertura.html`, `gravar.mjs`),
-melodia e base sintetizadas e voz cantada pela MBROLA br4 (`musica.py`, `musica.json`; precisa de
-`apt install espeak-ng mbrola mbrola-br4` e `pip install scipy`). Gerar: `node docs/youtube/previa/gravar.mjs <pasta>`.
-Versão 2 (02/12/2026): a voz passou a ser neural (Kokoro, voz pf_dora, licença Apache 2.0), com o "Oi, crianças!"
-falado e a música cantada nas notas (`voz_neural.py`, em Python 3.12 com torch CPU, kokoro, pyworld e librosa;
-a voz sai em `<pasta>/voz.wav` e o `gravar.mjs` usa sozinho). Para canto de verdade, o próximo degrau é uma
-ferramenta de música com voz e uso comercial liberado.
-Versão 3 (02/12/2026, pedido do Kaue: a voz cantada soava como gravação antiga, e ele não quer voz de mulher
-adulta): sem o "Oi, crianças!", música mais lenta (112 bpm) e a voz cantada passada pelo Praat (PSOLA, com
-formantes x1,22, deslize entre as notas e vibrato): voz de personagem, mais limpa e arrastada.
+Claude produzindo e ele aprovando e subindo. A prévia é a abertura da **Turma do Pasto** (Mimosa, a vaquinha;
+Tonico, o porquinho; Lili, a patinha; Floco, a ovelhinha), em `previa/`:
+
+- **Música e voz:** geradas juntas pelo **ACE-Step 1.5** (código aberto, licença MIT, treinado com músicas
+  licenciadas, canta em português), com letra nossa. Roda aqui na CPU em uns 3 minutos por música
+  (`gerar_musica.py`; o Kaue autorizou rodar o código do ACE-Step em 02/12/2026). Conferida pelo Whisper: a
+  letra sai entendível.
+- **Animação:** desenhos em SVG animados por código no Chromium (`abertura.html`, `gravar.mjs`). Os tempos de
+  cada frase e palavra vêm do Whisper e do alinhamento do próprio ACE-Step (`montar_tempos.py` →
+  `abertura-tempos.json`): a turma dorme, o sol nasce, todos acordam e dançam, cada bicho ganha destaque na sua
+  frase e a letra acende palavra por palavra.
+- **Arquivos:** `abertura.mp4` (o vídeo), `musica.m4a` (a música), `turma-do-pasto.png` (a turma).
+- **Como refazer:** clonar `github.com/ace-step/ACE-Step-1.5`, baixar os pesos `ACE-Step/Ace-Step1.5` do
+  Hugging Face na pasta `checkpoints/`, Python 3.12 com torch CPU; depois
+  `ACESTEP_DIR=<código> python gerar_musica.py <saída> <semente>`, `python montar_tempos.py <musica.wav>
+  <musica.tempos.json> <tempos.json>` (com faster-whisper e librosa) e `node gravar.mjs <pasta> <musica.wav>
+  <tempos.json>`. Na CPU o ACE-Step tem que carregar em bfloat16 (o script ajusta isso); em float32 passa de 14 GB.
+- **Histórico:** as versões 1 a 3 (voz sintética da MBROLA e depois a Kokoro "cantando" por ajuste de nota)
+  foram reprovadas pelo Kaue (voz de gravação antiga, voz de mulher adulta); foram tiradas da pasta.

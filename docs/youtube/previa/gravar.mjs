@@ -46,7 +46,8 @@ if (soQuadros) {
   await page.evaluate((x) => window.render(x), fin ? fin.fim + 0.3 : tempos.duracao - 1);
   await page.screenshot({ path: path.join(aqui, 'turma-do-pasto.png') });
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', path.join(pasta, 'q%04d.jpg'), '-i', wav,
-    '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '21', '-preset', 'medium', '-c:a', 'aac', '-b:a', '192k', '-shortest',
+    '-af', `afade=t=out:st=${(tempos.duracao - 1.8).toFixed(2)}:d=1.8`, '-t', String(tempos.duracao),
+    '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '21', '-preset', 'medium', '-c:a', 'aac', '-b:a', '192k',
     '-movflags', '+faststart', path.join(aqui, 'abertura.mp4')]);
   console.log(`ok: ${n} quadros, abertura.mp4 e turma-do-pasto.png`);
 }
