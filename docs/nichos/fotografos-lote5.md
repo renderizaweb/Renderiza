@@ -308,3 +308,45 @@ conta grande). Se a ideia for só nomes novos, as substitutas saem da reserva, q
   novembro), Arte & Terapia (o feed é festa infantil), Dani Lima e Pâmela Rosa (sem post desde outubro), Queila Alves
   (10 mil seguidores), Suzzy Alves (167 avaliações; dos 30 restantes do lote 4), Vanessa Corrêa ("Fotógrafa infantil") e
   Stilo (perfil com logo, infantil). Entrou só a Heloiza Neves.
+
+## Demos (as 17)
+
+Portfólio online v4, feitos em 01 e 02/12/2026 com a skill `demo-portfolio-fotografa`. Das 20, saíram quatro na
+conferência das fotos (01/12): Paloma Alcantara (fotos fracas), CB (fotos fracas), Elis Rezende (já tem site) e Raiza
+Oliveira (poucas imagens recentes que sirvam). Entrou a Arilma, da reserva. Todas foram cadastradas no painel em "Leads
+a trabalhar" e, com a demo no ar, movidas para "Prontas para trabalhar", com a mensagem de primeiro contato (gancho A:
+uma página por ensaio, com o WhatsApp). Oferta: R$ 399 no Pix ou parcelado no crédito, promoção de uma semana (até
+08/12 as publicadas em 01/12; até 09/12 as de 02/12). Pacotes e valores são exemplo, na régua de mercado da seção 12 do
+`fotografos.md` (nunca abaixo). O que entrou, o que ficou de fora e o que conferir está na `ficha.md` de cada pasta.
+
+| nº | Demo | Ensaios | Código | Conferir antes de mandar |
+|---|---|---|---|---|
+| 1 | [`/demo/tamires-araujo-fotografia`](https://www.renderizaweb.com.br/demo/tamires-araujo-fotografia) | família, newborn | `4edg` | quem é o @ricardoaraujofotografo, marcado em muitos posts (se for sócio, o texto vai ao plural) |
+| 2 | [`/demo/renata-darin-fotografia`](https://www.renderizaweb.com.br/demo/renata-darin-fotografia) | gestante, infantil, família, festas | `fxw6` | sem foto dela (o "quem fotografa" é o cenário de Páscoa); o nome da debutante na citação |
+| 3 | [`/demo/nina-queen-fotografia`](https://www.renderizaweb.com.br/demo/nina-queen-fotografia) | newborn, família, infantil | `w8gw` | **não é a Nina Oliveira** (outro lead); sem foto dela; família e infantil quase todas do Natal de 2024 |
+| 4 | [`/demo/estudio-ingoma`](https://www.renderizaweb.com.br/demo/estudio-ingoma) | família, infantil, profissional | `dsf3` | sem foto dela (o bloco mostra o logo); a grade é de 2023 |
+| 5 | [`/demo/as-fotos-de-daniela`](https://www.renderizaweb.com.br/demo/as-fotos-de-daniela) | casal, feminino, Natal | `m3n4` | os femininos são de 2021; gestante e família estão no outro perfil dela |
+| 6 | [`/demo/bel-lima-fotografia`](https://www.renderizaweb.com.br/demo/bel-lima-fotografia) | gestante, infantil, família | `hqvd` | se a foto de perfil é a Bel; a foto da avó de farda (do Google) |
+| 7 | [`/demo/nosso-aconchego-fotografia`](https://www.renderizaweb.com.br/demo/nosso-aconchego-fotografia) | newborn, infantil, família, casal | `edez` | se a moça da foto de perfil é a Gabe; a grade é de 2023 |
+| 10 | [`/demo/dani-izidoro-fotografia`](https://www.renderizaweb.com.br/demo/dani-izidoro-fotografia) | gestação, newborn, infantil | `vd3f` | a grade salva é de 2017 e 2018; sem foto dela; o Google não mostra endereço |
+| 11 | [`/demo/thammy-martins-fotografia`](https://www.renderizaweb.com.br/demo/thammy-martins-fotografia) | mês a mês, gestante, infantil | `ffe4` | sem foto dela (a placa do estúdio); fotos recortadas para tirar a plaquinha do nome |
+| 13 | [`/demo/vitoria-lopes-fotografia`](https://www.renderizaweb.com.br/demo/vitoria-lopes-fotografia) | 1 ano, newborn, mês a mês, aniversário, família | `x2na` | sem gestante; quem atende com ela (uma avaliação fala "elas") |
+| 14 | [`/demo/heloiza-neves-fotografia`](https://www.renderizaweb.com.br/demo/heloiza-neves-fotografia) | gestante, temáticos (Natal e Páscoa) | `92d9` | sem pasta no Drive (fotos públicas); sem foto dela; sem parto e newborn |
+| 15 | [`/demo/ane-ervaz-fotografia`](https://www.renderizaweb.com.br/demo/ane-ervaz-fotografia) | gestante, família, festa infantil | `utjd` | se a foto de perfil é a Ane; parte das fotos é de 2021; sem endereço no Google |
+| 16 | [`/demo/estudio-delicada-adelia-marinho`](https://www.renderizaweb.com.br/demo/estudio-delicada-adelia-marinho) | família, bebês | `5z3v` | sem pasta no Drive (fotos públicas); sem foto dela; Bebês com 6 fotos; uma avaliação no plural |
+| 17 | [`/demo/leia-falcao-fotografia`](https://www.renderizaweb.com.br/demo/leia-falcao-fotografia) | infantil, família, individual | `g65t` | se a foto de perfil é a Léia; a grade é de 2021 |
+| 18 | [`/demo/nicolly-souza-fotografia`](https://www.renderizaweb.com.br/demo/nicolly-souza-fotografia) | aniversário, infantil, festa | `x4q5` | se a moça com a câmera (foto do Google) é ela; fotos de clientes enviadas ao Google |
+| 19 | [`/demo/day-cordeiro-fotografia`](https://www.renderizaweb.com.br/demo/day-cordeiro-fotografia) | família, infantil, casal | `ymxb` | se a foto de perfil é a Day; a grade é de 2021 e 2022 |
+| R4 | [`/demo/arilma-de-sa-fotografia`](https://www.renderizaweb.com.br/demo/arilma-de-sa-fotografia) | família, mês a mês, aniversário | `6e6c` | se a foto de perfil é a Arilma (e uma maior); sem gestante (fotos fora da regra); a grade é de 2023 |
+
+**O que este lote ensinou:**
+- **Preço nunca abaixo do mercado.** Os pacotes de exemplo seguem a régua da seção 12 do `fotografos.md`; ensaio fora
+  da régua (temático, individual, profissional) usa a faixa da família.
+- **Sem pasta no Drive dá para fazer** (Heloiza e Adélia): os carrosséis recentes pelo embed público e a galeria do
+  Perfil no Google (sem login, umas 11 fotos, até 2000 px). Fica no mínimo de fotos por página; a ficha diz de onde veio
+  cada uma e pede autorização quando a foto foi enviada por uma cliente.
+- **A grade salva continua vindo antiga** (2017 a 2023 em 7 das 17): o material recente veio dos posts e do Google.
+- **Quase nenhuma tem foto própria pública**: o "quem fotografa" usa a foto de perfil ou um cenário dela, e a ficha pede
+  a foto na conversa.
+- **Mesmo nome, outra pessoa**: a Nina Queen não é a Nina Oliveira (lote anterior). Conferir o @ antes de dizer que já
+  foi trabalhada.
