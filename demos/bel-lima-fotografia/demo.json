@@ -1,0 +1,448 @@
+{
+ "pasta": "bel-lima-fotografia",
+ "marca": "Bel Lima Fotografia",
+ "marca_completa": "Bel Lima Fotografia",
+ "dona": "Bel",
+ "titulo_nome": "Bel Lima",
+ "titulo_script": "fotografia",
+ "quem_a": "a Bel",
+ "quem_da": "da Bel",
+ "google": {
+  "coords": "-23.3914253,-46.4368854",
+  "fid": "0x94ce895b4eacc491:0xf96ce6fc8ea0f81d",
+  "gid": "/g/11tdp8zqgn"
+ },
+ "google_nome": "Bel Lima Fotografia",
+ "endereco_maps": "R. Rio Negro, 385 - Cidade Soberana, Guarulhos - SP, 07161-370",
+ "google_nota": "5,0",
+ "google_total": "19",
+ "verificado": "2026-12-02",
+ "whatsapp": "5511999037354",
+ "fone_link": "+5511999037354",
+ "instagram": "bellimafotografia",
+ "seguidores": "1.303",
+ "mensagem": "Olá! Vi o portfólio da Bel e queria saber mais sobre os ensaios.",
+ "cores": {
+  "fundo": "#fbf8f4",
+  "papel": "#ffffff",
+  "areia": "#f4eee6",
+  "linha": "#e7ddd1",
+  "tinta": "#2a241f",
+  "tinta2": "#6a6058",
+  "rosa": "#ead8c6",
+  "acento": "#8a5a3c",
+  "acento_escuro": "#714831",
+  "cafe": "#241e1a"
+ },
+ "estilo": {
+  "fontes": {
+   "serif": [
+    "Lora",
+    "ital,wght@0,400;0,500;1,400"
+   ],
+   "sans": [
+    "Nunito Sans",
+    "wght@300;400;600;700"
+   ],
+   "script": [
+    "Great Vibes",
+    ""
+   ]
+  }
+ },
+ "renderiza": {
+  "ola": "Bel",
+  "whatsapp": "5511988697165",
+  "preco_pix": "R$ 399",
+  "parcelado": "parcelado no crédito",
+  "nota_preco": "pagamento único, sem mensalidade",
+  "valido_ate": "2026-12-09",
+  "msg_garantir": "Olá! Sou a Bel, da Bel Lima Fotografia. Vi o portfólio que a Renderiza montou para mim e quero garantir o meu (R$ 399 no Pix ou parcelado no crédito).",
+  "msg_negociar": "Olá! Sou a Bel, da Bel Lima Fotografia. Vi o portfólio que a Renderiza montou para mim e queria conversar sobre o valor.",
+  "msg_duvida": "Olá! Sou a Bel, da Bel Lima Fotografia. Vi o portfólio que a Renderiza montou para mim e queria tirar uma dúvida.",
+  "codigo": "hqvd"
+ },
+ "portfolio": {
+  "_sobre": "Portfólio online, versão 4 (ferramentas/demo/gerar-portfolio.py), feito com a skill demo-portfolio-fotografa. Originais: posts/ = os carrosséis de gestante de novembro de 2026 (1440 x 1920, pelo embed público); drive/ = a grade salva (posts de jul a dez/2024, 1356 a 1440 px, com a marca dela); google/ = Perfil da Empresa (a avó de farda com a neta). Pacotes e valores são EXEMPLOS (a demo mostra o selo).",
+  "versao": 4,
+  "local": "Guarulhos",
+  "olho": "Estúdio de fotografia · Guarulhos, SP",
+  "titulo": "Fotografia de gestantes, bebês e famílias em Guarulhos.",
+  "linha": "Ensaios no estúdio da Cidade Soberana, com luz clara e cenários por época. Do ensaio de gestante ao primeiro aniversário do bebê.",
+  "tira": [
+   "gestante:0",
+   "infantil:0",
+   "familia:0",
+   "gestante:1",
+   "infantil:5",
+   "familia:1",
+   "gestante:4",
+   "infantil:2"
+  ],
+  "avaliacoes": [
+   {
+    "nome": "Pollyanna Santos",
+    "tag": "Acompanhamento",
+    "texto": "…fez acompanhamento de fotos da minha filha, começamos pelo newborn, depois ensaio de natal, verão, dia das mães e smash the cake."
+   },
+   {
+    "nome": "Cleide Moreira",
+    "tag": "Avó e neta",
+    "texto": "…fiz um ensaio Avó&Neta, onde estávamos fardadas e cada foto que eu olho me emociono por ver o amor estampado em uma imagem…"
+   },
+   {
+    "nome": "Esmeniams Salviano",
+    "tag": "Gestante",
+    "texto": "…da muita atenção e deixa suas clientes bem confortável. As fotos ficaram lindas e quando minha filha nascer vou voltar para fazer o ensaio dela."
+   }
+  ],
+  "sobre": {
+   "olho": "Quem fotografa",
+   "titulo": "Bel Lima.",
+   "p": [
+    "A Bel tem um estúdio na Cidade Soberana, em Guarulhos. Ela descreve o trabalho como fotografia afetiva e atemporal, especializada em gestantes, bebês e famílias.",
+    "Os destaques do Instagram mostram os cenários de cada época: o Natal (de 2023 a 2026), o Dia das Mães, o smash the cake e as gestantes da “Doce espera”."
+   ],
+   "citacao": "Um dia, seu filho vai querer saber como era esperado.",
+   "citacao_quem": "Bel Lima, no Instagram (27/11/2026)",
+   "fotos": [
+    {
+     "arq": "drive/Instagram_files/848805048_18034261010893264_826268144449509519_n.jpg",
+     "alt": "A Bel no cenário de Natal do estúdio"
+    }
+   ],
+   "numeros": [
+    [
+     "5,0",
+     "em 19 avaliações no Google"
+    ],
+    [
+     "1.303",
+     "seguidores no Instagram"
+    ]
+   ]
+  },
+  "contato": {
+   "titulo": "Agende o seu ensaio.",
+   "p": "Datas e valores pelo WhatsApp. O estúdio fica na Cidade Soberana, em Guarulhos.",
+   "endereco": [
+    "R. Rio Negro, 385",
+    "Cidade Soberana · Guarulhos, SP"
+   ],
+   "telefone": "(11) 99903-7354"
+  },
+  "ensaios": [
+   {
+    "id": "gestante",
+    "nome": "Gestante",
+    "chamada": "Ensaio gestante",
+    "pedido": "o ensaio gestante",
+    "frase": "Sozinha, com o parceiro ou com os filhos.",
+    "texto": "No estúdio, com luz de janela e fundo claro, ou no cenário da época. O parceiro e os filhos também entram nas fotos.",
+    "quando": "Costuma ser feito entre a 28ª e a 34ª semana, quando a barriga já aparece bem.",
+    "depo": {
+     "nome": "Esmeniams Salviano",
+     "texto": "Uma ótima profissional, da muita atenção e deixa suas clientes bem confortável. As fotos ficaram lindas e quando minha filha nascer vou voltar para fazer o ensaio dela."
+    },
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "fotos": [
+     {
+      "arq": "drive/Instagram_files/652991824_18131470393554985_7367456652859154392_n.jpg",
+      "alt": "Gestante de vestido laranja com um ramo de folhas, em pé"
+     },
+     {
+      "arq": "posts/DgQD-sNFgJS/DgQD-sNFgJS_02.jpg",
+      "alt": "Filho dando um beijo no rosto da mãe grávida"
+     },
+     {
+      "arq": "drive/Instagram_files/654029714_18053649485487662_7227329820395537759_n.jpg",
+      "alt": "Casal de testa colada, ele com a mão na barriga"
+     },
+     {
+      "arq": "posts/DgT2G-xFXhJ/DgT2G-xFXhJ_00.jpg",
+      "alt": "Gestante de verde e o parceiro, com a roupinha do bebê"
+     },
+     {
+      "arq": "drive/Instagram_files/659021363_18049333967757900_627478297736817505_n.jpg",
+      "alt": "Gestante sorrindo no colo do parceiro de chapéu"
+     },
+     {
+      "arq": "posts/DgT0iwbFr1n/DgT0iwbFr1n_02.jpg",
+      "alt": "Pai beijando a barriga"
+     },
+     {
+      "arq": "posts/DgRTNy1FkTp/DgRTNy1FkTp_00.jpg",
+      "alt": "Gestante de vestido vermelho, sentada, olhando para a barriga"
+     },
+     {
+      "arq": "drive/Instagram_files/662364953_18369092413160469_8280578667806289584_n.jpg",
+      "alt": "Gestante e o parceiro tocando violão no sofá"
+     },
+     {
+      "arq": "posts/DgQD-sNFgJS/DgQD-sNFgJS_05.jpg",
+      "alt": "Pai, filho e a mãe grávida, em preto e branco"
+     },
+     {
+      "arq": "drive/Instagram_files/651369348_17940127995163863_3141253194134235276_n.jpg",
+      "alt": "Gestante de blusa preta e jeans, em pé, no fundo claro"
+     },
+     {
+      "arq": "posts/DgT0iwbFr1n/DgT0iwbFr1n_04.jpg",
+      "alt": "Casal se beijando, com os sapatinhos do bebê nas mãos"
+     },
+     {
+      "arq": "posts/DgRTNy1FkTp/DgRTNy1FkTp_03.jpg",
+      "alt": "Pais e filho junto da árvore de Natal"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Essencial",
+      "preco": "R$ 450",
+      "itens": [
+       "1 hora no estúdio",
+       "15 fotos editadas",
+       "1 figurino",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Completo",
+      "preco": "R$ 650",
+      "itens": [
+       "1h30 no estúdio",
+       "25 fotos editadas",
+       "2 figurinos",
+       "Fotos com a família"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Premium",
+      "preco": "R$ 890",
+      "itens": [
+       "2 horas no estúdio",
+       "40 fotos editadas",
+       "Cenário da época",
+       "Álbum impresso"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "infantil",
+    "nome": "Infantil",
+    "chamada": "Bebês e crianças",
+    "pedido": "o ensaio infantil",
+    "frase": "Do newborn ao primeiro aniversário, e depois dele.",
+    "texto": "Um ensaio a cada fase do bebê, cada um com seu cenário: flores, frutas, tule, ursos. As crianças maiores e os irmãos também.",
+    "depo": {
+     "nome": "Pollyanna Santos",
+     "texto": "Excelente profissional, fez acompanhamento de fotos da minha filha, começamos pelo newborn, depois ensaio de natal, verão, dia das mães e smash the cake."
+    },
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "fotos": [
+     {
+      "arq": "drive/Instagram_files/657323561_18075169181435114_2365055987621895753_n.jpg",
+      "alt": "Bebê de vestido de tule sorrindo, com uma borboleta na mão"
+     },
+     {
+      "arq": "drive/Instagram_files/655573242_18063734576661415_4783618904732524053_n.jpg",
+      "alt": "Bebê de gravatinha sorrindo, de perto"
+     },
+     {
+      "arq": "drive/Instagram_files/654581801_18103827514721332_4446904793002820978_n.jpg",
+      "alt": "Bebê sentada atrás da caixinha de morangos"
+     },
+     {
+      "arq": "drive/Instagram_files/652685336_17982578042969745_7713988085485554808_n.jpg",
+      "alt": "Bebê de vestido de margaridas, com a mão no rosto"
+     },
+     {
+      "arq": "drive/Instagram_files/655764441_18104941708720731_9157312154477615319_n.jpg",
+      "alt": "Bebê de bruços na manta de crochê rosa"
+     },
+     {
+      "arq": "drive/Instagram_files/659856004_18576267907002591_804408646545836730_n.jpg",
+      "alt": "Menina pequena pegando uma maçã no caixote"
+     },
+     {
+      "arq": "drive/Instagram_files/651501557_17978296683004225_1082450251261395244_n.jpg",
+      "alt": "Menina de laço vermelho, com as mãos no rosto"
+     },
+     {
+      "arq": "drive/Instagram_files/657950216_18073145417445327_3612000425167794084_n.jpg",
+      "alt": "Irmãs pequenas se abraçando"
+     },
+     {
+      "arq": "drive/Instagram_files/655423266_18085062623353103_2955400351022979364_n.jpg",
+      "alt": "Duas crianças pequenas brincando, em preto e branco"
+     },
+     {
+      "arq": "drive/Instagram_files/658145131_18087808739350894_439703400693536142_n.jpg",
+      "alt": "Bebê sentada no colo do urso de pelúcia gigante"
+     },
+     {
+      "arq": "drive/Instagram_files/656732139_18144298081488655_6183881550166000054_n.jpg",
+      "alt": "Menina deitada com as mãos no rosto, sorrindo"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Um ensaio",
+      "preco": "R$ 350",
+      "itens": [
+       "1 cenário",
+       "15 fotos editadas",
+       "Fotos com os pais",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Primeiro ano",
+      "preco": "R$ 1.490",
+      "itens": [
+       "Newborn, 3 ensaios e smash",
+       "20 fotos por ensaio",
+       "Um cenário a cada fase",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Smash the cake",
+      "preco": "R$ 490",
+      "itens": [
+       "1 hora no estúdio",
+       "Cenário e bolo",
+       "25 fotos editadas",
+       "Galeria online"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "familia",
+    "nome": "Família",
+    "chamada": "Ensaio de família",
+    "pedido": "o ensaio de família",
+    "frase": "Pais, filhos e avós.",
+    "texto": "No estúdio, em cores ou em preto e branco. Mãe e filha, pai e bebê, avó e neta, ou a família toda.",
+    "depo": {
+     "nome": "Cleide Moreira",
+     "texto": "…ela consegue captar as nossas emoções, fiz um ensaio Avó&Neta, onde estávamos fardadas e cada foto que eu olho me emociono por ver o amor estampado em uma imagem…"
+    },
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "fotos": [
+     {
+      "arq": "drive/Instagram_files/625200400_18067488377550496_7348295344085956326_n.jpg",
+      "alt": "Pai, mãe e a bebê de rosto colado"
+     },
+     {
+      "arq": "drive/Instagram_files/654430018_18103131109930260_2186141243517394657_n.jpg",
+      "alt": "Pais e a filha abrindo massa de biscoito"
+     },
+     {
+      "arq": "drive/Instagram_files/654408851_17967033584888560_7106076924771049807_n.jpg",
+      "alt": "Pais com as duas filhas, em preto e branco"
+     },
+     {
+      "arq": "google/fotos/g05.jpg",
+      "alt": "Avó de farda com a neta no colo, de olhos fechados"
+     },
+     {
+      "arq": "drive/Instagram_files/662528559_18392176513153998_494521154021600014_n.jpg",
+      "alt": "Mãe e filha abraçadas, em preto e branco"
+     },
+     {
+      "arq": "drive/Instagram_files/669757901_18000349205914890_6125569705883093138_n.jpg",
+      "alt": "Família reunida no sofá, junto da árvore de Natal"
+     },
+     {
+      "arq": "drive/Instagram_files/654540895_18084162386204661_8390395789357326344_n.jpg",
+      "alt": "Pais com a bebê no colo, em preto e branco"
+     },
+     {
+      "arq": "drive/Instagram_files/669440554_18573716830051889_958899935556838558_n.jpg",
+      "alt": "Pais brincando com a bebê de gorro de Natal"
+     },
+     {
+      "arq": "drive/Instagram_files/655890540_18109891258793636_7966427762992190205_n.jpg",
+      "alt": "Pai beijando o bebê, em preto e branco"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Essencial",
+      "preco": "R$ 390",
+      "itens": [
+       "1 hora no estúdio",
+       "15 fotos editadas",
+       "Até 4 pessoas",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Completo",
+      "preco": "R$ 590",
+      "itens": [
+       "1h30 no estúdio",
+       "25 fotos editadas",
+       "Até 6 pessoas",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Gerações",
+      "preco": "R$ 790",
+      "itens": [
+       "2 horas no estúdio",
+       "40 fotos editadas",
+       "Avós e netos",
+       "Galeria online"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
