@@ -212,7 +212,7 @@ def main(entrada, saida, voz_wav=None):
                 put(ruido(0.07, 45, 900, 2500), b * spb + k * 0.009, 0.18)
     put(ruido(1.2, 3, 4000, 15000), 30 * spb, 0.05)
 
-    # voz, com uma dobra leve para encorpar
+    # voz: limpa, sem dobra (a dobra com atraso dava som de gravação antiga)
     if voz_wav:
         sr_v, v = wavfile.read(voz_wav)
         v = v.astype(np.float64) / (32768 if v.dtype == np.int16 else 1)
@@ -221,12 +221,11 @@ def main(entrada, saida, voz_wav=None):
     else:
         v = voz(d)
     v = v / (np.max(np.abs(v)) + 1e-9)
-    dobra = np.concatenate([np.zeros(int(0.016 * SR)), v])[:len(v)]
-    v = reverb(v + 0.3 * dobra, 1.0, 0.22)
+    v = reverb(v, 0.7, 0.12)
     put(v, 0, 0.62, 0.0)
 
     mix = np.stack([L, R], axis=1)
-    mix = np.tanh(mix * 1.1)
+    mix = np.tanh(mix * 0.8)
     mix *= 0.9 / np.max(np.abs(mix))
     fade = int(0.6 * SR)
     mix[-fade:] *= np.linspace(1, 0, fade)[:, None]

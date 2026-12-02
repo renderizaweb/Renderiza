@@ -103,3 +103,6 @@ Versão 2 (02/12/2026): a voz passou a ser neural (Kokoro, voz pf_dora, licença
 falado e a música cantada nas notas (`voz_neural.py`, em Python 3.12 com torch CPU, kokoro, pyworld e librosa;
 a voz sai em `<pasta>/voz.wav` e o `gravar.mjs` usa sozinho). Para canto de verdade, o próximo degrau é uma
 ferramenta de música com voz e uso comercial liberado.
+Versão 3 (02/12/2026, pedido do Kaue: a voz cantada soava como gravação antiga, e ele não quer voz de mulher
+adulta): sem o "Oi, crianças!", música mais lenta (112 bpm) e a voz cantada passada pelo Praat (PSOLA, com
+formantes x1,22, deslize entre as notas e vibrato): voz de personagem, mais limpa e arrastada.
