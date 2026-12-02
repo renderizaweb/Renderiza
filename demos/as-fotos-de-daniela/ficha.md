@@ -9,7 +9,7 @@
 | Site | não tem (bio.site/asfotosdedaniela, uma página de links) |
 | Entregável | **portfólio online, versão 4** (02/12/2026): `index.html` (a vitrine) e uma página por ensaio (`casal`, `feminino`, `natal`) |
 | Situação | pronta na branch, **aguardando a validação** · painel: `as-fotos-de-daniela`, código `m3n4` · lote 5 de fotógrafos |
-| Oferta na demo | R$ 399 no Pix ou parcelado no crédito, pagamento único, sem mensalidade; promoção de uma semana, até 09/12/2026 (`renderiza.valido_ate`). **Se publicar em outro dia, gerar de novo com a data do link + 7.** |
+| Oferta na demo | R$ 399 no Pix ou parcelado no crédito, pagamento único, sem mensalidade; promoção de uma semana, até 08/12/2026 (`renderiza.valido_ate`). **Se publicar em outro dia, gerar de novo com a data do link + 7.** |
 
 ## Direção
 - Dona: Daniela Sobral, "a Dani" (todas as avaliações). A saudação da Renderiza e a página usam "Dani".

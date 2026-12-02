@@ -9,7 +9,7 @@
 | Site | não tem (a bio leva ao WhatsApp) |
 | Entregável | **portfólio online, versão 4** (02/12/2026): `index.html` (a vitrine) e uma página por ensaio (`gestante`, `infantil`, `familia`) |
 | Situação | pronta na branch, **aguardando a validação** · painel: `bel-lima-fotografia`, código `hqvd` · lote 5 de fotógrafos |
-| Oferta na demo | R$ 399 no Pix ou parcelado no crédito, pagamento único, sem mensalidade; promoção de uma semana, até 09/12/2026 (`renderiza.valido_ate`). **Se publicar em outro dia, gerar de novo com a data do link + 7.** |
+| Oferta na demo | R$ 399 no Pix ou parcelado no crédito, pagamento único, sem mensalidade; promoção de uma semana, até 08/12/2026 (`renderiza.valido_ate`). **Se publicar em outro dia, gerar de novo com a data do link + 7.** |
 
 ## Direção
 - Dona: Bel (as avaliações e o nome da conta). A saudação da Renderiza e a página usam "Bel".
