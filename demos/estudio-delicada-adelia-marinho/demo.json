@@ -1,0 +1,322 @@
+{
+ "pasta": "estudio-delicada-adelia-marinho",
+ "marca": "Estúdio Delicada",
+ "marca_completa": "Estúdio Delicada Adélia Marinho",
+ "dona": "Adélia",
+ "titulo_nome": "Estúdio Delicada",
+ "titulo_script": "fotografia",
+ "quem_a": "a Adélia",
+ "quem_da": "da Adélia",
+ "google": {
+  "coords": "-23.6914012,-46.5492155",
+  "fid": "0x94ce43d4901f7a69:0x293326c2906f761e",
+  "gid": "/g/11h03kqqr4"
+ },
+ "google_nome": "Estúdio Delicada Adélia Marinho",
+ "endereco_maps": "R. José Versolato, 111 - sala 2324 - Centro, São Bernardo do Campo - SP",
+ "google_nota": "5,0",
+ "google_total": "26",
+ "verificado": "2026-12-02",
+ "whatsapp": "5511983591473",
+ "fone_link": "+5511983591473",
+ "instagram": "estudiodelicadaadeliamarinho",
+ "seguidores": "2,6 mil",
+ "mensagem": "Olá! Vi o portfólio do Estúdio Delicada e queria saber mais sobre os ensaios.",
+ "cores": {
+  "fundo": "#fbf8f5",
+  "papel": "#ffffff",
+  "areia": "#f3ece6",
+  "linha": "#e7ddd5",
+  "tinta": "#2b2321",
+  "tinta2": "#675a55",
+  "rosa": "#f4e5e1",
+  "acento": "#8a5d55",
+  "acento_escuro": "#714b44",
+  "cafe": "#2a201e"
+ },
+ "estilo": {
+  "fontes": {
+   "serif": [
+    "Cormorant Garamond",
+    "ital,wght@0,500;0,600;1,500"
+   ],
+   "sans": [
+    "Nunito Sans",
+    "wght@300;400;600"
+   ],
+   "script": [
+    "Parisienne",
+    ""
+   ]
+  }
+ },
+ "renderiza": {
+  "ola": "Adélia",
+  "whatsapp": "5511988697165",
+  "preco_pix": "R$ 399",
+  "parcelado": "parcelado no crédito",
+  "nota_preco": "pagamento único, sem mensalidade",
+  "valido_ate": "2026-12-09",
+  "msg_garantir": "Olá! Sou a Adélia, do Estúdio Delicada. Vi o portfólio que a Renderiza montou para mim e quero garantir o meu (R$ 399 no Pix ou parcelado no crédito).",
+  "msg_negociar": "Olá! Sou a Adélia, do Estúdio Delicada. Vi o portfólio que a Renderiza montou para mim e queria conversar sobre o valor.",
+  "msg_duvida": "Olá! Sou a Adélia, do Estúdio Delicada. Vi o portfólio que a Renderiza montou para mim e queria tirar uma dúvida.",
+  "codigo": "5z3v"
+ },
+ "portfolio": {
+  "_sobre": "Portfólio online, versão 4 (ferramentas/demo/gerar-portfolio.py), feito com a skill demo-portfolio-fotografa. Sem pasta no Drive: originais públicos. posts/ = os carrosséis do Natal na Cabana de novembro de 2026 (até 4096 px), pelo embed público; google/ = Perfil da Empresa (fotos e galeria: bebês, newborn e famílias, até 2000 px). Pacotes e valores são EXEMPLOS, na régua de mercado de docs/nichos/fotografos.md (a demo mostra o selo).",
+  "_dela": {
+   "sobre.citacao": "legenda de 02/11/2026"
+  },
+  "versao": 4,
+  "local": "São Bernardo do Campo",
+  "olho": "Estúdio de fotografia · São Bernardo do Campo, SP",
+  "titulo": "Famílias e bebês em São Bernardo do Campo.",
+  "linha": "No estúdio, no Centro: pais e filhos brincando juntos, o recém-nascido e o bebê, com um cenário para cada época.",
+  "tira": [
+   "bebes:0",
+   "familia:0",
+   "bebes:1",
+   "familia:2",
+   "bebes:2",
+   "familia:1",
+   "familia:4"
+  ],
+  "avaliacoes": [
+   {
+    "nome": "Juliana Gomes",
+    "texto": "…Ela já parte da família, e faz os nossos ensaios desde 2021. Todos os anos voltamos…",
+    "tag": "Desde 2021"
+   },
+   {
+    "nome": "Emilly Oliveira",
+    "texto": "…A Adélia conseguiu transformar um dia corrido, com atraso e bagunça, em algo leve e cheio de ternura.",
+    "tag": "Bebê e família"
+   },
+   {
+    "nome": "Juliane Domingues Borba Brancaglion",
+    "texto": "…E ao final, receber as imagens impressas em casa foi como um presente caprichado!",
+    "tag": "Fotos impressas"
+   }
+  ],
+  "sobre": {
+   "olho": "Quem fotografa",
+   "titulo": "Adélia Marinho.",
+   "p": [
+    "A Adélia fotografa no Estúdio Delicada, numa sala da Rua José Versolato, no Centro de São Bernardo do Campo: famílias, bebês e os ensaios de época, como o Natal na Cabana de 2026.",
+    "Uma das clientes conta no Google que faz os ensaios com ela todos os anos, desde 2021; outra, que recebeu as fotos impressas em casa."
+   ],
+   "citacao": "Quando foi a última vez que vocês brincaram juntos, sem olhar para o relógio?",
+   "citacao_quem": "Adélia, no Instagram (novembro de 2026)",
+   "fotos": [
+    {
+     "arq": "posts/DfQItYLjyZ9/DfQItYLjyZ9_04.jpg",
+     "alt": "O cenário do Natal na Cabana de 2026, no Estúdio Delicada"
+    }
+   ],
+   "numeros": [
+    [
+     "5,0",
+     "em 26 avaliações no Google"
+    ],
+    [
+     "2,6 mil",
+     "seguidores no Instagram"
+    ]
+   ]
+  },
+  "contato": {
+   "titulo": "Agende o seu ensaio.",
+   "p": "Datas e valores pelo WhatsApp. O estúdio fica no Centro de São Bernardo do Campo.",
+   "endereco": [
+    "Rua José Versolato, 111, sala 2324",
+    "Centro, São Bernardo do Campo, SP"
+   ],
+   "telefone": "(11) 98359-1473",
+   "rota": true
+  },
+  "ensaios": [
+   {
+    "id": "familia",
+    "nome": "Família",
+    "chamada": "Ensaio de família",
+    "pedido": "o ensaio de família",
+    "frase": "Pais e filhos brincando juntos no estúdio.",
+    "texto": "No estúdio, com um cenário montado para a época. No Natal de 2026, a Cabana: a lareira, a árvore, a mesa dos marshmallows e as canecas.",
+    "depo": {
+     "nome": "Juliane Domingues Borba Brancaglion",
+     "texto": "…criou um tema do zero, deixou o local aconchegante para nossa família, principalmente para nossa filha qua na data agendada estava de alta hospitalar recente…"
+    },
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "fotos": [
+     {
+      "arq": "posts/Df7Hp8rlnaA/Df7Hp8rlnaA_00.jpg",
+      "alt": "Pai, mãe e o filho sentados no tapete, com a rena de pelúcia, junto à árvore"
+     },
+     {
+      "arq": "posts/DfQItYLjyZ9/DfQItYLjyZ9_00.jpg",
+      "alt": "Pai, mãe e a filha rindo na mesa dos marshmallows"
+     },
+     {
+      "arq": "posts/Df7Hp8rlnaA/Df7Hp8rlnaA_07.jpg",
+      "alt": "Pai erguendo o filho, que gargalha, ao lado da mãe, de pé"
+     },
+     {
+      "arq": "google/fotos/g02.jpg",
+      "alt": "Pai, mãe e os dois filhos na poltrona, com o carrinho e a árvore"
+     },
+     {
+      "arq": "posts/Df7Hp8rlnaA/Df7Hp8rlnaA_04.jpg",
+      "alt": "Pai, mãe e o filho num abraço apertado, no chão, junto à lareira"
+     },
+     {
+      "arq": "posts/DfQItYLjyZ9/DfQItYLjyZ9_02.jpg",
+      "alt": "Pai abraçando a filha, de rosto colado"
+     },
+     {
+      "arq": "posts/Df7Hp8rlnaA/Df7Hp8rlnaA_02.jpg",
+      "alt": "O filho erguendo a caneca de Natal, com os pais na mesa"
+     },
+     {
+      "arq": "posts/DfQItYLjyZ9/DfQItYLjyZ9_04.jpg",
+      "alt": "Pai, mãe e a filha sentados junto à lareira, sob a manta"
+     },
+     {
+      "arq": "posts/Df7Hp8rlnaA/Df7Hp8rlnaA_05.jpg",
+      "alt": "Mãe com o filho no colo e o pai, junto à árvore"
+     },
+     {
+      "arq": "posts/Df7Hp8rlnaA/Df7Hp8rlnaA_03.jpg",
+      "alt": "Pai, mãe e o filho deitados, rindo, nas almofadas"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Família",
+      "preco": "R$ 490",
+      "itens": [
+       "1 hora no estúdio",
+       "15 fotos editadas",
+       "1 cenário",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Família completa",
+      "preco": "R$ 690",
+      "itens": [
+       "1h30 no estúdio",
+       "25 fotos editadas",
+       "2 cenários",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Família grande",
+      "preco": "R$ 990",
+      "itens": [
+       "2 horas no estúdio",
+       "40 fotos editadas",
+       "Avós, pais e netos",
+       "Galeria online"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "bebes",
+    "nome": "Bebês",
+    "chamada": "Ensaio de bebê e newborn",
+    "pedido": "o ensaio do bebê",
+    "frase": "Do recém-nascido ao bebê que já senta.",
+    "texto": "No estúdio: o recém-nascido enrolado na manta, no pelo ou no ninho de lã; o bebê sentado no cenário de flores ou de Páscoa, ou no colo da família.",
+    "depo": {
+     "nome": "Emilly Oliveira",
+     "texto": "…A Adélia conseguiu transformar um dia corrido, com atraso e bagunça, em algo leve e cheio de ternura."
+    },
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "fotos": [
+     {
+      "arq": "google/galeria/m08.jpg",
+      "alt": "Duas mulheres de pé com o bebê no colo, no fundo branco",
+      "box": [
+       0,
+       0.003,
+       1,
+       1
+      ]
+     },
+     {
+      "arq": "google/fotos/g00.jpg",
+      "alt": "Recém-nascida sorrindo, enrolada na manta, no pelo branco"
+     },
+     {
+      "arq": "google/galeria/m09.jpg",
+      "alt": "Bebê de vestido azul batendo palmas, entre flores e gaiolas"
+     },
+     {
+      "arq": "google/galeria/m04.jpg",
+      "alt": "Recém-nascido de touca de tricô, sorrindo, no ninho de lã"
+     },
+     {
+      "arq": "google/galeria/m07.jpg",
+      "alt": "Bebê de vestido rosa no cesto, com o coelho de pelúcia, na Páscoa"
+     },
+     {
+      "arq": "google/galeria/m05.jpg",
+      "alt": "Bebê de laço azul sentada no tule, olhando para a câmera"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Bebê",
+      "preco": "R$ 690",
+      "itens": [
+       "1 hora no estúdio",
+       "20 fotos editadas",
+       "1 cenário",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Newborn",
+      "preco": "R$ 890",
+      "itens": [
+       "2 horas no estúdio",
+       "15 fotos editadas",
+       "1 cenário",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Newborn completo",
+      "preco": "R$ 1.290",
+      "itens": [
+       "3 horas no estúdio",
+       "25 fotos editadas",
+       "2 cenários",
+       "Fotos com os pais e irmãos"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
