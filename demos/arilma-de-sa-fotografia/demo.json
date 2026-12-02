@@ -1,0 +1,433 @@
+{
+ "pasta": "arilma-de-sa-fotografia",
+ "marca": "Arilma de Sá Fotografia",
+ "marca_completa": "Arilma de Sá Fotografia",
+ "dona": "Arilma",
+ "titulo_nome": "Arilma de Sá",
+ "titulo_script": "fotografia",
+ "quem_a": "a Arilma",
+ "quem_da": "da Arilma",
+ "google": {
+  "coords": "-23.4028227,-46.3400004",
+  "fid": "0x94ce878c73d89e33:0xb1dcedef88615e12",
+  "gid": "/g/11gh2r9dqf"
+ },
+ "google_nome": "Arilma de Sá Fotografia",
+ "endereco_maps": "R. São Benedito, 383 - Jordanópolis, Arujá - SP",
+ "google_nota": "5,0",
+ "google_total": "53",
+ "verificado": "2026-12-02",
+ "whatsapp": "5511982945635",
+ "fone_link": "+5511982945635",
+ "instagram": "arilmadesafotografia",
+ "seguidores": "1.791",
+ "mensagem": "Olá! Vi o portfólio da Arilma e queria saber mais sobre os ensaios.",
+ "cores": {
+  "fundo": "#faf7f3",
+  "papel": "#ffffff",
+  "areia": "#f2ebe3",
+  "linha": "#e6dcd0",
+  "tinta": "#2a241e",
+  "tinta2": "#675b50",
+  "rosa": "#f0e4d8",
+  "acento": "#8a5a3c",
+  "acento_escuro": "#724a31",
+  "cafe": "#29211b"
+ },
+ "estilo": {
+  "fontes": {
+   "serif": [
+    "Playfair Display",
+    "ital,wght@0,400;0,500;1,400"
+   ],
+   "sans": [
+    "Nunito Sans",
+    "wght@300;400;600"
+   ],
+   "script": [
+    "Pinyon Script",
+    ""
+   ]
+  }
+ },
+ "renderiza": {
+  "ola": "Arilma",
+  "whatsapp": "5511988697165",
+  "preco_pix": "R$ 399",
+  "parcelado": "parcelado no crédito",
+  "nota_preco": "pagamento único, sem mensalidade",
+  "valido_ate": "2026-12-09",
+  "msg_garantir": "Olá! Sou a Arilma, da Arilma de Sá Fotografia. Vi o portfólio que a Renderiza montou para mim e quero garantir o meu (R$ 399 no Pix ou parcelado no crédito).",
+  "msg_negociar": "Olá! Sou a Arilma, da Arilma de Sá Fotografia. Vi o portfólio que a Renderiza montou para mim e queria conversar sobre o valor.",
+  "msg_duvida": "Olá! Sou a Arilma, da Arilma de Sá Fotografia. Vi o portfólio que a Renderiza montou para mim e queria tirar uma dúvida.",
+  "codigo": "6e6c"
+ },
+ "portfolio": {
+  "_sobre": "Portfólio online, versão 4 (ferramentas/demo/gerar-portfolio.py), feito com a skill demo-portfolio-fotografa. Originais: drive/ = a página do Instagram salva, com a grade de julho a outubro de 2023 (1440 px) e a foto de perfil; posts/ = os carrosséis de Natal de novembro de 2026, pelo embed público; google/ = Perfil da Empresa (a recém-nascida de rosa e a mãe com as filhas no fundo preto). Pacotes e valores são EXEMPLOS, na régua de mercado de docs/nichos/fotografos.md (a demo mostra o selo).",
+  "_dela": {
+   "sobre.citacao": "bio do Instagram"
+  },
+  "versao": 4,
+  "local": "Arujá",
+  "olho": "Estúdio de fotografia · Arujá, SP",
+  "titulo": "Famílias, bebês e aniversários em Arujá.",
+  "linha": "No estúdio, no Jordanópolis: um cenário por tema, do Mickey do mesversário ao Natal.",
+  "tira": [
+   "familia:0",
+   "mes-a-mes:0",
+   "aniversario:0",
+   "familia:1",
+   "mes-a-mes:1",
+   "aniversario:1",
+   "familia:2"
+  ],
+  "avaliacoes": [
+   {
+    "nome": "Juliana Menezes Cubas",
+    "texto": "…faço minhas fotos com a Arilma desde minha gestação e minha filha já está com sete anos!!!",
+    "tag": "Desde a gestação"
+   },
+   {
+    "nome": "Milena Fernandes",
+    "texto": "…tem o dom de nos deixar super a vontade. No Ensaio infantil ela consegue deixar a criança a vontade. Minha bebê ama ela.",
+    "tag": "Ensaio infantil"
+   },
+   {
+    "nome": "Kaique Menezes",
+    "texto": "…gostei muito das minhas fotos corporativas.",
+    "tag": "Corporativo"
+   }
+  ],
+  "sobre": {
+   "olho": "Quem fotografa",
+   "titulo": "Arilma de Sá.",
+   "p": [
+    "A Arilma fotografa no estúdio dela, na Rua São Benedito, no Jordanópolis, em Arujá: gestantes, bebês, famílias, ensaio feminino, corporativo, aniversário e formatura.",
+    "Ela responde a cada avaliação no Google. Uma das clientes fotografa com ela desde a gestação, e a filha já tem sete anos."
+   ],
+   "citacao": "Fotografo pessoas em fases importantes da vida.",
+   "citacao_quem": "Arilma de Sá, na bio do Instagram",
+   "fotos": [
+    {
+     "arq": "drive/Instagram_files/673826869_18586004386046088_7559937150075849396_n.jpg",
+     "alt": "Arilma de Sá no estúdio"
+    }
+   ],
+   "numeros": [
+    [
+     "5,0",
+     "em 53 avaliações no Google"
+    ],
+    [
+     "1.791",
+     "seguidores no Instagram"
+    ]
+   ]
+  },
+  "contato": {
+   "titulo": "Agende o seu ensaio.",
+   "p": "Datas e valores pelo WhatsApp. O estúdio fica no Jordanópolis, em Arujá.",
+   "endereco": [
+    "Rua São Benedito, 383",
+    "Jordanópolis, Arujá, SP"
+   ],
+   "telefone": "(11) 98294-5635",
+   "rota": true
+  },
+  "ensaios": [
+   {
+    "id": "familia",
+    "nome": "Família",
+    "chamada": "Ensaio de família",
+    "pedido": "o ensaio de família",
+    "frase": "Pais, filhos, avós e o bebê no colo.",
+    "texto": "No estúdio, com fundo liso (branco, laranja ou preto) ou com o cenário da época, como o Natal. Três gerações, pai e filha, a família toda.",
+    "depo": {
+     "nome": "Juliana Menezes Cubas",
+     "texto": "…faço minhas fotos com a Arilma desde minha gestação e minha filha já está com sete anos!!!"
+    },
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "fotos": [
+     {
+      "arq": "drive/Instagram_files/623299945_18010681643827655_3990499001862065034_n.webp",
+      "alt": "Pai e mãe de pé com o bebê no colo, no estúdio"
+     },
+     {
+      "arq": "posts/DgTF4UBIFjk/DgTF4UBIFjk_00.jpg",
+      "alt": "Pai, mãe e os dois filhos de pé, no cenário de Natal"
+     },
+     {
+      "arq": "drive/Instagram_files/653362358_18035971898581145_877433647635723623_n.jpg",
+      "alt": "Pai com a filha no colo, no fundo laranja"
+     },
+     {
+      "arq": "drive/Instagram_files/625670373_18123621967484813_6599880058917414739_n.jpg",
+      "alt": "Avô e avó de pé com o neto no colo"
+     },
+     {
+      "arq": "posts/DgP0xPHG1UG/DgP0xPHG1UG_03.jpg",
+      "alt": "Família no cenário de Natal, o filho nos ombros do pai"
+     },
+     {
+      "arq": "drive/Instagram_files/670298219_18385795510092250_8543874140706334777_n.jpg",
+      "alt": "Pai, mãe e os dois filhos sentados no estúdio"
+     },
+     {
+      "arq": "drive/Instagram_files/649845231_17961902754027273_5455181571691668861_n.jpg",
+      "alt": "Pai e a filha de jardineira na escadinha"
+     },
+     {
+      "arq": "posts/DgTH4j1oCAu/DgTH4j1oCAu_02.jpg",
+      "alt": "Pai, mãe e os dois filhos de pé, no cenário de Natal"
+     },
+     {
+      "arq": "google/fotos/g04.jpg",
+      "alt": "Mãe e as duas filhas no fundo preto"
+     },
+     {
+      "arq": "drive/Instagram_files/626220733_18054531695407428_582924858808451181_n.webp",
+      "alt": "Três gerações: avós, pais e o bebê"
+     },
+     {
+      "arq": "drive/Instagram_files/653606091_18100208611934350_3965134875206916028_n.webp",
+      "alt": "Pai e filho de camiseta preta, no fundo laranja"
+     },
+     {
+      "arq": "posts/DgP0xPHG1UG/DgP0xPHG1UG_02.jpg",
+      "alt": "Mãe lendo um livro com o filho, no cenário de Natal"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Família",
+      "preco": "R$ 490",
+      "itens": [
+       "1 hora no estúdio",
+       "15 fotos editadas",
+       "1 cenário",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Família completa",
+      "preco": "R$ 690",
+      "itens": [
+       "1h30 no estúdio",
+       "25 fotos editadas",
+       "2 cenários",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Gerações",
+      "preco": "R$ 990",
+      "itens": [
+       "2 horas no estúdio",
+       "40 fotos editadas",
+       "Avós, pais e netos",
+       "Galeria online"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "mes-a-mes",
+    "nome": "Mês a mês",
+    "chamada": "Newborn e acompanhamento mensal",
+    "pedido": "o acompanhamento mês a mês",
+    "frase": "Um tema por mês: Mickey, Pato Donald, Toy Story.",
+    "texto": "A cada mês, um cenário montado no estúdio, com os bonecos e a roupa do tema. Começa no newborn, com o tricô e a caminha de ferro.",
+    "quando": "Começa nos primeiros dias de vida e segue até o aniversário de 1 ano, um ensaio por mês.",
+    "depo": {
+     "nome": "Milena Fernandes",
+     "texto": "…tem o dom de nos deixar super a vontade. No Ensaio infantil ela consegue deixar a criança a vontade. Minha bebê ama ela."
+    },
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "fotos": [
+     {
+      "arq": "drive/Instagram_files/625671502_18062261192315891_1416333311665851081_n.jpg",
+      "alt": "Bebê rindo no cesto, com o macacão colorido"
+     },
+     {
+      "arq": "drive/Instagram_files/623058957_18073249532618892_6394379089558995657_n.jpg",
+      "alt": "Bebê abraçado ao boneco do Woody"
+     },
+     {
+      "arq": "drive/Instagram_files/623437064_18082534954959122_9107486497200593902_n.jpg",
+      "alt": "Recém-nascida de tricô rosa na caminha de ferro"
+     },
+     {
+      "arq": "drive/Instagram_files/621358610_17981373674951964_2127058671856909253_n.jpg",
+      "alt": "Bebê deitado na manta de pelo, no cenário do Mickey"
+     },
+     {
+      "arq": "drive/Instagram_files/654255539_18118593634615767_1944023526945614203_n.jpg",
+      "alt": "Bebê de marinheiro no cenário do Pato Donald"
+     },
+     {
+      "arq": "google/fotos/g01.jpg",
+      "alt": "Recém-nascida dormindo, de tricô rosa"
+     },
+     {
+      "arq": "drive/Instagram_files/625962848_18080642084194080_5386362037680666720_n.jpg",
+      "alt": "Bebê no cesto, no cenário do Toy Story"
+     },
+     {
+      "arq": "drive/Instagram_files/624373522_18098182099913982_8573137532019774688_n.jpg",
+      "alt": "Bebê de azul no cenário de estrelas"
+     },
+     {
+      "arq": "drive/Instagram_files/652662317_18069332921642458_3312874081326886433_n.jpg",
+      "alt": "Bebê de laço e saia de tule, deitada no branco"
+     },
+     {
+      "arq": "drive/Instagram_files/617930551_17927460543049073_907250419808948825_n.jpg",
+      "alt": "Bebê de camiseta do Mickey na caminha"
+     },
+     {
+      "arq": "drive/Instagram_files/669833965_18582028252016105_3393897814923658144_n.jpg",
+      "alt": "Irmã mais velha com o bebê no sofazinho"
+     },
+     {
+      "arq": "drive/Instagram_files/625023097_18140721475469809_626067971696818742_n.jpg",
+      "alt": "Recém-nascida deitada na manta rosa"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Ensaio do mês",
+      "preco": "R$ 390",
+      "itens": [
+       "1 ensaio no estúdio",
+       "Cenário temático",
+       "10 fotos editadas",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Trimestral",
+      "preco": "R$ 2.990",
+      "itens": [
+       "Newborn, 3, 6 e 9 meses",
+       "Smash de 1 ano",
+       "15 fotos editadas por ensaio",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Mês a mês",
+      "preco": "R$ 4.490",
+      "itens": [
+       "12 ensaios, um por mês",
+       "Um cenário novo a cada mês",
+       "10 fotos editadas por ensaio",
+       "Smash no 12º mês"
+      ],
+      "destaque": true
+     }
+    ]
+   },
+   {
+    "id": "aniversario",
+    "nome": "Aniversário",
+    "chamada": "Sessão de aniversário",
+    "pedido": "a sessão de aniversário",
+    "frase": "Os 10, os 29, os 40.",
+    "texto": "No estúdio, com os balões prateados da idade, a cortina brilhante e as velas estrelinha.",
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "fotos": [
+     {
+      "arq": "drive/Instagram_files/626770769_18129292981521928_2680128953473823574_n.jpg",
+      "alt": "Mulher de vestido preto com os balões de 40, de pé"
+     },
+     {
+      "arq": "drive/Instagram_files/652512420_18043291814685179_3301434416742999054_n.jpg",
+      "alt": "Mulher com o balão de 29, sentada no banco alto"
+     },
+     {
+      "arq": "drive/Instagram_files/655433399_18087148543976832_5533656489647755741_n.jpg",
+      "alt": "Menino de óculos sentado nos balões de 10"
+     },
+     {
+      "arq": "drive/Instagram_files/620880508_18076242455365676_6604172217013508794_n.jpg",
+      "alt": "Mulher sorrindo com as velas estrelinha, na cortina prateada"
+     },
+     {
+      "arq": "drive/Instagram_files/626582323_18106252060616413_5818806478008866271_n.jpg",
+      "alt": "Mulher deitada entre os balões de 40"
+     },
+     {
+      "arq": "drive/Instagram_files/656284922_18123806731524895_3247861152843422942_n.jpg",
+      "alt": "Menino de pé entre os balões de 10"
+     },
+     {
+      "arq": "drive/Instagram_files/653884759_18061746896367206_4774622874561272956_n.jpg",
+      "alt": "Mulher acendendo a vela estrelinha"
+     },
+     {
+      "arq": "drive/Instagram_files/656334026_18198092770356994_3850726655578272974_n.jpg",
+      "alt": "Menino segurando os balões de 10"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Sessão",
+      "preco": "R$ 490",
+      "itens": [
+       "1 hora no estúdio",
+       "15 fotos editadas",
+       "Balões da idade",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Sessão completa",
+      "preco": "R$ 690",
+      "itens": [
+       "1h30 no estúdio",
+       "25 fotos editadas",
+       "2 looks",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Com a família",
+      "preco": "R$ 990",
+      "itens": [
+       "2 horas no estúdio",
+       "40 fotos editadas",
+       "Fotos com a família",
+       "Galeria online"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
