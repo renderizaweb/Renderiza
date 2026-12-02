@@ -312,11 +312,11 @@ conta grande). Se a ideia for só nomes novos, as substitutas saem da reserva, q
 ## Demos (as 17)
 
 Portfólio online v4, feitos em 01 e 02/12/2026 com a skill `demo-portfolio-fotografa`. Das 20, saíram quatro na
-conferência das fotos (01/12): Paloma Alcantara (fotos fracas), CB (fotos fracas), Elis Rezende (já tem site) e Raiza
-Oliveira (poucas imagens recentes que sirvam). Entrou a Arilma, da reserva. Todas foram cadastradas no painel em "Leads
+conferência das fotos (01/12): Paloma Alcantara (fotos fracas), Elis Rezende (já tem site), Raiza Oliveira (poucas
+imagens recorrentes) e CB. Entrou a Arilma, da reserva. Todas foram cadastradas no painel em "Leads
 a trabalhar" e, com a demo no ar, movidas para "Prontas para trabalhar", com a mensagem de primeiro contato (gancho A:
 uma página por ensaio, com o WhatsApp). Oferta: R$ 399 no Pix ou parcelado no crédito, promoção de uma semana (até
-08/12 as publicadas em 01/12; até 09/12 as de 02/12). Pacotes e valores são exemplo, na régua de mercado da seção 12 do
+08/12 as publicadas em 01/12; até 09/12 as de 02/12). Pacotes e valores são exemplo, na régua de mercado da seção 10 do
 `fotografos.md` (nunca abaixo). O que entrou, o que ficou de fora e o que conferir está na `ficha.md` de cada pasta.
 
 | nº | Demo | Ensaios | Código | Conferir antes de mandar |
@@ -340,7 +340,7 @@ uma página por ensaio, com o WhatsApp). Oferta: R$ 399 no Pix ou parcelado no c
 | R4 | [`/demo/arilma-de-sa-fotografia`](https://www.renderizaweb.com.br/demo/arilma-de-sa-fotografia) | família, mês a mês, aniversário | `6e6c` | se a foto de perfil é a Arilma (e uma maior); sem gestante (fotos fora da regra); a grade é de 2023 |
 
 **O que este lote ensinou:**
-- **Preço nunca abaixo do mercado.** Os pacotes de exemplo seguem a régua da seção 12 do `fotografos.md`; ensaio fora
+- **Preço nunca abaixo do mercado.** Os pacotes de exemplo seguem a régua da seção 10 do `fotografos.md`; ensaio fora
   da régua (temático, individual, profissional) usa a faixa da família.
 - **Sem pasta no Drive dá para fazer** (Heloiza e Adélia): os carrosséis recentes pelo embed público e a galeria do
   Perfil no Google (sem login, umas 11 fotos, até 2000 px). Fica no mínimo de fotos por página; a ficha diz de onde veio
