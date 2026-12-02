@@ -212,7 +212,7 @@
     "pacotes": [
      {
       "nome": "Essencial",
-      "preco": "R$ 450",
+      "preco": "R$ 690",
       "itens": [
        "1 hora no estúdio",
        "15 fotos editadas",
@@ -222,7 +222,7 @@
      },
      {
       "nome": "Completo",
-      "preco": "R$ 650",
+      "preco": "R$ 990",
       "itens": [
        "1h30 no estúdio",
        "25 fotos editadas",
@@ -233,7 +233,7 @@
      },
      {
       "nome": "Premium",
-      "preco": "R$ 890",
+      "preco": "R$ 1.490",
       "itens": [
        "2 horas no estúdio",
        "40 fotos editadas",
@@ -317,7 +317,7 @@
     "pacotes": [
      {
       "nome": "Um ensaio",
-      "preco": "R$ 350",
+      "preco": "R$ 450",
       "itens": [
        "1 cenário",
        "15 fotos editadas",
@@ -327,7 +327,7 @@
      },
      {
       "nome": "Primeiro ano",
-      "preco": "R$ 1.490",
+      "preco": "R$ 2.990",
       "itens": [
        "Newborn, 3 ensaios e smash",
        "20 fotos por ensaio",
@@ -338,7 +338,7 @@
      },
      {
       "nome": "Smash the cake",
-      "preco": "R$ 490",
+      "preco": "R$ 690",
       "itens": [
        "1 hora no estúdio",
        "Cenário e bolo",
@@ -412,7 +412,7 @@
     "pacotes": [
      {
       "nome": "Essencial",
-      "preco": "R$ 390",
+      "preco": "R$ 490",
       "itens": [
        "1 hora no estúdio",
        "15 fotos editadas",
@@ -422,7 +422,7 @@
      },
      {
       "nome": "Completo",
-      "preco": "R$ 590",
+      "preco": "R$ 690",
       "itens": [
        "1h30 no estúdio",
        "25 fotos editadas",
@@ -433,7 +433,7 @@
      },
      {
       "nome": "Gerações",
-      "preco": "R$ 790",
+      "preco": "R$ 990",
       "itens": [
        "2 horas no estúdio",
        "40 fotos editadas",

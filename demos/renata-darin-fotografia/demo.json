@@ -183,7 +183,7 @@
     "pacotes": [
      {
       "nome": "Essencial",
-      "preco": "R$ 350",
+      "preco": "R$ 690",
       "itens": [
        "1 hora no estúdio",
        "15 fotos editadas",
@@ -193,7 +193,7 @@
      },
      {
       "nome": "Completo",
-      "preco": "R$ 550",
+      "preco": "R$ 990",
       "itens": [
        "1h30 no estúdio",
        "25 fotos editadas",
@@ -204,7 +204,7 @@
      },
      {
       "nome": "Família",
-      "preco": "R$ 750",
+      "preco": "R$ 1.490",
       "itens": [
        "2 horas no estúdio",
        "40 fotos editadas",
@@ -288,7 +288,7 @@
     "pacotes": [
      {
       "nome": "Essencial",
-      "preco": "R$ 290",
+      "preco": "R$ 450",
       "itens": [
        "1 cenário temático",
        "15 fotos editadas",
@@ -298,7 +298,7 @@
      },
      {
       "nome": "Completo",
-      "preco": "R$ 450",
+      "preco": "R$ 690",
       "itens": [
        "2 cenários",
        "25 fotos editadas",
@@ -309,7 +309,7 @@
      },
      {
       "nome": "Irmãos",
-      "preco": "R$ 650",
+      "preco": "R$ 990",
       "itens": [
        "3 cenários",
        "40 fotos editadas",
@@ -385,7 +385,7 @@
     "pacotes": [
      {
       "nome": "Essencial",
-      "preco": "R$ 350",
+      "preco": "R$ 490",
       "itens": [
        "1 hora no estúdio",
        "15 fotos editadas",
@@ -395,7 +395,7 @@
      },
      {
       "nome": "Completo",
-      "preco": "R$ 550",
+      "preco": "R$ 690",
       "itens": [
        "1h30 no estúdio",
        "25 fotos editadas",
@@ -406,7 +406,7 @@
      },
      {
       "nome": "Gerações",
-      "preco": "R$ 750",
+      "preco": "R$ 990",
       "itens": [
        "2 horas no estúdio",
        "40 fotos editadas",
@@ -472,7 +472,7 @@
     "pacotes": [
      {
       "nome": "2 horas",
-      "preco": "R$ 450",
+      "preco": "R$ 790",
       "itens": [
        "Cobertura de 2 horas",
        "Decoração e parabéns",
@@ -482,7 +482,7 @@
      },
      {
       "nome": "3 horas",
-      "preco": "R$ 650",
+      "preco": "R$ 1.090",
       "itens": [
        "Cobertura de 3 horas",
        "Chegada dos convidados",
@@ -493,7 +493,7 @@
      },
      {
       "nome": "4 horas",
-      "preco": "R$ 850",
+      "preco": "R$ 1.390",
       "itens": [
        "Cobertura de 4 horas",
        "A festa inteira",

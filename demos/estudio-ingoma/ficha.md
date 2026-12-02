@@ -48,6 +48,11 @@
 - **Não são dela** (mostrar na validação): pacotes e valores (EXEMPLOS, com o selo); o "onde" do profissional ("em um
   lugar da cidade combinado com ela").
 
+## Valores de exemplo
+- Ela não publica preço (legendas, bio e páginas salvas conferidas). Os pacotes são exemplo, com o selo, e ficam
+  **na média do mercado de São Paulo ou acima, nunca abaixo** (pesquisa de 02/12/2026; as faixas e as fontes estão em
+  `docs/nichos/fotografos.md`, "Valores de exemplo: a régua").
+
 ## Conferir com ela
 - Não há foto dela: o "quem fotografa" mostra o logo. Pedir uma foto dela com a câmera.
 - As fotos da grade são de 2023: se ela tiver ensaios mais novos (e de gestante e newborn), dá para trocar.

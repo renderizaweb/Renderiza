@@ -51,6 +51,11 @@
   (orientação comum do mercado); "No salão de festas, na escola ou na igreja" no "onde" das festas (das avaliações e da
   foto na igreja).
 
+## Valores de exemplo
+- Ela não publica preço (legendas, bio e páginas salvas conferidas). Os pacotes são exemplo, com o selo, e ficam
+  **na média do mercado de São Paulo ou acima, nunca abaixo** (pesquisa de 02/12/2026; as faixas e as fontes estão em
+  `docs/nichos/fotografos.md`, "Valores de exemplo: a régua").
+
 ## Conferir com ela
 - Não há foto dela: o "quem fotografa" usa o cenário de Páscoa montado no estúdio. Pedir uma foto dela com a câmera.
 - O nome da debutante (Vitória) aparece na citação, como na legenda dela: trocar se ela preferir.

@@ -201,7 +201,7 @@
     "pacotes": [
      {
       "nome": "Mini ensaio",
-      "preco": "R$ 250",
+      "preco": "R$ 450",
       "itens": [
        "30 minutos no estúdio",
        "10 fotos editadas",
@@ -211,7 +211,7 @@
      },
      {
       "nome": "Estúdio",
-      "preco": "R$ 450",
+      "preco": "R$ 690",
       "itens": [
        "1 hora no estúdio",
        "20 fotos editadas",
@@ -222,7 +222,7 @@
      },
      {
       "nome": "Externo",
-      "preco": "R$ 650",
+      "preco": "R$ 990",
       "itens": [
        "1h30 no parque",
        "30 fotos editadas",
@@ -297,7 +297,7 @@
     "pacotes": [
      {
       "nome": "Mini ensaio",
-      "preco": "R$ 250",
+      "preco": "R$ 450",
       "itens": [
        "30 minutos no estúdio",
        "10 fotos editadas",
@@ -307,7 +307,7 @@
      },
      {
       "nome": "Smash the cake",
-      "preco": "R$ 490",
+      "preco": "R$ 690",
       "itens": [
        "1 hora no estúdio",
        "Cenário e bolo",
@@ -318,7 +318,7 @@
      },
      {
       "nome": "Completo",
-      "preco": "R$ 650",
+      "preco": "R$ 990",
       "itens": [
        "1h30 no estúdio",
        "2 cenários",
@@ -398,7 +398,7 @@
     "pacotes": [
      {
       "nome": "Estúdio",
-      "preco": "R$ 390",
+      "preco": "R$ 590",
       "itens": [
        "1 hora no estúdio",
        "Fundo liso",
@@ -408,7 +408,7 @@
      },
      {
       "nome": "Externo",
-      "preco": "R$ 590",
+      "preco": "R$ 890",
       "itens": [
        "1h30 em um local",
        "2 trocas de roupa",
@@ -419,7 +419,7 @@
      },
      {
       "nome": "Completo",
-      "preco": "R$ 850",
+      "preco": "R$ 1.290",
       "itens": [
        "Estúdio e externo",
        "3 trocas de roupa",

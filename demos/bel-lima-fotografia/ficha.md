@@ -48,6 +48,11 @@
 - **Não são dela** (mostrar na validação): pacotes e valores (EXEMPLOS, com o selo); o "quando fazer" da gestante
   (orientação comum do mercado).
 
+## Valores de exemplo
+- Ela não publica preço (legendas, bio e páginas salvas conferidas). Os pacotes são exemplo, com o selo, e ficam
+  **na média do mercado de São Paulo ou acima, nunca abaixo** (pesquisa de 02/12/2026; as faixas e as fontes estão em
+  `docs/nichos/fotografos.md`, "Valores de exemplo: a régua").
+
 ## Conferir com ela
 - Se a mulher da foto de perfil é mesmo a Bel (é a foto da conta, mas nenhuma legenda diz o nome).
 - A foto da avó de farda com a neta (do Google, com a avaliação da Cleide): confirmar que pode usar.

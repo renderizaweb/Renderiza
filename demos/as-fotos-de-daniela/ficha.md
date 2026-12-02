@@ -46,6 +46,11 @@
 - **Não são dela** (mostrar na validação): pacotes e valores (EXEMPLOS, com o selo); o "quando" do Natal ("em
   novembro e dezembro").
 
+## Valores de exemplo
+- Ela não publica preço (legendas, bio e páginas salvas conferidas). Os pacotes são exemplo, com o selo, e ficam
+  **na média do mercado de São Paulo ou acima, nunca abaixo** (pesquisa de 02/12/2026; as faixas e as fontes estão em
+  `docs/nichos/fotografos.md`, "Valores de exemplo: a régua").
+
 ## Conferir com ela
 - Os femininos são de 2021: se ela tiver ensaios mais novos, dá para trocar.
 - Se ela quiser gestante e família na página, precisamos da página do @asfotospararecordar.
