@@ -1,0 +1,482 @@
+{
+ "pasta": "nosso-aconchego-fotografia",
+ "marca": "Nosso Aconchego Fotografia",
+ "marca_completa": "Nosso Aconchego Fotografia",
+ "dona": "Gabe",
+ "titulo_nome": "Nosso Aconchego",
+ "titulo_script": "fotografia",
+ "quem_a": "a Gabe",
+ "quem_da": "da Gabe",
+ "google": {
+  "coords": "-23.4682765,-46.5299178",
+  "fid": "0x94cef5b78e8ba6ab:0x48d903c3ad714f38",
+  "gid": "/g/11nw27py3c"
+ },
+ "google_nome": "Nosso aconchego fotografia",
+ "endereco_maps": "R. Felício Marcondes - Guarulhos, SP, 07010-030",
+ "google_nota": "5,0",
+ "google_total": "16",
+ "verificado": "2026-12-02",
+ "whatsapp": "5511944909584",
+ "fone_link": "+5511944909584",
+ "instagram": "aconcheguesse_fotografia",
+ "seguidores": "2.267",
+ "mensagem": "Olá! Vi o portfólio da Gabe e queria saber mais sobre os ensaios.",
+ "cores": {
+  "fundo": "#fbf7f2",
+  "papel": "#ffffff",
+  "areia": "#f3ebe1",
+  "linha": "#e6dacb",
+  "tinta": "#2b231d",
+  "tinta2": "#6b5f55",
+  "rosa": "#ecd9c4",
+  "acento": "#9a6447",
+  "acento_escuro": "#7e4f37",
+  "cafe": "#251d18"
+ },
+ "estilo": {
+  "fontes": {
+   "serif": [
+    "Libre Caslon Text",
+    "ital,wght@0,400;0,700;1,400"
+   ],
+   "sans": [
+    "Mulish",
+    "wght@300;400;600;700"
+   ],
+   "script": [
+    "Parisienne",
+    ""
+   ]
+  }
+ },
+ "renderiza": {
+  "ola": "Gabe",
+  "whatsapp": "5511988697165",
+  "preco_pix": "R$ 399",
+  "parcelado": "parcelado no crédito",
+  "nota_preco": "pagamento único, sem mensalidade",
+  "valido_ate": "2026-12-09",
+  "msg_garantir": "Olá! Sou a Gabe, da Nosso Aconchego Fotografia. Vi o portfólio que a Renderiza montou para mim e quero garantir o meu (R$ 399 no Pix ou parcelado no crédito).",
+  "msg_negociar": "Olá! Sou a Gabe, da Nosso Aconchego Fotografia. Vi o portfólio que a Renderiza montou para mim e queria conversar sobre o valor.",
+  "msg_duvida": "Olá! Sou a Gabe, da Nosso Aconchego Fotografia. Vi o portfólio que a Renderiza montou para mim e queria tirar uma dúvida.",
+  "codigo": "edez"
+ },
+ "portfolio": {
+  "_sobre": "Portfólio online, versão 4 (ferramentas/demo/gerar-portfolio.py), feito com a skill demo-portfolio-fotografa. Originais: posts/ = os posts de novembro de 2026 (newborn, Natal e o bebê com os patinhos; 1440 x 1920, pelo embed público); drive/ = a grade salva (posts de ago a nov/2023, 1440 px); google/ = Perfil da Empresa (a recém-nascida no balde). Pacotes e valores são EXEMPLOS, na régua de mercado de docs/nichos/fotografos.md (a demo mostra o selo).",
+  "versao": 4,
+  "local": "Guarulhos",
+  "olho": "Estúdio de fotografia · Guarulhos, SP",
+  "titulo": "Newborn, bebês e família no Centro de Guarulhos.",
+  "linha": "Ensaios no estúdio perto do Bosque Maia, em tons quentes, e ensaios de casal e casamentos ao ar livre.",
+  "tira": [
+   "newborn:0",
+   "infantil:0",
+   "familia:0",
+   "casal:0",
+   "newborn:2",
+   "infantil:1",
+   "familia:2",
+   "infantil:2"
+  ],
+  "avaliacoes": [
+   {
+    "nome": "Juliana Falcao",
+    "tag": "Gestante",
+    "texto": "Fiz meu ensaio de gestante com a Gabi… Ela é super atenciosa, cuidadosa e me deixou muito à vontade. O espaço é lindo e aconchegante…"
+   },
+   {
+    "nome": "Maiza Ribeiro",
+    "tag": "Ensaio externo",
+    "texto": "…fomos em alguns lugares sugeridos por ela… Me ajudou com as poses de uma forma super confortável e tranquila."
+   },
+   {
+    "nome": "Jônatas Rodrigues",
+    "tag": "Casal",
+    "texto": "…registrando um dos momentos mais importantes da nossas vida. Ela tem um dom especial para deixar a gente super à vontade na frente da câmera."
+   }
+  ],
+  "sobre": {
+   "olho": "Quem fotografa",
+   "titulo": "Gabe.",
+   "p": [
+    "A Gabe tem um estúdio no Centro de Guarulhos, perto do Bosque Maia. Na bio, ela se apresenta como fotógrafa de família especializada em newborn.",
+    "Também fotografa gestantes, bebês e casais, no estúdio e ao ar livre. As clientes contam nas avaliações que ela ajuda com as poses e sugere os lugares do ensaio externo."
+   ],
+   "citacao": "Vivendo da minha arte, como prometido.",
+   "citacao_quem": "Gabe, no Instagram (novembro de 2026)",
+   "fotos": [
+    {
+     "arq": "drive/Instagram_files/837011247_18015811715949437_7918559634364644655_n.jpg",
+     "alt": "A Gabe sentada no sofá do estúdio"
+    }
+   ],
+   "numeros": [
+    [
+     "5,0",
+     "em 16 avaliações no Google"
+    ],
+    [
+     "2.267",
+     "seguidores no Instagram"
+    ]
+   ]
+  },
+  "contato": {
+   "titulo": "Agende o seu ensaio.",
+   "p": "Datas e valores pelo WhatsApp. O estúdio fica no Centro de Guarulhos, perto do Bosque Maia.",
+   "endereco": [
+    "R. Felício Marcondes",
+    "Centro · Guarulhos, SP"
+   ],
+   "telefone": "(11) 94490-9584"
+  },
+  "ensaios": [
+   {
+    "id": "newborn",
+    "nome": "Newborn",
+    "chamada": "Ensaio newborn",
+    "pedido": "o ensaio newborn",
+    "frase": "O recém-nascido no colo da mãe, e a família junto.",
+    "texto": "No estúdio, em tons claros. O bebê dorme enrolado no cenário, e os pais e os irmãos entram nas fotos.",
+    "quando": "Costuma ser feito nos primeiros 15 dias de vida, quando o bebê ainda dorme a maior parte do tempo.",
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "fotos": [
+     {
+      "arq": "posts/Dfi1VsFDTCz/Dfi1VsFDTCz_00.jpg",
+      "alt": "Mãe em pé com o recém-nascido no colo"
+     },
+     {
+      "arq": "google/fotos/g00.jpg",
+      "alt": "Recém-nascida dormindo dentro de um balde, com tiara de flores"
+     },
+     {
+      "arq": "posts/Dfi1VsFDTCz/Dfi1VsFDTCz_01.jpg",
+      "alt": "Mãe de rosto colado no recém-nascido dormindo"
+     },
+     {
+      "arq": "drive/Instagram_files/639770140_18567443089040230_2767391516258117401_n.webp",
+      "alt": "Recém-nascida dormindo, com tiara de renda"
+     },
+     {
+      "arq": "posts/Dfi1VsFDTCz/Dfi1VsFDTCz_03.jpg",
+      "alt": "Pais, a filha e o recém-nascido deitados, sorrindo"
+     },
+     {
+      "arq": "posts/Dfi1VsFDTCz/Dfi1VsFDTCz_02.jpg",
+      "alt": "Mãe sorrindo com o recém-nascido no ombro"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Essencial",
+      "preco": "R$ 890",
+      "itens": [
+       "2 horas no estúdio",
+       "15 fotos editadas",
+       "1 cenário",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Completo",
+      "preco": "R$ 1.290",
+      "itens": [
+       "3 horas no estúdio",
+       "25 fotos editadas",
+       "2 cenários",
+       "Fotos com os pais e irmãos"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Premium",
+      "preco": "R$ 1.790",
+      "itens": [
+       "Até 4 horas no estúdio",
+       "35 fotos editadas",
+       "Todos os cenários",
+       "Álbum impresso"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "infantil",
+    "nome": "Infantil",
+    "chamada": "Bebês e crianças",
+    "pedido": "o ensaio infantil",
+    "frase": "Os primeiros anos, um cenário de cada vez.",
+    "texto": "No estúdio, com tecidos, flores secas e ursinhos, ou ao ar livre, no parque. Ela também faz o acompanhamento do primeiro ano.",
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "fotos": [
+     {
+      "arq": "drive/Instagram_files/656451057_18124702261585878_5011104829356333009_n.jpg",
+      "alt": "Menina de vestido branco batendo palmas, em pé no pufe"
+     },
+     {
+      "arq": "drive/Instagram_files/621421642_18034402766752510_6243948550359124675_n.webp",
+      "alt": "Bebê de casaquinho de tricô sorrindo"
+     },
+     {
+      "arq": "posts/DgI0EE_FjEE/DgI0EE_FjEE_03.jpg",
+      "alt": "Bebê de touca de renda segurando um patinho, no parque"
+     },
+     {
+      "arq": "drive/Instagram_files/619288566_17981339051957722_8941429498895401745_n.webp",
+      "alt": "Bebê de vestido vermelho na cadeira de vime"
+     },
+     {
+      "arq": "drive/Instagram_files/639700684_18573468115038625_9055134717532246162_n.webp",
+      "alt": "Bebê sentada de vestido branco, olhando para cima"
+     },
+     {
+      "arq": "drive/Instagram_files/652584394_18017523410819050_8535598105936082179_n.webp",
+      "alt": "Bebê de chapéu, segurando flores secas"
+     },
+     {
+      "arq": "drive/Instagram_files/626060470_18057676082342319_7399991147902678924_n.webp",
+      "alt": "Bebê em pé, apoiada no banquinho"
+     },
+     {
+      "arq": "posts/DgI0EE_FjEE/DgI0EE_FjEE_02.jpg",
+      "alt": "Bebê olhando os patinhos na bacia"
+     },
+     {
+      "arq": "drive/Instagram_files/651000666_17990726813927203_3984030672726785863_n.webp",
+      "alt": "Bebê deitada na manta, com laço de flor na cabeça"
+     },
+     {
+      "arq": "drive/Instagram_files/655855606_18081083717610840_1991923911742482233_n.jpg",
+      "alt": "Bebê de roupa de melancia sentada no pufe"
+     },
+     {
+      "arq": "drive/Instagram_files/624766501_18045750767715045_7350611689672822895_n.webp",
+      "alt": "Menina em pé no berço, com o ursinho"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Um cenário",
+      "preco": "R$ 450",
+      "itens": [
+       "1 hora no estúdio",
+       "1 cenário",
+       "15 fotos editadas",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Dois cenários",
+      "preco": "R$ 690",
+      "itens": [
+       "1h30 no estúdio",
+       "2 cenários",
+       "25 fotos editadas",
+       "Fotos com os pais"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Primeiro ano",
+      "preco": "R$ 2.990",
+      "itens": [
+       "Newborn, 3 ensaios e 1 ano",
+       "20 fotos por ensaio",
+       "Um cenário a cada fase",
+       "Galeria online"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "familia",
+    "nome": "Família",
+    "chamada": "Ensaio de família",
+    "pedido": "o ensaio de família",
+    "frase": "Pais e filhos, no estúdio.",
+    "texto": "Em tons quentes, em cores ou em preto e branco. No fim do ano, no cenário de Natal do estúdio.",
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "fotos": [
+     {
+      "arq": "drive/Instagram_files/620959552_18091840280006093_2338355747821794982_n.webp",
+      "alt": "Pais erguendo a filha pequena, em tons de sépia"
+     },
+     {
+      "arq": "posts/DfysnRMlklQ/DfysnRMlklQ_02.jpg",
+      "alt": "Pai rindo com o bebê no alto, no cenário de Natal"
+     },
+     {
+      "arq": "drive/Instagram_files/624705182_18085097483333104_6384436522578708013_n.webp",
+      "alt": "Pai dando um beijo no rosto da filha"
+     },
+     {
+      "arq": "drive/Instagram_files/658151838_18084576056020094_7638719287779956790_n.webp",
+      "alt": "Mãe com a filha no colo, em preto e branco"
+     },
+     {
+      "arq": "posts/DfysnRMlklQ/DfysnRMlklQ_01.jpg",
+      "alt": "Pais lendo um livro com o bebê"
+     },
+     {
+      "arq": "drive/Instagram_files/625020974_18190862428354513_7490846404354492345_n.webp",
+      "alt": "Mãe sentada na cama com a filha e o ursinho"
+     },
+     {
+      "arq": "drive/Instagram_files/661741139_18464340100109164_4280867444572102691_n.webp",
+      "alt": "Mãe deitada brincando com a bebê"
+     },
+     {
+      "arq": "posts/DfysnRMlklQ/DfysnRMlklQ_00.jpg",
+      "alt": "Mãe com o bebê no colo junto da árvore"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Essencial",
+      "preco": "R$ 490",
+      "itens": [
+       "1 hora no estúdio",
+       "15 fotos editadas",
+       "Até 4 pessoas",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Completo",
+      "preco": "R$ 690",
+      "itens": [
+       "1h30 no estúdio",
+       "25 fotos editadas",
+       "Até 6 pessoas",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Gerações",
+      "preco": "R$ 990",
+      "itens": [
+       "2 horas no estúdio",
+       "40 fotos editadas",
+       "Avós e netos",
+       "Galeria online"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "casal",
+    "nome": "Casal",
+    "chamada": "Pré-wedding, casal e casamento",
+    "pedido": "o ensaio de casal",
+    "frase": "Na praia, no parque ou na cidade.",
+    "texto": "Ao ar livre, com a luz do fim da tarde: na praia, no parque ou na cidade. O lugar é combinado com ela, e ela sugere opções. Ela também fotografa casamentos.",
+    "onde": "Ao ar livre, em um lugar combinado com ela. Datas pelo WhatsApp.",
+    "depo": {
+     "nome": "Jhade Pastene",
+     "texto": "…fés as fotos do meu pré wedding e ficou parecendo foto de filme, ameei tudo"
+    },
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "fotos": [
+     {
+      "arq": "drive/Instagram_files/620318471_18050564027701620_4084395615108844106_n.webp",
+      "alt": "Casal em pé na praia, ela de vestido branco"
+     },
+     {
+      "arq": "drive/Instagram_files/621817016_18053323514433633_7772846809448801587_n.webp",
+      "alt": "Casal se beijando na praia, ao pôr do sol"
+     },
+     {
+      "arq": "drive/Instagram_files/626177151_18116321410612396_5045661781594185507_n.webp",
+      "alt": "Casal caminhando no parque"
+     },
+     {
+      "arq": "drive/Instagram_files/623221825_18094569658753315_4007205296031898799_n.jpg",
+      "alt": "Casal nas pedras à beira do mar, visto de cima"
+     },
+     {
+      "arq": "drive/Instagram_files/624864302_18107065762674362_831694031927378949_n.webp",
+      "alt": "Ela sentada na pedra, de vestido branco, na praia"
+     },
+     {
+      "arq": "google/fotos/g08.jpg",
+      "alt": "Noivos dançando no casamento ao ar livre"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Casal",
+      "preco": "R$ 790",
+      "itens": [
+       "1 hora",
+       "1 local",
+       "20 fotos editadas",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Pré-wedding",
+      "preco": "R$ 1.290",
+      "itens": [
+       "2 horas",
+       "2 locais",
+       "40 fotos editadas",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Casamento",
+      "preco": "R$ 4.900",
+      "itens": [
+       "Making of, cerimônia e festa",
+       "Até 6 horas",
+       "300 fotos editadas",
+       "Galeria online"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
