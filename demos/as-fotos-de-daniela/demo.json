@@ -192,7 +192,7 @@
     "pacotes": [
      {
       "nome": "Pré-wedding",
-      "preco": "R$ 590",
+      "preco": "R$ 1.290",
       "itens": [
        "1h30 em um local",
        "2 trocas de roupa",
@@ -202,7 +202,7 @@
      },
      {
       "nome": "Casamento civil",
-      "preco": "R$ 990",
+      "preco": "R$ 1.490",
       "itens": [
        "Making of e cerimônia",
        "Fotos com a família",
@@ -213,7 +213,7 @@
      },
      {
       "nome": "Casamento e festa",
-      "preco": "R$ 1.890",
+      "preco": "R$ 4.900",
       "itens": [
        "Making of, cerimônia e festa",
        "Até 6 horas",
@@ -288,33 +288,33 @@
     "pacotes": [
      {
       "nome": "Essencial",
-      "preco": "R$ 390",
+      "preco": "R$ 790",
       "itens": [
        "1 hora",
        "1 troca de roupa",
-       "20 fotos editadas",
+       "15 fotos editadas",
        "Galeria online"
       ]
      },
      {
       "nome": "Completo",
-      "preco": "R$ 590",
+      "preco": "R$ 1.190",
       "itens": [
        "2 horas",
        "3 trocas de roupa",
-       "35 fotos editadas",
+       "25 fotos editadas",
        "Galeria online"
       ],
       "destaque": true
      },
      {
       "nome": "Com maquiagem",
-      "preco": "R$ 790",
+      "preco": "R$ 1.590",
       "itens": [
        "2 horas",
        "Maquiagem",
        "3 trocas de roupa",
-       "45 fotos editadas"
+       "35 fotos editadas"
       ]
      }
     ]
@@ -394,7 +394,7 @@
     "pacotes": [
      {
       "nome": "Mini",
-      "preco": "R$ 350",
+      "preco": "R$ 450",
       "itens": [
        "30 minutos no cenário",
        "15 fotos editadas",
@@ -404,7 +404,7 @@
      },
      {
       "nome": "Família",
-      "preco": "R$ 490",
+      "preco": "R$ 690",
       "itens": [
        "1 hora no cenário",
        "25 fotos editadas",
@@ -415,7 +415,7 @@
      },
      {
       "nome": "Completo",
-      "preco": "R$ 690",
+      "preco": "R$ 990",
       "itens": [
        "1h30 no cenário",
        "40 fotos editadas",
