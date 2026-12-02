@@ -1,0 +1,309 @@
+{
+ "pasta": "heloiza-neves-fotografia",
+ "marca": "Heloiza Neves Fotografia",
+ "marca_completa": "Estúdio Heloiza Neves Fotografia",
+ "dona": "Heloiza",
+ "titulo_nome": "Heloiza Neves",
+ "titulo_script": "fotografia",
+ "quem_a": "a Heloiza",
+ "quem_da": "da Heloiza",
+ "google": {
+  "coords": "-23.6741787,-46.5208625",
+  "fid": "0x94ce4382b2e95d91:0x821a0a9c56d9420",
+  "gid": "/g/11q4bwjrs5"
+ },
+ "google_nome": "Heloiza Neves Fotografia",
+ "endereco_maps": "R. Manaus, SN - Vila Alzira, Santo André - SP",
+ "google_nota": "5,0",
+ "google_total": "32",
+ "verificado": "2026-12-02",
+ "whatsapp": "5511991416124",
+ "fone_link": "+5511991416124",
+ "instagram": "heloizanevesfotografia",
+ "seguidores": "1.602",
+ "mensagem": "Olá! Vi o portfólio da Heloiza e queria saber mais sobre os ensaios.",
+ "cores": {
+  "fundo": "#f8f6f4",
+  "papel": "#ffffff",
+  "areia": "#efebe7",
+  "linha": "#e2dcd6",
+  "tinta": "#231f20",
+  "tinta2": "#5f5759",
+  "rosa": "#f1e6e8",
+  "acento": "#7a4f5a",
+  "acento_escuro": "#643f49",
+  "cafe": "#231c1e"
+ },
+ "estilo": {
+  "fontes": {
+   "serif": [
+    "Spectral",
+    "ital,wght@0,400;0,500;1,400"
+   ],
+   "sans": [
+    "Montserrat",
+    "wght@300;400;500"
+   ],
+   "script": [
+    "Allura",
+    ""
+   ]
+  }
+ },
+ "renderiza": {
+  "ola": "Heloiza",
+  "whatsapp": "5511988697165",
+  "preco_pix": "R$ 399",
+  "parcelado": "parcelado no crédito",
+  "nota_preco": "pagamento único, sem mensalidade",
+  "valido_ate": "2026-12-09",
+  "msg_garantir": "Olá! Sou a Heloiza, da Heloiza Neves Fotografia. Vi o portfólio que a Renderiza montou para mim e quero garantir o meu (R$ 399 no Pix ou parcelado no crédito).",
+  "msg_negociar": "Olá! Sou a Heloiza, da Heloiza Neves Fotografia. Vi o portfólio que a Renderiza montou para mim e queria conversar sobre o valor.",
+  "msg_duvida": "Olá! Sou a Heloiza, da Heloiza Neves Fotografia. Vi o portfólio que a Renderiza montou para mim e queria tirar uma dúvida.",
+  "codigo": "92d9"
+ },
+ "portfolio": {
+  "_sobre": "Portfólio online, versão 4 (ferramentas/demo/gerar-portfolio.py), feito com a skill demo-portfolio-fotografa. Sem pasta no Drive: originais públicos. posts/ = os 6 últimos posts (gestantes de julho a novembro de 2026 e o Natal de 2026, até 4096 px), pelo embed público; google/ = Perfil da Empresa (fotos e galeria: o Natal de 2025 com os dálmatas e a Páscoa). Pacotes e valores são EXEMPLOS, na régua de mercado de docs/nichos/fotografos.md (a demo mostra o selo).",
+  "_dela": {
+   "sobre.citacao": "resposta dela a uma avaliação no Google"
+  },
+  "versao": 4,
+  "local": "Santo André",
+  "olho": "Estúdio de fotografia · Santo André, SP",
+  "titulo": "Gestantes e famílias em Santo André.",
+  "linha": "No estúdio, na Vila Alzira: a gestante na luz de estúdio, o parto em foto e vídeo, e o Natal e a Páscoa com a família toda.",
+  "tira": [
+   "gestante:0",
+   "tematicos:0",
+   "gestante:1",
+   "tematicos:1",
+   "gestante:2",
+   "tematicos:2",
+   "gestante:3"
+  ],
+  "avaliacoes": [
+   {
+    "nome": "Carol Gobira",
+    "texto": "…no momento em que tivemos um momento delicado do parto, a Helô… teve a sensibilidade de nao colocar os registros desse momento no vídeo.",
+    "tag": "Parto e newborn"
+   },
+   {
+    "nome": "Débora Pereira",
+    "texto": "…O nervosismo e a vergonha que sentimos no início vão passando ao longo do ensaio, pela forma como a Helo interage e nos deixa à vontade.",
+    "tag": "Ensaio no estúdio"
+   },
+   {
+    "nome": "Yara Rodrigues",
+    "texto": "…Amamos nossas fotos de natal com nosso filho, a qualidade das fotos são ótimas, o cenário e a Helô nos faz sentir bem vindos…",
+    "tag": "Natal"
+   }
+  ],
+  "sobre": {
+   "olho": "Quem fotografa",
+   "titulo": "Heloiza Neves.",
+   "p": [
+    "A Heloiza (a Helô, como as clientes escrevem) fotografa no estúdio dela, na Rua Manaus, na Vila Alzira, em Santo André: gestantes, partos, newborn, famílias e os ensaios de Natal e de Páscoa.",
+    "Ela registra o parto em foto e vídeo. Uma das clientes conta no Google que fez o parto e depois o newborn da bebê com ela."
+   ],
+   "citacao": "Adorei receber vocês aqui no nosso estúdio para os registros do newborn.",
+   "citacao_quem": "Heloiza, respondendo a uma avaliação no Google",
+   "fotos": [
+    {
+     "arq": "google/fotos/g01.jpg",
+     "alt": "O cenário de Natal de 2025 no estúdio da Heloiza, a cabana com as árvores"
+    }
+   ],
+   "numeros": [
+    [
+     "5,0",
+     "em 32 avaliações no Google"
+    ],
+    [
+     "1.602",
+     "seguidores no Instagram"
+    ]
+   ]
+  },
+  "contato": {
+   "titulo": "Agende o seu ensaio.",
+   "p": "Datas e valores pelo WhatsApp. O estúdio fica na Vila Alzira, em Santo André.",
+   "endereco": [
+    "Rua Manaus, s/n",
+    "Vila Alzira, Santo André, SP"
+   ],
+   "telefone": "(11) 99141-6124",
+   "rota": true
+  },
+  "ensaios": [
+   {
+    "id": "gestante",
+    "nome": "Gestante",
+    "chamada": "Ensaio gestante",
+    "pedido": "o ensaio gestante",
+    "frase": "Fundo liso, luz de estúdio e a barriga em destaque.",
+    "texto": "No estúdio, com fundo branco, cinza ou preto e a luz de lado. Vestido, blazer ou jaqueta: a roupa escolhida com ela.",
+    "quando": "Costuma ser feito entre a 28ª e a 34ª semana, quando a barriga já aparece bem.",
+    "depo": {
+     "nome": "Pamela Amadeu",
+     "texto": "…fiz meu ensaio gestante com ela e o registro do parto… o registro do parto jamais seria o mesmo se não fosse pelo olhar de uma profissional como ela!"
+    },
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "fotos": [
+     {
+      "arq": "posts/DcO5-GIGG2P/DcO5-GIGG2P_01.jpg",
+      "alt": "Gestante de preto, de pé, com as mãos na barriga, no fundo cinza"
+     },
+     {
+      "arq": "posts/DcjpCqwmEKL/DcjpCqwmEKL_02.jpg",
+      "alt": "Gestante de vestido preto, de perfil, no fundo branco"
+     },
+     {
+      "arq": "posts/DbZB8AlGJCf/DbZB8AlGJCf_00.jpg",
+      "alt": "Gestante de blazer preto, sentada, com a mão na barriga"
+     },
+     {
+      "arq": "posts/DcO5-GIGG2P/DcO5-GIGG2P_00.jpg",
+      "alt": "Gestante encostada na parede, olhando para a barriga"
+     },
+     {
+      "arq": "posts/DcjpCqwmEKL/DcjpCqwmEKL_00.jpg",
+      "alt": "Gestante de perfil, de perto, com brincos amarelos"
+     },
+     {
+      "arq": "posts/DcO5-GIGG2P/DcO5-GIGG2P_03.jpg",
+      "alt": "Gestante de lado, com a mão na cintura, na luz lateral"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Gestante",
+      "preco": "R$ 690",
+      "itens": [
+       "1 hora no estúdio",
+       "15 fotos editadas",
+       "2 looks",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Gestante completo",
+      "preco": "R$ 990",
+      "itens": [
+       "1h30 no estúdio",
+       "25 fotos editadas",
+       "3 looks e o parceiro",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Gestante e família",
+      "preco": "R$ 1.490",
+      "itens": [
+       "2 horas no estúdio",
+       "40 fotos editadas",
+       "Com o parceiro e os filhos",
+       "Galeria online"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "tematicos",
+    "nome": "Temáticos",
+    "chamada": "Ensaios temáticos: Natal e Páscoa",
+    "pedido": "o ensaio temático",
+    "frase": "Natal e Páscoa, com a família, as crianças e os pets.",
+    "texto": "Um cenário montado para cada época: a cabana de Natal com as árvores e a neve de algodão, a lareira com os presentes, a Páscoa com os coelhos e as cenouras. Os cachorros também entram na foto.",
+    "depo": {
+     "nome": "Ana Turini",
+     "texto": "…Fui com meu esposo e nossos dois cachorros… O ambiente é organizado, acolhedor e deixou todo mundo super à vontade, inclusive os pets."
+    },
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "fotos": [
+     {
+      "arq": "google/fotos/g03.jpg",
+      "alt": "Casal abraçado aos dois dálmatas, no cenário de Natal"
+     },
+     {
+      "arq": "posts/DfncXW-GEsZ/DfncXW-GEsZ_00.jpg",
+      "alt": "Menina deitada no tapete, sorrindo com as mãos no rosto"
+     },
+     {
+      "arq": "google/fotos/g00.jpg",
+      "alt": "Bebê de orelhas de coelho com a cenoura, no cenário de Páscoa"
+     },
+     {
+      "arq": "posts/DfncXW-GEsZ/DfncXW-GEsZ_02.jpg",
+      "alt": "Menina de vestido branco enfeitando a árvore de Natal"
+     },
+     {
+      "arq": "google/fotos/g02.jpg",
+      "alt": "Casal sentado com os dálmatas na cabana de Natal"
+     },
+     {
+      "arq": "google/galeria/m06.jpg",
+      "alt": "Bebê de orelhas de coelho engatinhando, no cenário de Páscoa"
+     },
+     {
+      "arq": "posts/DfncXW-GEsZ/DfncXW-GEsZ_01.jpg",
+      "alt": "Menina abraçada à rena de pelúcia, junto à lareira"
+     },
+     {
+      "arq": "google/fotos/g04.jpg",
+      "alt": "Casal rindo com os dálmatas de lenço vermelho"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Temático",
+      "preco": "R$ 490",
+      "itens": [
+       "1 hora no estúdio",
+       "15 fotos editadas",
+       "O cenário da época",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Temático completo",
+      "preco": "R$ 690",
+      "itens": [
+       "1h30 no estúdio",
+       "25 fotos editadas",
+       "Família e pets",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Família grande",
+      "preco": "R$ 990",
+      "itens": [
+       "2 horas no estúdio",
+       "40 fotos editadas",
+       "Avós, pais e netos",
+       "Galeria online"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
