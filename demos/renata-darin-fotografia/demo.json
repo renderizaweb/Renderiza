@@ -1,0 +1,508 @@
+{
+ "pasta": "renata-darin-fotografia",
+ "marca": "Renata Darin Estúdio Fotográfico",
+ "marca_completa": "Renata Darin Estúdio Fotográfico",
+ "dona": "Renata",
+ "titulo_nome": "Renata Darin",
+ "titulo_script": "fotografia",
+ "quem_a": "a Renata",
+ "quem_da": "da Renata",
+ "google": {
+  "coords": "-23.7364835,-46.688078",
+  "fid": "0x94ce4fe4767be2bd:0x1ce5bf017c32e9e9",
+  "gid": "/g/11y1lkkgxt"
+ },
+ "google_nome": "Renata Darin Estúdio Fotográfico",
+ "endereco_maps": "R. Jequirituba, 1763 - Parque America, São Paulo - SP, 04822-000",
+ "google_nota": "5,0",
+ "google_total": "22",
+ "verificado": "2026-12-02",
+ "whatsapp": "5511940064647",
+ "fone_link": "+5511940064647",
+ "instagram": "renatadarinfotografa",
+ "seguidores": "1.368",
+ "mensagem": "Olá! Vi o portfólio da Renata e queria saber mais sobre os ensaios.",
+ "cores": {
+  "fundo": "#fcf9f9",
+  "papel": "#ffffff",
+  "areia": "#f6eff0",
+  "linha": "#eadfe1",
+  "tinta": "#2b2326",
+  "tinta2": "#6b5f63",
+  "rosa": "#f1d5dd",
+  "acento": "#a04d68",
+  "acento_escuro": "#843d55",
+  "cafe": "#241c1f"
+ },
+ "estilo": {
+  "fontes": {
+   "serif": [
+    "Cormorant Garamond",
+    "ital,wght@0,500;0,600;1,500"
+   ],
+   "sans": [
+    "Montserrat",
+    "wght@300;400;500;600"
+   ],
+   "script": [
+    "Allura",
+    ""
+   ]
+  }
+ },
+ "renderiza": {
+  "ola": "Renata",
+  "whatsapp": "5511988697165",
+  "preco_pix": "R$ 399",
+  "parcelado": "parcelado no crédito",
+  "nota_preco": "pagamento único, sem mensalidade",
+  "valido_ate": "2026-12-09",
+  "msg_garantir": "Olá! Sou a Renata, do Renata Darin Estúdio Fotográfico. Vi o portfólio que a Renderiza montou para mim e quero garantir o meu (R$ 399 no Pix ou parcelado no crédito).",
+  "msg_negociar": "Olá! Sou a Renata, do Renata Darin Estúdio Fotográfico. Vi o portfólio que a Renderiza montou para mim e queria conversar sobre o valor.",
+  "msg_duvida": "Olá! Sou a Renata, do Renata Darin Estúdio Fotográfico. Vi o portfólio que a Renderiza montou para mim e queria tirar uma dúvida.",
+  "codigo": "fxw6"
+ },
+ "portfolio": {
+  "_sobre": "Portfólio online, versão 4 (ferramentas/demo/gerar-portfolio.py), feito com a skill demo-portfolio-fotografa. Originais: posts/ = carrosséis recentes (gestante DfaJ984AVoC, 1440 px); drive/ = a grade salva (posts de dez/2022 a jun/2023, todos com o alt \"Photo by Renata Darin Estúdio Fotográfico\"); google/ = Perfil da Empresa (a festa de 6 anos e o cenário de Natal). Pacotes e valores são EXEMPLOS (a demo mostra o selo).",
+  "versao": 4,
+  "local": "zona sul de São Paulo",
+  "olho": "Estúdio de fotografia · Parque América, SP",
+  "titulo": "Fotógrafa de crianças e famílias na zona sul de São Paulo.",
+  "linha": "Ensaios infantis, de família e gestante no estúdio do Parque América, com um cenário para cada época. E as fotos de aniversários e eventos.",
+  "tira": [
+   "gestante:0",
+   "infantil:0",
+   "familia:0",
+   "festas:0",
+   "gestante:1",
+   "infantil:1",
+   "familia:1",
+   "festas:3"
+  ],
+  "avaliacoes": [
+   {
+    "nome": "Vanessa izidorio",
+    "tag": "Ensaios",
+    "texto": "Excelente profissional, amei as sessões de fotos! Tem um olhar carinhoso para toda família…"
+   },
+   {
+    "nome": "Camila Lima",
+    "tag": "Aniversários",
+    "texto": "A Renata sempre faz as fotos nos aniversários dos meus filhos. Acho ela super descontraída, paciente, as fotos ficam ótimas…"
+   },
+   {
+    "nome": "Patrícia Freire",
+    "tag": "Formatura e aniversário",
+    "texto": "…toda turma da escola a contratou para fotografar a formatura dos pequenos, foi sucesso! Depois disso contratei ela para o aniversário da minha filha…"
+   }
+  ],
+  "sobre": {
+   "olho": "Quem fotografa",
+   "titulo": "Renata Darin.",
+   "p": [
+    "A Renata tem um estúdio fotográfico no Parque América, na zona sul de São Paulo. Fotografa crianças, famílias, gestantes, recém-nascidos e debutantes, e também festas e casamentos.",
+    "O cenário do estúdio muda ao longo do ano: Páscoa, festa junina, Natal. Nas avaliações, há quem a chame para todos os aniversários dos filhos."
+   ],
+   "citacao": "Fotografei a Vitória quando ela fez 5 anos e hoje ela voltou ao estúdio.",
+   "citacao_quem": "Renata Darin, no Instagram",
+   "fotos": [
+    {
+     "arq": "drive/Instagram_files/622814123_18086440265137090_2089179247332731884_n.webp",
+     "alt": "Cenário de Páscoa montado no estúdio"
+    }
+   ],
+   "numeros": [
+    [
+     "5,0",
+     "em 22 avaliações no Google"
+    ],
+    [
+     "1.368",
+     "seguidores no Instagram"
+    ]
+   ]
+  },
+  "contato": {
+   "titulo": "Agende o seu ensaio.",
+   "p": "Datas e valores pelo WhatsApp. O estúdio fica no Parque América, na zona sul de São Paulo.",
+   "endereco": [
+    "R. Jequirituba, 1763",
+    "Parque América · São Paulo, SP"
+   ],
+   "telefone": "(11) 94006-4647"
+  },
+  "ensaios": [
+   {
+    "id": "gestante",
+    "nome": "Gestante",
+    "chamada": "Ensaio gestante",
+    "pedido": "o ensaio gestante",
+    "frase": "No estúdio, sozinha ou com o parceiro.",
+    "texto": "O estúdio é montado com balões, ursinhos e as letras de BABY. O parceiro também entra nas fotos.",
+    "quando": "Costuma ser feito entre a 28ª e a 34ª semana, quando a barriga já aparece bem.",
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "fotos": [
+     {
+      "arq": "posts/DfaJ984AVoC/DfaJ984AVoC_00.jpg",
+      "alt": "Gestante de vestido rosa, em pé, com os balões e o ursinho ao fundo"
+     },
+     {
+      "arq": "posts/DfaJ984AVoC/DfaJ984AVoC_03.jpg",
+      "alt": "Gestante com o parceiro ajoelhado, encostado na barriga"
+     },
+     {
+      "arq": "posts/DfaJ984AVoC/DfaJ984AVoC_01.jpg",
+      "alt": "Gestante sentada no tapete, ao lado do urso e das letras de BABY"
+     },
+     {
+      "arq": "posts/DfaJ984AVoC/DfaJ984AVoC_04.jpg",
+      "alt": "Gestante em pé junto ao arco de balões rosa e branco"
+     },
+     {
+      "arq": "drive/Instagram_files/660093658_18432921748138250_3286371961127126568_n.webp",
+      "alt": "Gestante de vestido listrado com o parceiro, entre balões azuis"
+     },
+     {
+      "arq": "posts/DfaJ984AVoC/DfaJ984AVoC_02.jpg",
+      "alt": "Gestante recostada no tapete, com a mão na barriga"
+     },
+     {
+      "arq": "posts/DfaJ984AVoC/DfaJ984AVoC_05.jpg",
+      "alt": "Gestante segurando os sapatinhos do bebê perto do rosto"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Essencial",
+      "preco": "R$ 350",
+      "itens": [
+       "1 hora no estúdio",
+       "15 fotos editadas",
+       "1 cenário",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Completo",
+      "preco": "R$ 550",
+      "itens": [
+       "1h30 no estúdio",
+       "25 fotos editadas",
+       "2 cenários",
+       "Fotos com o parceiro"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Família",
+      "preco": "R$ 750",
+      "itens": [
+       "2 horas no estúdio",
+       "40 fotos editadas",
+       "Todos os cenários",
+       "Fotos com os filhos"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "infantil",
+    "nome": "Infantil",
+    "chamada": "Ensaio infantil temático",
+    "pedido": "o ensaio infantil",
+    "frase": "Um cenário para cada época do ano.",
+    "texto": "No estúdio, com cenário montado para a Páscoa, a festa junina e o Natal. E ensaios com tema de personagem.",
+    "depo": {
+     "nome": "Vanessa izidorio",
+     "texto": "No momento do ensaio se preocupa em mostrar o resultado das fotos e pergunta se deseja repetir alguma pose…"
+    },
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "fotos": [
+     {
+      "arq": "drive/Instagram_files/656465246_18130801477553767_5495953962603195477_n.webp",
+      "alt": "Menina fantasiada de Moana, com o papagaio de pelúcia"
+     },
+     {
+      "arq": "drive/Instagram_files/652035594_18058160033691748_5171219577877720288_n.webp",
+      "alt": "Menina de vestido caipira no cenário de festa junina"
+     },
+     {
+      "arq": "drive/Instagram_files/621492465_18068393270553863_1229662633560478261_n.webp",
+      "alt": "Menina de orelhas de coelho segurando cenouras de pelúcia, no cenário de Páscoa"
+     },
+     {
+      "arq": "drive/Instagram_files/654019211_18108836761773158_5899497229163765271_n.webp",
+      "alt": "Criança rindo, sentada no cenário de festa junina"
+     },
+     {
+      "arq": "google/fotos/g00.jpg",
+      "alt": "Bebê no cavalinho de balanço, no cenário de Natal"
+     },
+     {
+      "arq": "drive/Instagram_files/622454059_18106736746686500_2156006818676554719_n.webp",
+      "alt": "Menina de orelhas de coelho com as cenouras, no cenário de Páscoa"
+     },
+     {
+      "arq": "drive/Instagram_files/652672201_18114482542658935_4829333384237181237_n.webp",
+      "alt": "Menina de vestido azul claro diante do painel de castelo"
+     },
+     {
+      "arq": "drive/Instagram_files/655563863_18093300992032145_8026018246925310128_n.webp",
+      "alt": "Menina de vestido de quadrilha sorrindo, ao lado da fogueira cenográfica"
+     },
+     {
+      "arq": "drive/Instagram_files/639492741_18449229121105113_8262001488228677321_n.webp",
+      "alt": "Menino de orelhas de coelho entre os bichinhos de Páscoa"
+     },
+     {
+      "arq": "drive/Instagram_files/654271599_18206482159333124_412901927369735511_n.webp",
+      "alt": "Irmãs abraçadas diante da parede de balões azuis"
+     },
+     {
+      "arq": "drive/Instagram_files/623065748_18089555390090020_8875269381212414824_n.webp",
+      "alt": "Dois irmãos de gorro de Papai Noel no trenó do cenário de Natal"
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Essencial",
+      "preco": "R$ 290",
+      "itens": [
+       "1 cenário temático",
+       "15 fotos editadas",
+       "1 criança",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Completo",
+      "preco": "R$ 450",
+      "itens": [
+       "2 cenários",
+       "25 fotos editadas",
+       "Até 2 crianças",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Irmãos",
+      "preco": "R$ 650",
+      "itens": [
+       "3 cenários",
+       "40 fotos editadas",
+       "Fotos com os pais",
+       "Galeria online"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "familia",
+    "nome": "Família",
+    "chamada": "Ensaio de família",
+    "pedido": "o ensaio de família",
+    "frase": "Mães, filhos e avós, no estúdio.",
+    "texto": "No estúdio do Parque América, com o painel de flores. Entram os pais, os filhos e os avós.",
+    "depo": {
+     "nome": "Jéssica Quintão",
+     "texto": "Fiz um ensaio familiar, ela teve muita paciência com meus filhos, o espaço dela é agradável. As fotos ficaram do jeito que eu queria e a entrega foi rápida!"
+    },
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "fotos": [
+     {
+      "arq": "drive/Instagram_files/621441147_18092827042988211_2857541029550202335_n.webp",
+      "alt": "Mãe com os três filhos diante do painel de flores"
+     },
+     {
+      "arq": "drive/Instagram_files/618687199_17960118485895450_7549979933811984542_n.webp",
+      "alt": "Mãe e filha abraçadas, rosto com rosto",
+      "box": [
+       0,
+       0,
+       1,
+       0.992
+      ]
+     },
+     {
+      "arq": "drive/Instagram_files/659251693_18585311611041751_605803716819128888_n.webp",
+      "alt": "Três mulheres e um menino abraçados diante das flores"
+     },
+     {
+      "arq": "drive/Instagram_files/625019855_17999850344893678_1058879794555482680_n.webp",
+      "alt": "Menino no colo de uma senhora, diante das flores"
+     },
+     {
+      "arq": "drive/Instagram_files/621143861_17980715111953477_1320360760532071495_n.webp",
+      "alt": "Mãe com as três filhas, de jaqueta jeans"
+     },
+     {
+      "arq": "drive/Instagram_files/622285014_18064738787271133_8821470230738283070_n.webp",
+      "alt": "Mãe com o bebê no colo, diante das flores"
+     },
+     {
+      "arq": "drive/Instagram_files/624017843_18119622946604237_8248694588456246878_n.webp",
+      "alt": "Duas mulheres com a bebê no colo, uma delas acenando",
+      "box": [
+       0,
+       0,
+       1,
+       0.992
+      ]
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "Essencial",
+      "preco": "R$ 350",
+      "itens": [
+       "1 hora no estúdio",
+       "15 fotos editadas",
+       "Até 4 pessoas",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "Completo",
+      "preco": "R$ 550",
+      "itens": [
+       "1h30 no estúdio",
+       "25 fotos editadas",
+       "Até 6 pessoas",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "Gerações",
+      "preco": "R$ 750",
+      "itens": [
+       "2 horas no estúdio",
+       "40 fotos editadas",
+       "Avós e netos",
+       "Galeria online"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "festas",
+    "nome": "Festas",
+    "chamada": "Festas e eventos",
+    "pedido": "as fotos da festa",
+    "frase": "Aniversários, formaturas e batizados.",
+    "texto": "A Renata vai até o local e fotografa a decoração, o parabéns, a família e os convidados.",
+    "onde": "No salão de festas, na escola ou na igreja. Datas pelo WhatsApp.",
+    "depo": {
+     "nome": "Nayane Cristina Xavier pimenta",
+     "texto": "…super receptiva com todos convidados, interage com as crianças, cria poses legais, trabalho descontraído. Indico para todos de olhos fechados, terceira festa comigo."
+    },
+    "capa": 2,
+    "vitrine": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "fotos": [
+     {
+      "arq": "google/fotos/g03.jpg",
+      "alt": "Pais beijando o filho no aniversário, diante do bolo"
+     },
+     {
+      "arq": "google/fotos/g01.jpg",
+      "alt": "Menino em pé ao lado da mesa decorada da festa de 6 anos"
+     },
+     {
+      "arq": "drive/Instagram_files/652102281_18054551720505003_8016681164670727349_n.webp",
+      "alt": "Casal na festa, com chuva de papel picado"
+     },
+     {
+      "arq": "google/fotos/g02.jpg",
+      "alt": "Menino soprando a vela de 6 anos com os pais"
+     },
+     {
+      "arq": "drive/Instagram_files/654027298_18029232089615842_7781227098288476828_n.webp",
+      "alt": "Casal com os gêmeos de branco, na igreja"
+     },
+     {
+      "arq": "drive/Instagram_files/652823003_18155067004447729_4190962253728424038_n.webp",
+      "alt": "Pais com as três filhas em volta do bolo de 1 ano",
+      "box": [
+       0,
+       0,
+       1,
+       0.84
+      ]
+     }
+    ],
+    "pacotes": [
+     {
+      "nome": "2 horas",
+      "preco": "R$ 450",
+      "itens": [
+       "Cobertura de 2 horas",
+       "Decoração e parabéns",
+       "Fotos com a família",
+       "Galeria online"
+      ]
+     },
+     {
+      "nome": "3 horas",
+      "preco": "R$ 650",
+      "itens": [
+       "Cobertura de 3 horas",
+       "Chegada dos convidados",
+       "Decoração e parabéns",
+       "Galeria online"
+      ],
+      "destaque": true
+     },
+     {
+      "nome": "4 horas",
+      "preco": "R$ 850",
+      "itens": [
+       "Cobertura de 4 horas",
+       "A festa inteira",
+       "Fotos com os convidados",
+       "Galeria online"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
