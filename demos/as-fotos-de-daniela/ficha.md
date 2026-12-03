@@ -5,10 +5,10 @@
 | Onde | sem endereço público (o Google é por área de atendimento; o pino fica na divisa de São Paulo com o ABC). Bio: "📍SP" |
 | Instagram | [@asfotosdedaniela](https://www.instagram.com/asfotosdedaniela/) ("Daniela Sobral l Fotógrafa") · 3.529 seguidores · casais em @asfotosparadois, gestantes e famílias em @asfotospararecordar |
 | Google | "As fotos de Daniela / As fotos para dois" · nota 5,0 · 48 avaliações (lote 5) |
-| WhatsApp | (11) 98708-7518 · celular do Perfil da Empresa no Google |
+| WhatsApp | (11) 98191-4007 · o botão "WhatsApp" da página de links dela (bio.site/asfotosdedaniela, na bio do Instagram). O celular do Perfil no Google, (11) 98708-7518, não tem WhatsApp (o envio em 02/12 falhou: "o número não existe"); trocado em 03/12 |
 | Site | não tem (bio.site/asfotosdedaniela, uma página de links) |
 | Entregável | **portfólio online, versão 4** (02/12/2026): `index.html` (a vitrine) e uma página por ensaio (`casal`, `feminino`, `natal`) |
-| Situação | pronta na branch, **aguardando a validação** · painel: `as-fotos-de-daniela`, código `m3n4` · lote 5 de fotógrafos |
+| Situação | publicada · painel: `as-fotos-de-daniela`, código `m3n4` · lote 5 de fotógrafos |
 | Oferta na demo | R$ 399 no Pix ou parcelado no crédito, pagamento único, sem mensalidade; promoção de uma semana, até 08/12/2026 (`renderiza.valido_ate`). **Se publicar em outro dia, gerar de novo com a data do link + 7.** |
 
 ## Direção
@@ -52,6 +52,8 @@
   `docs/nichos/fotografos.md`, "Valores de exemplo: a régua").
 
 ## Conferir com ela
+- O número (11) 98708-7518 do Google não tem WhatsApp: se ela quiser, atualizar o Perfil da Empresa (as clientes que
+  acham pelo Google não conseguem chamar).
 - Os femininos são de 2021: se ela tiver ensaios mais novos, dá para trocar.
 - Se ela quiser gestante e família na página, precisamos da página do @asfotospararecordar.
 - Fotos de crianças e famílias: todas publicadas por ela (ou com ela marcada como colaboradora) no Instagram.
