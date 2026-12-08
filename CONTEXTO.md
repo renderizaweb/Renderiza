@@ -4,6 +4,12 @@ Este arquivo existe para que qualquer sessão nova do Claude continue o trabalho
 nada do que já foi combinado com o Kaue. Leia inteiro, depois o `README.md` e a `ficha.md` da ótica
 da vez.
 
+**Leads pesquisados por ramo (desde 08/12/2026):** os leads que a Renderiza pesquisou e ainda não trabalhou no
+painel (automotivo, com o case do Ricardo Motors; políticos, com o do vereador Mateuzinho Silva), com a prova de cada
+afirmação, o método, como tem que ser a demo de cada ramo e o histórico, ficam em
+[`prospeccao/`](prospeccao/README.md). Antes de pesquisar uma leva nova de um ramo, leia o README dele e o
+`investigados.md` (quem já foi olhado e por que ficou de fora).
+
 ## Quem, o quê e como falar
 
 - A Renderiza faz **demos de site** para negócios (óticas no ciclo 1, odonto com estética no ciclo 2) e
