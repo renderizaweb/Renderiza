@@ -1,5 +1,12 @@
 # Prospecção (busca de novos negócios para demo)
 
+> **Ramos novos (08/12/2026):** os leads, o método e o histórico de cada ramo ficam na seção `prospeccao/` da raiz
+> (comece pelo `prospeccao/README.md`). Os scripts de cada ramo ficam em subpastas daqui, cada uma com o seu README:
+> `automotivo/` (revendas), `politicos/` (o TSE e os políticos), `sites/` (a checagem de site, para qualquer ramo) e
+> `fotografos/` (as fotógrafas). O `indice.py` refaz as tabelas de leads de `prospeccao/` a partir das fichas e, com
+> `--conferir`, aponta ficha com campo faltando ou tabela desatualizada. O passo a passo abaixo é o das óticas
+> (outubro de 2026) e continua valendo para nichos de loja.
+
 Linha usada no lote 3 de óticas (05/10/2026): 160 buscas no Google Maps → 2.643 lugares → 648 no filtro →
 385 sem site funcionando → 123 com Instagram ativo → folhas de fotos → 22 + 7 escolhidas, conferidas uma
 a uma. Os scripts rodam numa pasta de trabalho (ex.: a scratchpad), não no repositório: os arquivos

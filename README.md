@@ -1,6 +1,8 @@
 # Renderiza
 
 > Sessão nova do Claude: leia primeiro o [`CONTEXTO.md`](CONTEXTO.md).
+>
+> Leads pesquisados por ramo (automotivo, políticos), com o método e o histórico: [`prospeccao/`](prospeccao/README.md).
 
 Um site só, publicado na Vercel:
 
@@ -19,6 +21,8 @@ Um site só, publicado na Vercel:
   como editar: [`site/README.md`](site/README.md).
 - `painel/`: o painel. Como funciona e como ligar o Supabase e a Vercel: [`painel/README.md`](painel/README.md).
 - `demos/`: uma pasta por ótica (regras abaixo).
+- `prospeccao/`: os leads pesquisados por ramo, com a prova, o método e o histórico (não é publicado); os scripts
+  da pesquisa ficam em `ferramentas/prospeccao/`.
 - Só vai para o ar o que `scripts/montar-site.mjs` põe em `publico/`: a home (montada a partir de
   `site/`), os arquivos de `site/estatico/`, o painel e os `.html` das demos. Fichas, contexto,
   ferramentas, banco e scripts nunca são publicados.
