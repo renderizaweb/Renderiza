@@ -372,7 +372,7 @@
   // ---------- extrair: o conteúdo inicial de um site, no mesmo formato (para a montagem no painel) ----------
   function deTexto(el) {
     return Array.prototype.map.call(el.childNodes, function (n) {
-      return n.nodeName === "EM" ? "*" + n.textContent + "*" : n.textContent;
+      return n.nodeName === "EM" ? "*" + n.textContent + "*" : n.nodeName === "BR" ? " " : n.textContent; // <br> é espaço: "premium<br>e" não vira "premiume"
     }).join("").replace(/\s+/g, " ").trim();
   }
 
@@ -551,12 +551,22 @@
       if (s) secoes[s] = (secoes[s] || 0) + 1;
       if (total === 2 || total % 30 === 0) mandar();
     }, 1000);
+    // os nomes que o banco guarda (publico_visita: até 40 por visita); o que vier fora disso é ignorado
+    var somar = function (nome) {
+      if (typeof nome !== "string" || !/^[a-z0-9][a-z0-9.-]{0,60}$/.test(nome)) return;
+      if (!cliques[nome] && Object.keys(cliques).length >= 40) return;
+      cliques[nome] = (cliques[nome] || 0) + 1;
+    };
+    // o site conta o que é dele (26/11/2026: o Estoque conta "ver.<id>" quando um item é aberto); o
+    // data-rz-clique de um botão conta junto com o clique dele ("zap.<id>": o WhatsApp da página de um carro)
+    w.rzContar = somar;
     doc.addEventListener("click", function (ev) {
       var el = ev.target.closest && ev.target.closest("[data-site-botao],[data-whatsapp],[data-instagram],a[href^='https://wa.me'],a[href^='tel:'],.ag-enviar");
       if (!el) return;
       var nome = el.getAttribute("data-site-botao") || (el.hasAttribute("data-instagram") ? "instagram"
         : /^tel:/.test(el.getAttribute("href") || "") ? "telefone" : el.classList.contains("ag-enviar") ? "agenda" : "whatsapp");
-      cliques[nome] = (cliques[nome] || 0) + 1;
+      somar(nome);
+      if (el.hasAttribute("data-rz-clique")) somar(el.getAttribute("data-rz-clique"));
     }, true);
     doc.addEventListener("visibilitychange", function () { if (doc.visibilityState === "hidden") mandar(); });
     w.addEventListener("pagehide", mandar);
@@ -601,7 +611,8 @@
       if (doc.readyState === "loading") doc.addEventListener("DOMContentLoaded", function () { ok(); });
       else ok();
     });
-    if (!previa && !script.hasAttribute("data-sem-visitas")) {
+    // a prévia do Estoque (o site num quadro do painel, ?rz-estoque=previa) é o dono olhando: não conta como visita
+    if (!previa && !script.hasAttribute("data-sem-visitas") && !/[?&]rz-estoque=previa(?:&|$)/.test(global.location.search)) {
       pronto.then(function () { try { contarVisitas(doc, api + encodeURIComponent(codigo) + "/visita"); } catch (e) { /* o site segue sem contar */ } });
     }
     var mostrar = function (c) {
@@ -615,10 +626,17 @@
       });
     };
     if (!previa) { var guardada = lerCache(chave); if (guardada) mostrar(guardada); }
-    var ctrl = typeof global.AbortController === "function" ? new global.AbortController() : null;
-    if (ctrl) setTimeout(function () { ctrl.abort(); }, 10000);
     var url = api + encodeURIComponent(codigo) + (previa ? "/previa?t=" + previa : "");
-    global.fetch(url, { credentials: "omit", cache: previa ? "no-store" : "default", signal: ctrl ? ctrl.signal : undefined })
+    // Como o Estoque: pede sempre que a página abre e de novo quando a pessoa volta à aba (no máximo a cada 3 s); a
+    // rede guarda a resposta por 1 s, então o que foi publicado aparece na próxima vez que o site é aberto ou olhado.
+    var buscando = false, ultimaBusca = 0;
+    var buscar = function () {
+      if (buscando || Date.now() - ultimaBusca < 3000) return;
+      buscando = true; ultimaBusca = Date.now();
+      var ctrl = typeof global.AbortController === "function" ? new global.AbortController() : null;
+      var limite = ctrl ? setTimeout(function () { ctrl.abort(); }, 10000) : null;
+      var fim = function () { buscando = false; if (limite) clearTimeout(limite); };
+      global.fetch(url, { credentials: "omit", cache: previa ? "no-store" : "default", signal: ctrl ? ctrl.signal : undefined })
       .then(function (r) {
         if (r.status === 404) { if (!previa) apagarCache(chave); mostrar(null); return; }
         if (!r.ok) return;
@@ -628,7 +646,15 @@
           mostrar(c); // mesmo atrasada: a mesma versão não reaplica (assinatura)
         });
       })
-      .catch(function () { /* fora do ar, demorou ou bloqueado: fica a versão que está na tela */ });
+      .catch(function () { /* fora do ar, demorou ou bloqueado: fica a versão que está na tela */ })
+      .then(fim, fim);
+    };
+    buscar();
+    if (!previa && typeof doc.addEventListener === "function") {
+      var deNovo = function () { if (doc.visibilityState !== "hidden") buscar(); };
+      doc.addEventListener("visibilitychange", deNovo);
+      if (typeof global.addEventListener === "function") global.addEventListener("focus", deNovo);
+    }
   }
 
   var api = { ESQUEMA: ESQUEMA, API: API, validar: validar, partes: partes, destino: destino, iniciais: iniciais, aplicar: aplicar, voltar: voltar, extrair: extrair, lerCliente: lerCliente, marcaDe: marcaDe };
