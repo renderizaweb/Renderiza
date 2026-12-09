@@ -26,17 +26,25 @@ lote 1: 10 potenciais e 7 de reserva, **nenhum abordado ainda** e nenhum no pain
   - fora do escopo: a ligação automática com a Webmotors ou com outro portal.
 
   Preço nunca abaixo do mercado: o do Ricardo é o piso.
+
+  **O Estoque está no ar com o Ricardo desde 26/11/2026.** O trilho dele está em `docs/entregas/ricardo-motors.md` e o
+  módulo em `docs/painel-clientes/12-modulo-estoque.md`. Ele tem:
+  - o "Trazer do anúncio": colar a página do anúncio da Webmotors, no computador;
+  - até 20 fotos por carro;
+  - os carros mais vistos nos Indicadores.
+
+  Pelo que foi decidido em 24/11, a Renderiza cadastra o estoque inicial. *Correção de 09/12/2026: a versão de 08/12
+  dizia que o Estoque era só protótipo, e não era.*
 - **O que pode dar errado:**
   1. **Quase toda revenda média já tem site:** 86% das 959 lidas no lote 1 (abaixo). Quem não tem pode estar com um a
      caminho: a Priante registrou o domínio 6 dias antes da pesquisa.
   2. **Os sistemas de revenda** (Revenda Mais, AutoCerto, Altimus) entregam site e integração com os portais por
      mensalidade. Não competimos em integração: o nosso é a vitrine com a cara da loja, o WhatsApp com o carro na
      mensagem e o painel simples. Revenda que já assinou um sistema sai da lista (a Rocha Veículos saiu por isso).
-  3. **O Estoque ainda é protótipo.** O plano está em `docs/painel-clientes/12-modulo-estoque.md`: a fase 0 (protótipo e
-     vídeo) foi feita em 20/11/2026; o banco, a API e o piloto com o Ricardo (fases 1 e 2) não. **Decidir antes de
-     oferecer o painel com Estoque** a uma revenda nova: esperar as fases 1 e 2, ou vender só o site e manter o estoque
-     por nós até lá. As perguntas em aberto do módulo (preço, "vendido" some ou fica, quem cadastra o estoque inicial)
-     estão no fim do mesmo documento.
+  3. **O preço do painel:** os R$ 49 por mês do Ricardo ficaram muito abaixo do que os sistemas de revenda cobram. O
+     plano da Boom com site, nota e integrador custa R$ 689 por mês, e o mais barato da Autoconf começa em R$ 399 (o
+     [`mundo.md`](mundo.md), seção 7). O nosso faz menos, mas o dono compara a mensalidade. Antes da próxima revenda,
+     rever o valor: decisão do Kaue.
   4. **Webmotors e OLX bloqueiam a leitura automática**: o anúncio na Webmotors, que é o sinal do Ricardo, só se confere
      no celular (o `metodo.md` diz como).
 
@@ -66,6 +74,9 @@ lote 1: 10 potenciais e 7 de reserva, **nenhum abordado ainda** e nenhum no pain
 
 ## Como pesquisar e como é a demo
 
+- [`mundo.md`](mundo.md): o mundo da revenda e o dia a dia do Ricardo. Cobre de onde vem o dinheiro (margem, retorno
+  do financiamento, consignação), os sistemas e os preços, o Renave, os blindados e o que isso muda para a Renderiza.
+  **Leia antes de abordar ou de mexer na oferta.**
 - [`metodo.md`](metodo.md): a varredura e a checagem de site à prova de erro, passo a passo, com os scripts.
 - [`demo.md`](demo.md): a demo no modelo do Ricardo, o que ela precisa ter e o que falta para fazer em série.
 - [`investigados.md`](investigados.md): quem foi olhado e não virou ficha (os que têm site, as 19 finalistas não
@@ -103,7 +114,8 @@ A tabela é gerada pelo `ferramentas/prospeccao/indice.py` a partir das fichas.
 
 1. **Antes de abordar cada uma (2 minutos no celular):** abrir a bio do Instagram e procurar a loja na Webmotors. Se a
    bio tiver link de site próprio, ela sai (status `descartado`, com o motivo na ficha).
-2. **Decidir a questão do Estoque** (seção "O que pode dar errado", item 3).
+2. **Decidir o preço do painel** para a revenda nova ("O que pode dar errado", item 3). As perguntas para validar a
+   persona com o Ricardo estão no `mundo.md`, seção 8.
 3. **Demos das 3 primeiras** no modelo do Ricardo: Priante (AUT-001), DM Concept (AUT-002) e Paganini (AUT-003). A Priante
    primeiro: registrou o domínio em 02/12/2026 e pode contratar outra pessoa a qualquer momento. Três das dez são da
    região de BH (AUT-003, AUT-004 e AUT-010): uma de cada vez, sem citar uma para a outra.
@@ -120,3 +132,5 @@ A tabela é gerada pelo `ferramentas/prospeccao/indice.py` a partir das fichas.
   foi refeita com a checagem à prova de erro (41 a 56 nomes por loja, 5 testes): 10 potenciais e 7 de reserva.
 - 2026-12-08 · A seção `prospeccao/` foi criada: o relatório saiu de `docs/nichos/automotivo-lote1.md` e cada lead
   ganhou uma ficha.
+- 2026-12-09 · O [`mundo.md`](mundo.md) entrou com a pesquisa do dia a dia da revenda. A tese foi corrigida: o
+  Estoque já está no ar com o Ricardo, e a pergunta passou a ser o preço do painel.

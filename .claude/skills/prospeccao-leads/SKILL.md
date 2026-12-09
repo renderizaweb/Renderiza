@@ -11,6 +11,10 @@ Tudo o que foi pesquisado está no repositório, não na memória de uma sessão
    quando o lead vai para o painel) e o índice dos ramos.
 2. Leia o `README.md` do ramo (`prospeccao/automotivo/` ou `prospeccao/politicos/`): o case, a régua, o estado, os
    leads e os próximos passos. Depois, conforme a tarefa:
+   - `mundo.md`: o mundo do cliente. Na revenda, o dia a dia, de onde vem o dinheiro (margem, retorno, consignação), os
+     sistemas, o Renave e os blindados. No gabinete, o que é indicação, requerimento e ofício, a equipe, os sistemas da
+     Câmara e da Prefeitura e os concorrentes (Gabinete Online e outros, com preço). **Leia antes de abordar, de fazer
+     a demo ou de mexer na oferta**, e acrescente o que aprender com fonte e data, em vez de pesquisar de novo;
    - `metodo.md`: como pesquisar e conferir, com os comandos (os scripts estão em `ferramentas/prospeccao/<ramo>/` e
      `ferramentas/prospeccao/sites/`, cada pasta com o seu README);
    - `demo.md`: como tem que ser a demo do ramo e o que falta para fazer em série;
