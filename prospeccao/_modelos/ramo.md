@@ -17,6 +17,8 @@
 
 ## Como pesquisar e como é a demo
 
+- [`mundo.md`](mundo.md): o mundo do cliente (o dia a dia, o dinheiro, os sistemas, os concorrentes), com fonte e
+  data, e o que isso muda para a Renderiza.
 - [`metodo.md`](metodo.md): o passo a passo da varredura e da conferência.
 - [`demo.md`](demo.md): o que a demo precisa ter, a partir do case.
 

@@ -52,8 +52,8 @@ Para quem nunca teve site: o estoque que já está nos portais e a nota no Googl
    as de eventos levaram a faixa do `site/ofertas.mjs`. Decidir qual das duas a revenda usa, com o valor do
    `README.md` do ramo.
 3. **O painel do Estoque na demo:** o `painel.html` do Ricardo é dele (os 15 carros dele). Para cada revenda, uma cópia
-   com os carros dela, ou só o vídeo. O Estoque de verdade ainda não existe (`README.md` do ramo, "O que pode dar
-   errado", item 3).
+   com os carros dela, ou só o vídeo. O Estoque de verdade está no ar com o Ricardo desde 26/11/2026 (`README.md` do
+   ramo, "A oferta"). Na demo, vale mostrar o "Trazer do anúncio": o carro entra colando o anúncio da Webmotors.
 4. **A autorização do Ricardo** para mostrar o site dele no ar como case (o "Como abordar" do lote 1 já pede isso).
 
 ## Antes de mandar (conferência)

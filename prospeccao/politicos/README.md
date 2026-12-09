@@ -56,6 +56,10 @@ Vereadores e deputados estaduais **jovens**, no perfil do Mateuzinho Silva. O ra
 
 ## Como pesquisar e como é a demo
 
+- [`mundo.md`](mundo.md): o mundo do gabinete. Explica o que é indicação, requerimento, moção e ofício, a semana do
+  vereador, a equipe, os sistemas da Câmara e da Prefeitura, as verbas e as emendas. Traz também os **concorrentes,
+  com preço**: o Gabinete Online cobra de R$ 299 a R$ 599 por mês para vereador. **Leia antes de abordar ou de mexer
+  na oferta.** Ele corrige a seção 3 de `docs/nichos/vereadores.md`, que dizia não haver sistema de gabinete conhecido.
 - [`metodo.md`](metodo.md): os dados abertos do TSE, o Instagram, a checagem de site e as notícias, passo a passo.
 - [`demo.md`](demo.md): a demo no modelo do Mateuzinho e o que muda de um político para outro.
 - [`investigados.md`](investigados.md): quem foi olhado e ficou de fora, com o motivo. **Olhe antes de uma leva nova.**
@@ -110,3 +114,6 @@ A tabela é gerada pelo `ferramentas/prospeccao/indice.py` a partir das fichas.
   Raphael Gustavo entrou.
 - 2026-12-08 · A seção `prospeccao/` foi criada: o relatório saiu de `docs/nichos/vereadores-lote1.md` e cada político
   ganhou uma ficha. A pesquisa do nicho (`docs/nichos/vereadores.md`) continua onde está.
+- 2026-12-09 · O [`mundo.md`](mundo.md) entrou com o dia a dia do gabinete e os concorrentes. A manutenção (R$ 350
+  a R$ 990 por mês) não fica abaixo do mercado: o Gabinete Online cobra de R$ 299 a R$ 599 do vereador e de R$ 829 a
+  R$ 997 do deputado, sem o site.

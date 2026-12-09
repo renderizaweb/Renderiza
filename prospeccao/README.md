@@ -32,6 +32,8 @@ prospeccao/
   _modelos/              para copiar: a ficha de lead, o relatório de lote e o README de um ramo novo
   <ramo>/
     README.md            a tese do ramo (o case, o perfil, a oferta, a régua), o estado, o índice dos leads e o histórico
+    mundo.md             o mundo do cliente: o dia a dia, o dinheiro, os sistemas, os concorrentes e o que isso muda
+                         para a Renderiza (leia antes de abordar, de fazer a demo ou de mexer na oferta)
     metodo.md            como pesquisar e conferir, passo a passo, com os comandos
     demo.md              como tem que ser a demo desse ramo
     investigados.md      quem já foi olhado e não virou ficha (descartados e finalistas que não entraram), com o motivo
