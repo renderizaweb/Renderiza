@@ -43,8 +43,8 @@ lote 1: 10 potenciais e 7 de reserva, **nenhum abordado ainda** e nenhum no pain
      mensagem e o painel simples. Revenda que já assinou um sistema sai da lista (a Rocha Veículos saiu por isso).
   3. **O preço do painel:** os R$ 49 por mês do Ricardo ficaram muito abaixo do que os sistemas de revenda cobram. O
      plano da Boom com site, nota e integrador custa R$ 689 por mês, e o mais barato da Autoconf começa em R$ 399 (o
-     [`mundo.md`](mundo.md), seção 7). O nosso faz menos, mas o dono compara a mensalidade. Antes da próxima revenda,
-     rever o valor: decisão do Kaue.
+     [`mundo.md`](mundo.md), seção 7). O nosso faz menos, mas o dono compara a mensalidade. Fica como ponto para
+     trabalhar em breve: em 09/12/2026 ficou combinado não mexer no preço agora.
   4. **Webmotors e OLX bloqueiam a leitura automática**: o anúncio na Webmotors, que é o sinal do Ricardo, só se confere
      no celular (o `metodo.md` diz como).
 
@@ -114,8 +114,8 @@ A tabela é gerada pelo `ferramentas/prospeccao/indice.py` a partir das fichas.
 
 1. **Antes de abordar cada uma (2 minutos no celular):** abrir a bio do Instagram e procurar a loja na Webmotors. Se a
    bio tiver link de site próprio, ela sai (status `descartado`, com o motivo na ficha).
-2. **Decidir o preço do painel** para a revenda nova ("O que pode dar errado", item 3). As perguntas para validar a
-   persona com o Ricardo estão no `mundo.md`, seção 8.
+2. **Quando der, as perguntas ao Ricardo** (`mundo.md`, seção 8): confirmam o que a pesquisa não conseguiu provar. O
+   preço do painel fica para depois ("O que pode dar errado", item 3).
 3. **Demos das 3 primeiras** no modelo do Ricardo: Priante (AUT-001), DM Concept (AUT-002) e Paganini (AUT-003). A Priante
    primeiro: registrou o domínio em 02/12/2026 e pode contratar outra pessoa a qualquer momento. Três das dez são da
    região de BH (AUT-003, AUT-004 e AUT-010): uma de cada vez, sem citar uma para a outra.
@@ -133,4 +133,4 @@ A tabela é gerada pelo `ferramentas/prospeccao/indice.py` a partir das fichas.
 - 2026-12-08 · A seção `prospeccao/` foi criada: o relatório saiu de `docs/nichos/automotivo-lote1.md` e cada lead
   ganhou uma ficha.
 - 2026-12-09 · O [`mundo.md`](mundo.md) entrou com a pesquisa do dia a dia da revenda. A tese foi corrigida: o
-  Estoque já está no ar com o Ricardo, e a pergunta passou a ser o preço do painel.
+  Estoque já está no ar com o Ricardo. O preço do painel ficou como ponto para trabalhar em breve, sem mudança agora.
