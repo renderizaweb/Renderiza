@@ -163,8 +163,8 @@ Texto oficial: Resolução Contran nº 1.026, de 26/06/2026, publicada no Diári
   É o que resolve a pressa do cliente (os 68% que querem resposta em 12 horas) sem competir com o sistema.
 - **O preço:** o plano da Boom que já inclui o site custa R$ 689 por mês, e o mais barato da Autoconf começa em R$ 399.
   Os R$ 49 por mês do Ricardo (Meu site e Estoque) ficaram muito abaixo disso. O produto é menor (sem nota, Renave, CRM
-  nem integrador), mas o dono compara pela mensalidade. O preço do Ricardo continua sendo o piso. **Para a próxima
-  revenda, rever o preço do painel: decisão do Kaue.**
+  nem integrador), mas o dono compara pela mensalidade. O preço do Ricardo continua sendo o piso. **Fica como ponto
+  para trabalhar em breve: em 09/12/2026 ficou combinado não mexer no preço agora.**
 - **O que já existe e vende:**
   - "Trazer do anúncio": o dono copia a página do anúncio da Webmotors e cola, no computador, e o carro entra sem
     digitar de novo (26/11/2026);
