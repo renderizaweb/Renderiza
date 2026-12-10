@@ -127,6 +127,16 @@ test("o Estoque de ponta a ponta, no STG", { skip: A.motivoParaPular(), timeout:
       await acao("Pôr no site");
       await noSite(x => x.corpo.itens.length === 1 && x.corpo.itens[0].situacao === "disponivel", "de volta no site");
     });
+    await t.test("no celular, Compartilhar link abre o compartilhar do aparelho com o link do carro", async () => {
+      await pagina.evaluate(() => { navigator.share = d => { window.__compartilhado = d; return Promise.resolve(); }; });
+      const id = await pagina.locator(".et-linha[data-id]").first().getAttribute("data-id");
+      await pagina.locator(".et-linha [data-acoes]").first().click();
+      if (process.env.FLUXO_RETRATOS) { await pagina.locator(".rz-aviso").waitFor({ state: "hidden", timeout: 10_000 }).catch(() => {}); await pagina.waitForTimeout(600); await pagina.screenshot({ path: `${process.env.FLUXO_RETRATOS}/estoque-compartilhar.png` }); }
+      await pagina.locator('dialog[open] [data-fazer="compartilhar"]').click();
+      const d = await pagina.waitForFunction(() => window.__compartilhado).then(h => h.jsonValue());
+      assert.equal(d.url, `http://localhost/#carro-${id}`);
+      assert.match(d.title, /Corolla Fluxo/);
+    });
     await t.test("muda o preço pela gaveta", async () => {
       await pagina.locator(".et-linha").first().click();
       const g = gaveta(pagina);
@@ -138,8 +148,8 @@ test("o Estoque de ponta a ponta, no STG", { skip: A.motivoParaPular(), timeout:
       await pagina.context().close();
     });
 
-    await t.test("no computador, a mesma lista e a gaveta", async () => {
-      const ctx = await navegador.newContext({ ...COMPUTADOR, locale: "pt-BR" });
+    await t.test("no computador, a mesma lista e a gaveta; Compartilhar link copia o link do carro no site", async () => {
+      const ctx = await navegador.newContext({ ...COMPUTADOR, locale: "pt-BR", permissions: ["clipboard-read", "clipboard-write"] });
       pagina = await ctx.newPage();
       erros = A.vigiar(pagina);
       await A.entrar(pagina, srv.url, dono.email, dono.senha);
@@ -150,6 +160,11 @@ test("o Estoque de ponta a ponta, no STG", { skip: A.motivoParaPular(), timeout:
       await gaveta(pagina).locator("#et-modelo").waitFor();
       assert.equal(await gaveta(pagina).locator("#et-modelo").inputValue(), "Corolla Fluxo");
       await gaveta(pagina).locator("[data-fechar]").last().click();
+      const id = await pagina.locator(".et-linha[data-id]").first().getAttribute("data-id");
+      await pagina.locator(".et-linha [data-acoes]").first().click();
+      await pagina.locator('dialog[open] [data-fazer="compartilhar"]').click();
+      await pagina.getByText("Link do carro copiado").waitFor();
+      assert.equal(await pagina.evaluate(() => navigator.clipboard.readText()), `http://localhost/#carro-${id}`);
       assert.deepEqual(erros, [], "sem erro no computador");
       await ctx.close();
     });

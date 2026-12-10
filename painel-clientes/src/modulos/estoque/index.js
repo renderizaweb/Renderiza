@@ -167,11 +167,26 @@ export async function montar(el, { banco, conta, nicho, pode, avisar }) {
       avisar(texto, desfazer ? { desfazer: () => loja.mudar(i.id, antes).catch(e => avisar(nomeDoErro(e), { tipo: "erro" })) } : {});
     } catch (e) { avisar(nomeDoErro(e), { tipo: "erro" }); }
   }
+  // O link de um carro no site (10/12/2026, pedido da Ricardo Motors): /#carro-<id> abre o site direto nele. Só para o
+  // que está no site e tem foto (senão o link não teria o que abrir).
+  const linkDoItem = i => (endereco && situacao(i.situacao).noSite && i.fotos && i.fotos.length ? `${endereco}/#carro-${encodeURIComponent(i.id)}` : "");
+  /** No celular, o compartilhar do aparelho (WhatsApp, por exemplo); no computador, copia o link. */
+  async function compartilhar(i) {
+    const url = linkDoItem(i), nome = esquema.titulo(i.campos);
+    if (!url) return;
+    if (!noComputador() && navigator.share) {
+      const texto = [nome, esquema.resumo(i.campos), i.preco != null ? moeda(i.preco) : ""].filter(Boolean).join(" · ");
+      try { await navigator.share({ title: nome, text: texto, url }); return; } catch (e) { if (e && e.name === "AbortError") return; }
+    }
+    try { await navigator.clipboard.writeText(url); avisar(`Link ${variante(esquema, i.campos && i.campos.tipo).item === "moto" ? "da moto" : "do " + ITEM} copiado: é só colar na conversa.`); }
+    catch (e) { window.prompt("Copie o link:", url); }
+  }
   function acoes(i) {
     const nome = esquema.titulo(i.campos);
     const linha = (dado, ic, rotulo) => `<button class="rz-linha" type="button" data-fazer="${dado}">${icone(ic)}<span class="rz-linha-texto"><b>${rotulo}</b></span></button>`;
     const f = abrirFolha({ titulo: nome, subtitulo: escapar(esquema.resumo(i.campos)), corpo: `<div class="rz-linhas">
       ${linha("editar", "editar", "Editar")}
+      ${linkDoItem(i) ? linha("compartilhar", "link", "Compartilhar link") : ""}
       ${i.situacao !== "vendido" ? linha("vendido", "ok", esquema.fim === "vendido" ? "Marcar como vendido" : "Marcar como esgotado") : linha("disponivel", "desfazer", "Voltar a vender")}
       ${i.situacao === "disponivel" ? linha("reservado", "relogio", "Reservar") : i.situacao === "reservado" ? linha("disponivel", "desfazer", "Tirar a reserva") : ""}
       ${situacao(i.situacao).noSite ? linha("destaque", "estrela", i.destaque ? "Tirar do destaque" : "Destacar no site") : ""}
@@ -183,6 +198,7 @@ export async function montar(el, { banco, conta, nicho, pode, avisar }) {
       f.fechar();
       const o = b.dataset.fazer;
       if (o === "editar") return editar(i);
+      if (o === "compartilhar") return compartilhar(i);
       if (o === "destaque") return mudar(i, { destaque: !i.destaque }, i.destaque ? `${nome}: saiu do destaque.` : `${nome}: em destaque, aparece primeiro no site.`, { desfazer: false });
       if (semFotoNoSite(o, i.fotos)) {
         avisar(`${nome}: ponha pelo menos uma foto antes. Sem foto, ${i.campos && i.campos.tipo === "moto" ? "a moto" : "o " + ITEM} fica em branco no site.`, { tipo: "erro" });

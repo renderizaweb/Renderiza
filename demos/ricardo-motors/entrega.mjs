@@ -96,6 +96,14 @@ export function versaoDeEntrega(demo) {
   h = trocar(h, "const msg=c=>`Olá, Ricardo! Tenho interesse no ${nome(c)} ${c.ano} (${brl(c.preco)}) que vi no seu site.`;",
     `const SITE=${JSON.stringify("https://" + DOMINIO)};\nconst linkDo=c=>SITE+"/#carro-"+c.id;\n` +
     "const msg=c=>`Olá, Ricardo! Tenho interesse ${c.veiculo==='moto'?'nesta moto':'neste carro'} do seu site:\\n*${nome(c)} ${c.ano}*${c.preco?` · ${brl(c.preco)}`:\"\"}\\n${linkDo(c)}\\nAinda está disponível?`;\nconst ftm=c=>c.fm&&c.fm.length?c.fm:fts(c);\nlet DO_PAINEL=false,ABERTO=null;");
+  // ---------- compartilhar o carro (10/12/2026, pedido da Ricardo Motors): o botão na barra da página do carro. No
+  // celular, o compartilhar do aparelho; no computador, copia o link (/#carro-<id>, que abre o site direto no carro).
+  h = trocar(h, '<symbol id="x" viewBox="0 0 24 24">', '<symbol id="compart" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></g></symbol><symbol id="x" viewBox="0 0 24 24">');
+  h = trocar(h, '<button class="ib" id="d-ant" aria-label="Carro anterior">', '<button class="ib" id="d-link" aria-label="Compartilhar o link" title="Compartilhar o link"><svg class="i"><use href="#compart"/></svg></button><button class="ib" id="d-ant" aria-label="Carro anterior">');
+  h = trocar(h, '</style>', '#d-link{position:relative}#d-link.ok{color:#18934a}#d-link.ok::after{content:"Link copiado";position:absolute;top:calc(100% + 6px);right:0;background:#141310;color:#fff;font-size:12px;font-weight:600;padding:5px 9px;border-radius:6px;white-space:nowrap;z-index:5}</style>');
+  h = trocar(h, '$("#d-ant").onclick=', '$("#d-link").onclick=async()=>{const c=CARROS.find(x=>x.id===ABERTO);if(!c)return;const url=linkDo(c),b=$("#d-link");' +
+    'if(navigator.share&&matchMedia("(pointer: coarse)").matches){try{await navigator.share({title:nome(c),text:`${nome(c)} ${c.ano}`,url});return}catch(e){if(e&&e.name==="AbortError")return}}' +
+    'try{await navigator.clipboard.writeText(url);b.classList.add("ok");setTimeout(()=>b.classList.remove("ok"),1800)}catch(e){prompt("Copie o link:",url)}};\n$("#d-ant").onclick=');
   // ---------- motos (01/12/2026): misturadas com os carros, com os filtros Carros e Motos quando houver moto ----------
   // Só com carro (hoje), o site fica igual: os chips novos não aparecem e todo texto segue "carro". Só com moto, o chip
   // Motos também some (seria igual ao Todos).

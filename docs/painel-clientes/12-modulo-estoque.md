@@ -174,6 +174,14 @@ telefone ou pedaço dele, "Cidade, UF", "Ver telefone" e afins), usada em todo c
 Testes: `test/estoque.test.mjs` (o que sai e o que fica, inclusive "Fechadura elétrica" e "Tração 4x4") e
 `test/webmotors.test.mjs` (a colagem com o quadro sem o título).
 
+### Compartilhar link (10/12/2026)
+
+Nas ações de cada item, **Compartilhar link** manda o cliente direto para aquele carro no site
+(`<site>/#carro-<id do item>`). Só aparece quando o item está no site (disponível, reservado ou em destaque), tem foto e o
+site está conectado. No celular abre o compartilhar do aparelho (WhatsApp etc.), com nome, resumo e preço; no
+computador copia o link e avisa. No site do Ricardo, o mesmo botão fica no topo da tela do carro (`entrega.mjs`). Teste:
+`test/fluxos/estoque.fluxo.mjs`.
+
 ## Contrato v1 (fixado em 24/11/2026)
 
 É o que deixa o banco, o painel e o site serem feitos **ao mesmo tempo, por sessões diferentes**, sem uma esperar a
